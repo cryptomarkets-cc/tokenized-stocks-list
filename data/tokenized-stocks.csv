@@ -1,145 +1,145 @@
 exchange,token,stock,name,last_price_usd,volume_24h_usd,product,issuer
-binance,AAOIB,AAOI,Applied Optoelectronics,28.8,42482,bStocks,BTech Holdings Limited
-binance,AAPLB,AAPL,Apple,336.88,107698,bStocks,BTech Holdings Limited
-binance,ADBEB,ADBE,Adobe,201.57,2687,bStocks,BTech Holdings Limited
-binance,AGPUB,AGPU,Axe Compute,5.52,4384,bStocks,BTech Holdings Limited
-binance,ALABB,ALAB,Astera Labs,190.57,9979,bStocks,BTech Holdings Limited
-binance,AMATB,AMAT,Applied Materials,285.5,9766,bStocks,BTech Holdings Limited
-binance,AMCB,AMC,AMC Entertainment,3.59,26259,bStocks,BTech Holdings Limited
-binance,AMDB,AMD,AMD,464.22,76520,bStocks,BTech Holdings Limited
-binance,AMZNB,AMZN,Amazon,268.97,26372,bStocks,BTech Holdings Limited
-binance,ANTB,ANT,Anthropic,142.26,1368574,bStocks,BTech Holdings Limited
-binance,APPB,APP,AppLovin,492.5,2505,bStocks,BTech Holdings Limited
-binance,ARMB,ARM,Arm Holdings,170.08,5296,bStocks,BTech Holdings Limited
-binance,ARTYB,ARTY,iShares Future AI & Tech ETF,53.28,3934,bStocks,BTech Holdings Limited
-binance,ASMLB,ASML,ASML Holding NV,1354.15,15092,bStocks,BTech Holdings Limited
-binance,ASTSB,ASTS,AST SpaceMobile,24.61,12295,bStocks,BTech Holdings Limited
-binance,AVGOB,AVGO,Broadcom,386.31,41385,bStocks,BTech Holdings Limited
-binance,AXTIB,AXTI,AXT,30.51,43354,bStocks,BTech Holdings Limited
-binance,BABAB,BABA,Alibaba,81.79,21407,bStocks,BTech Holdings Limited
-binance,BBB,BB,BlackBerry,14.23,16743,bStocks,BTech Holdings Limited
-binance,BEB,BE,Bloom Energy,202.71,10376,bStocks,BTech Holdings Limited
-binance,BMNRB,BMNR,BitMine Immersion,12.36,500953,bStocks,BTech Holdings Limited
-binance,BNCB,BNC,BNB Standard,2.76,176562,bStocks,BTech Holdings Limited
-binance,BOTB,BOT,RoboStrategy,23.51,28054,bStocks,BTech Holdings Limited
-binance,BRKBB,BRKB,"Berkshire Hathaway, class B",587.49,6613,bStocks,BTech Holdings Limited
-binance,BSPB,BSP,Bending Spoons,42.61,6492,bStocks,BTech Holdings Limited
-binance,BYDB,BYDCO,BYD,7.37,24159,bStocks,BTech Holdings Limited
-binance,CBRSB,CBRS,Cerebras Systems,109.51,50554,bStocks,BTech Holdings Limited
-binance,COHRB,COHR,Coherent,235.85,14966,bStocks,BTech Holdings Limited
-binance,COINB,COIN,Coinbase,92.49,193193,bStocks,BTech Holdings Limited
-binance,COSTB,COST,Costco,1051.6,2712,bStocks,BTech Holdings Limited
-binance,CRCLB,CRCL,Circle,43.27,2071392,bStocks,BTech Holdings Limited
-binance,CRDOB,CRDO,Credo Technology,86.79,6434,bStocks,BTech Holdings Limited
-binance,CRMB,CRM,Salesforce,152.55,1579,bStocks,BTech Holdings Limited
-binance,CRWDB,CRWD,CrowdStrike,268.09,4910,bStocks,BTech Holdings Limited
-binance,CRWVB,CRWV,CoreWeave,50.56,13149,bStocks,BTech Holdings Limited
-binance,CYPHB,CYPH,Cypherpunk Technologies,19.01,33887,bStocks,BTech Holdings Limited
-binance,DELLB,DELL,Dell Technologies,354.4,3603,bStocks,BTech Holdings Limited
-binance,DJTB,DJT,Trump Media & Technology,1.72,46476,bStocks,BTech Holdings Limited
-binance,DRAMB,DRAM,Roundhill Memory ETF,37.22,97796,bStocks,BTech Holdings Limited
-binance,EWJB,EWJ,iShares MSCI Japan ETF,89.34,10156,bStocks,BTech Holdings Limited
-binance,EWTB,EWT,iShares MSCI Taiwan ETF,75.31,2084,bStocks,BTech Holdings Limited
-binance,EWYB,EWY,iShares MSCI South Korea ETF,123.14,24572,bStocks,BTech Holdings Limited
-binance,EWZB,EWZ,iShares MSCI Brazil ETF,29.88,2666,bStocks,BTech Holdings Limited
-binance,EWZSB,EWZS,,10.31,1859,bStocks,BTech Holdings Limited
-binance,FLNCB,FLNC,Fluence Energy,5.72,11199,bStocks,BTech Holdings Limited
-binance,FRHCB,FRHC,Freedom Holding,182.28,7849,bStocks,BTech Holdings Limited
-binance,FWDIB,FWDI,Forward Industries,2.49,23424,bStocks,BTech Holdings Limited
-binance,GEVB,GEV,GE Vernova,795.06,3697,bStocks,BTech Holdings Limited
-binance,GIGADEVB,GIGADEV,,25.49,7689,bStocks,BTech Holdings Limited
-binance,GLWB,GLW,Corning,101.39,2027,bStocks,BTech Holdings Limited
-binance,GMEB,GME,GameStop,20.82,3164,bStocks,BTech Holdings Limited
-binance,GOOGLB,GOOGL,Alphabet (Google),280.82,272943,bStocks,BTech Holdings Limited
-binance,GPROB,GPRO,GoPro,0.64,71791,bStocks,BTech Holdings Limited
-binance,GSB,GS,Goldman Sachs,795.1,2130,bStocks,BTech Holdings Limited
-binance,HIMSB,HIMS,Hims & Hers Health,11.96,2807,bStocks,BTech Holdings Limited
-binance,HOODB,HOOD,Robinhood,68.89,31488,bStocks,BTech Holdings Limited
-binance,HPEB,HPE,Hewlett Packard Enterprise,48.48,3970,bStocks,BTech Holdings Limited
-binance,IBITB,IBIT,iShares Bitcoin Trust ETF,27.14,7850,bStocks,BTech Holdings Limited
-binance,IBMB,IBM,IBM,278.66,2797,bStocks,BTech Holdings Limited
-binance,IGVB,IGV,iShares Expanded Tech-Software ETF,104.94,2952,bStocks,BTech Holdings Limited
-binance,INTCB,INTC,Intel,55.05,212040,bStocks,BTech Holdings Limited
-binance,INTWB,INTW,2x Long INTC Daily ETF,4.57,59366,bStocks,BTech Holdings Limited
-binance,IRENB,IREN,IREN,12.41,105298,bStocks,BTech Holdings Limited
-binance,IWMB,IWM,iShares Russell 2000 ETF,259.19,22750,bStocks,BTech Holdings Limited
-binance,JPMB,JPM,JPMorgan,304.17,4796,bStocks,BTech Holdings Limited
-binance,KORUB,KORU,Daily MSCI South Korea Bull 3X Shares,5.68,3177163,bStocks,BTech Holdings Limited
-binance,KSTRB,KSTR,KraneShares SSE STAR Market 50 ETF,17.49,7477,bStocks,BTech Holdings Limited
-binance,KUAISHOUB,KUAISHOU,Kuaishou,2.82,6381,bStocks,BTech Holdings Limited
-binance,LITEB,LITE,Lumentum Holdings,599.31,73914,bStocks,BTech Holdings Limited
-binance,LLYB,LLY,Eli Lilly,1326.36,1989,bStocks,BTech Holdings Limited
-binance,MDBB,MDB,MongoDB,280.07,3385,bStocks,BTech Holdings Limited
-binance,MEITUANB,MEITUAN,Meituan,8.9,10070,bStocks,BTech Holdings Limited
-binance,MELIB,MELI,MercadoLibre,1478.24,2799,bStocks,BTech Holdings Limited
-binance,METAB,META,Meta Platforms,702.49,71964,bStocks,BTech Holdings Limited
-binance,MINIMAXB,MINIMAX,MiniMax Group,22.06,122524,bStocks,BTech Holdings Limited
-binance,MRNAB,MRNA,Moderna,254.81,13306,bStocks,BTech Holdings Limited
-binance,MRVLB,MRVL,Marvell Technology,154.45,37687,bStocks,BTech Holdings Limited
-binance,MSFTB,MSFT,Microsoft,455.69,31704,bStocks,BTech Holdings Limited
-binance,MSTRB,MSTR,Strategy (MicroStrategy),62.32,5719214,bStocks,BTech Holdings Limited
-binance,MUB,MU,Micron Technology,674.93,707865,bStocks,BTech Holdings Limited
-binance,MUUB,MUU,Daily MU Bull 2X Shares,10.42,86039,bStocks,BTech Holdings Limited
-binance,MVLLB,MVLL,2x Long MRVL Daily ETF,8.91,15563,bStocks,BTech Holdings Limited
-binance,NBISB,NBIS,Nebius Group,85.11,251365,bStocks,BTech Holdings Limited
-binance,NFLXB,NFLX,Netflix,62.08,10485,bStocks,BTech Holdings Limited
-binance,NOKB,NOK,Nokia,8.1,7312,bStocks,BTech Holdings Limited
-binance,NUB,NU,Nu Holdings,12.7,2737,bStocks,BTech Holdings Limited
-binance,NVDAB,NVDA,NVIDIA,134.47,9508105,bStocks,BTech Holdings Limited
-binance,NVDLB,NVDL,GraniteShares 2x Long NVDA ETF,10.16,26726,bStocks,BTech Holdings Limited
-binance,ORCLB,ORCL,Oracle,110.16,20904,bStocks,BTech Holdings Limited
-binance,PDDB,PDD,PDD Holdings,86.54,1998,bStocks,BTech Holdings Limited
-binance,PENGB,PENG,Penguin Solutions,36.02,4021,bStocks,BTech Holdings Limited
-binance,PLTRB,PLTR,Palantir,208.38,6893,bStocks,BTech Holdings Limited
-binance,POPMARTB,POPMART,Pop Mart,18.38,15811,bStocks,BTech Holdings Limited
-binance,PYPLB,PYPL,PayPal,54.11,1733,bStocks,BTech Holdings Limited
-binance,QCOMB,QCOM,Qualcomm,157.62,9024,bStocks,BTech Holdings Limited
-binance,QNTB,QNT,Quantinuum,57.37,2902,bStocks,BTech Holdings Limited
-binance,QQQB,QQQ,Invesco QQQ Trust (Nasdaq-100),661.12,483935,bStocks,BTech Holdings Limited
-binance,RDDTB,RDDT,Reddit,104.04,2354,bStocks,BTech Holdings Limited
-binance,RKLBB,RKLB,Rocket Lab,51.54,9689,bStocks,BTech Holdings Limited
-binance,SECZB,SECZ,Securitize,4.99,41743,bStocks,BTech Holdings Limited
-binance,SHAZB,SHAZ,SharonAI,26.66,19276,bStocks,BTech Holdings Limited
-binance,SKDDB,SKDD,,8.61,22367,bStocks,BTech Holdings Limited
-binance,SKHYB,SKHY,SK Hynix,114.83,165508,bStocks,BTech Holdings Limited
-binance,SKUUB,SKUU,,8.63,8904,bStocks,BTech Holdings Limited
-binance,SMCIB,SMCI,Super Micro Computer,25.43,4786,bStocks,BTech Holdings Limited
-binance,SMHB,SMH,VanEck Semiconductor ETF,430.22,18265,bStocks,BTech Holdings Limited
-binance,SNDKB,SNDK,SanDisk,83.16,1438952,bStocks,BTech Holdings Limited
-binance,SNXXB,SNXX,2X Long SNDK Daily ETF,13.37,350735,bStocks,BTech Holdings Limited
-binance,SOXLB,SOXL,Direxion Daily Semiconductor Bull 3X ETF,33.18,3795553,bStocks,BTech Holdings Limited
-binance,SOXSB,SOXS,Direxion Daily Semiconductor Bear 3X ETF,42.56,920517,bStocks,BTech Holdings Limited
-binance,SOXXB,SOXX,Semiconductor ETF,135.07,24004,bStocks,BTech Holdings Limited
-binance,SPCXB,SPCX,SpaceX,152.67,1626935,bStocks,BTech Holdings Limited
-binance,SPYB,SPY,SPDR S&P 500 ETF,722.22,178357,bStocks,BTech Holdings Limited
-binance,SQQQB,SQQQ,ProShares UltraPro Short QQQ,41.93,10901,bStocks,BTech Holdings Limited
-binance,STXB,STX,Seagate,601.5,6335,bStocks,BTech Holdings Limited
-binance,TENCENTB,TENCENT,Tencent,44.71,20791,bStocks,BTech Holdings Limited
-binance,TMFB,TMF,Direxion Daily 20+ Year Treasury Bull 3X ETF,25.52,14076,bStocks,BTech Holdings Limited
-binance,TQQQB,TQQQ,ProShares UltraPro QQQ,49.58,268804,bStocks,BTech Holdings Limited
-binance,TSLAB,TSLA,Tesla,393.75,788952,bStocks,BTech Holdings Limited
-binance,TSMB,TSM,TSMC,337.32,43037,bStocks,BTech Holdings Limited
-binance,TTWOB,TTWO,Take-Two Interactive,205.57,3067,bStocks,BTech Holdings Limited
-binance,USARB,USAR,USA Rare Earth,6.52,69578,bStocks,BTech Holdings Limited
-binance,USDEB,USDE,,4.73,16598,bStocks,BTech Holdings Limited
-binance,UVXYB,UVXY,ProShares Ultra VIX Short-Term Futures ETF,16.88,10303,bStocks,BTech Holdings Limited
-binance,VSTB,VST,Vistra,138.08,5993,bStocks,BTech Holdings Limited
-binance,WDCB,WDC,Western Digital,345.38,1948,bStocks,BTech Holdings Limited
-binance,WENB,WEN,Wendy's,10.15,3546,bStocks,BTech Holdings Limited
-binance,XIAOMIB,XIAOMI,Xiaomi,3.1,6938,bStocks,BTech Holdings Limited
-binance,ZHIPUB,ZHIPU,Zhipu AI,42.21,32710,bStocks,BTech Holdings Limited
-binance,ZHONGJIB,ZHONGJI,Zhongji Innolight,52.28,8573,bStocks,BTech Holdings Limited
-binance,ZMB,ZM,Zoom,87.67,2707,bStocks,BTech Holdings Limited
+binance,AAOIB,AAOI,Applied Optoelectronics,27.97,84470,bStocks,BTech Holdings Limited
+binance,AAPLB,AAPL,Apple,334.76,127845,bStocks,BTech Holdings Limited
+binance,ADBEB,ADBE,Adobe,201.07,3947,bStocks,BTech Holdings Limited
+binance,AGPUB,AGPU,Axe Compute,5.45,4782,bStocks,BTech Holdings Limited
+binance,ALABB,ALAB,Astera Labs,185.69,6270,bStocks,BTech Holdings Limited
+binance,AMATB,AMAT,Applied Materials,276.49,24756,bStocks,BTech Holdings Limited
+binance,AMCB,AMC,AMC Entertainment,3.55,5895,bStocks,BTech Holdings Limited
+binance,AMDB,AMD,AMD,450.66,335551,bStocks,BTech Holdings Limited
+binance,AMZNB,AMZN,Amazon,264.26,45659,bStocks,BTech Holdings Limited
+binance,ANTB,ANT,Anthropic,140.04,1940493,bStocks,BTech Holdings Limited
+binance,APPB,APP,AppLovin,485.54,2587,bStocks,BTech Holdings Limited
+binance,ARMB,ARM,Arm Holdings,165.25,8061,bStocks,BTech Holdings Limited
+binance,ARTYB,ARTY,iShares Future AI & Tech ETF,53.19,6475,bStocks,BTech Holdings Limited
+binance,ASMLB,ASML,ASML Holding NV,1329.09,6482,bStocks,BTech Holdings Limited
+binance,ASTSB,ASTS,AST SpaceMobile,23.98,8806,bStocks,BTech Holdings Limited
+binance,AVGOB,AVGO,Broadcom,378.77,134130,bStocks,BTech Holdings Limited
+binance,AXTIB,AXTI,AXT,29.76,65044,bStocks,BTech Holdings Limited
+binance,BABAB,BABA,Alibaba,81.07,128391,bStocks,BTech Holdings Limited
+binance,BBB,BB,BlackBerry,14.01,15153,bStocks,BTech Holdings Limited
+binance,BEB,BE,Bloom Energy,194.39,44150,bStocks,BTech Holdings Limited
+binance,BMNRB,BMNR,BitMine Immersion,12.12,860738,bStocks,BTech Holdings Limited
+binance,BNCB,BNC,BNB Standard,2.71,199871,bStocks,BTech Holdings Limited
+binance,BOTB,BOT,RoboStrategy,22.81,12814,bStocks,BTech Holdings Limited
+binance,BRKBB,BRKB,"Berkshire Hathaway, class B",586.15,2109,bStocks,BTech Holdings Limited
+binance,BSPB,BSP,Bending Spoons,42.16,8111,bStocks,BTech Holdings Limited
+binance,BYDB,BYDCO,BYD,7.41,29041,bStocks,BTech Holdings Limited
+binance,CBRSB,CBRS,Cerebras Systems,106.92,124536,bStocks,BTech Holdings Limited
+binance,COHRB,COHR,Coherent,229.25,32874,bStocks,BTech Holdings Limited
+binance,COINB,COIN,Coinbase,90.64,201716,bStocks,BTech Holdings Limited
+binance,COSTB,COST,Costco,1054.29,3640,bStocks,BTech Holdings Limited
+binance,CRCLB,CRCL,Circle,42.19,4000384,bStocks,BTech Holdings Limited
+binance,CRDOB,CRDO,Credo Technology,84.78,14159,bStocks,BTech Holdings Limited
+binance,CRMB,CRM,Salesforce,150.36,4843,bStocks,BTech Holdings Limited
+binance,CRWDB,CRWD,CrowdStrike,263.35,25459,bStocks,BTech Holdings Limited
+binance,CRWVB,CRWV,CoreWeave,49.09,43130,bStocks,BTech Holdings Limited
+binance,CYPHB,CYPH,Cypherpunk Technologies,17.62,60309,bStocks,BTech Holdings Limited
+binance,DELLB,DELL,Dell Technologies,343.68,5164,bStocks,BTech Holdings Limited
+binance,DJTB,DJT,Trump Media & Technology,1.68,43198,bStocks,BTech Holdings Limited
+binance,DRAMB,DRAM,Roundhill Memory ETF,36.24,73119,bStocks,BTech Holdings Limited
+binance,EWJB,EWJ,iShares MSCI Japan ETF,88.51,43655,bStocks,BTech Holdings Limited
+binance,EWTB,EWT,iShares MSCI Taiwan ETF,74.14,8763,bStocks,BTech Holdings Limited
+binance,EWYB,EWY,iShares MSCI South Korea ETF,120.71,77609,bStocks,BTech Holdings Limited
+binance,EWZB,EWZ,iShares MSCI Brazil ETF,29.49,3487,bStocks,BTech Holdings Limited
+binance,EWZSB,EWZS,,10.22,2414,bStocks,BTech Holdings Limited
+binance,FLNCB,FLNC,Fluence Energy,5.62,12249,bStocks,BTech Holdings Limited
+binance,FRHCB,FRHC,Freedom Holding,182.4,5688,bStocks,BTech Holdings Limited
+binance,FWDIB,FWDI,Forward Industries,2.44,26264,bStocks,BTech Holdings Limited
+binance,GEVB,GEV,GE Vernova,779.27,5031,bStocks,BTech Holdings Limited
+binance,GIGADEVB,GIGADEV,,24.77,14322,bStocks,BTech Holdings Limited
+binance,GLWB,GLW,Corning,99.09,7436,bStocks,BTech Holdings Limited
+binance,GMEB,GME,GameStop,20.77,3252,bStocks,BTech Holdings Limited
+binance,GOOGLB,GOOGL,Alphabet (Google),274.79,939354,bStocks,BTech Holdings Limited
+binance,GPROB,GPRO,GoPro,0.63,26133,bStocks,BTech Holdings Limited
+binance,GSB,GS,Goldman Sachs,778.89,3172,bStocks,BTech Holdings Limited
+binance,HIMSB,HIMS,Hims & Hers Health,11.73,5280,bStocks,BTech Holdings Limited
+binance,HOODB,HOOD,Robinhood,67.58,52801,bStocks,BTech Holdings Limited
+binance,HPEB,HPE,Hewlett Packard Enterprise,47.61,4668,bStocks,BTech Holdings Limited
+binance,IBITB,IBIT,iShares Bitcoin Trust ETF,26.77,7536,bStocks,BTech Holdings Limited
+binance,IBMB,IBM,IBM,277.48,18365,bStocks,BTech Holdings Limited
+binance,IGVB,IGV,iShares Expanded Tech-Software ETF,102.94,4570,bStocks,BTech Holdings Limited
+binance,INTCB,INTC,Intel,53.79,412344,bStocks,BTech Holdings Limited
+binance,INTWB,INTW,2x Long INTC Daily ETF,4.35,119135,bStocks,BTech Holdings Limited
+binance,IRENB,IREN,IREN,11.96,400857,bStocks,BTech Holdings Limited
+binance,IWMB,IWM,iShares Russell 2000 ETF,257.18,1862,bStocks,BTech Holdings Limited
+binance,JPMB,JPM,JPMorgan,302.72,3879,bStocks,BTech Holdings Limited
+binance,KORUB,KORU,Daily MSCI South Korea Bull 3X Shares,5.35,3770428,bStocks,BTech Holdings Limited
+binance,KSTRB,KSTR,KraneShares SSE STAR Market 50 ETF,17.29,9809,bStocks,BTech Holdings Limited
+binance,KUAISHOUB,KUAISHOU,Kuaishou,2.81,5601,bStocks,BTech Holdings Limited
+binance,LITEB,LITE,Lumentum Holdings,579.74,66826,bStocks,BTech Holdings Limited
+binance,LLYB,LLY,Eli Lilly,1320.08,3720,bStocks,BTech Holdings Limited
+binance,MDBB,MDB,MongoDB,275.38,5311,bStocks,BTech Holdings Limited
+binance,MEITUANB,MEITUAN,Meituan,8.86,5620,bStocks,BTech Holdings Limited
+binance,MELIB,MELI,MercadoLibre,1431.01,3965,bStocks,BTech Holdings Limited
+binance,METAB,META,Meta Platforms,685.35,63998,bStocks,BTech Holdings Limited
+binance,MINIMAXB,MINIMAX,MiniMax Group,21.67,113889,bStocks,BTech Holdings Limited
+binance,MRNAB,MRNA,Moderna,250.46,54411,bStocks,BTech Holdings Limited
+binance,MRVLB,MRVL,Marvell Technology,149.93,115439,bStocks,BTech Holdings Limited
+binance,MSFTB,MSFT,Microsoft,447.57,26434,bStocks,BTech Holdings Limited
+binance,MSTRB,MSTR,Strategy (MicroStrategy),60.81,5758872,bStocks,BTech Holdings Limited
+binance,MUB,MU,Micron Technology,657.26,1130475,bStocks,BTech Holdings Limited
+binance,MUUB,MUU,Daily MU Bull 2X Shares,9.86,146047,bStocks,BTech Holdings Limited
+binance,MVLLB,MVLL,2x Long MRVL Daily ETF,8.37,21455,bStocks,BTech Holdings Limited
+binance,NBISB,NBIS,Nebius Group,82,682040,bStocks,BTech Holdings Limited
+binance,NFLXB,NFLX,Netflix,61.32,21158,bStocks,BTech Holdings Limited
+binance,NOKB,NOK,Nokia,7.99,9057,bStocks,BTech Holdings Limited
+binance,NUB,NU,Nu Holdings,12.54,2674,bStocks,BTech Holdings Limited
+binance,NVDAB,NVDA,NVIDIA,131.77,14950417,bStocks,BTech Holdings Limited
+binance,NVDLB,NVDL,GraniteShares 2x Long NVDA ETF,9.78,42730,bStocks,BTech Holdings Limited
+binance,ORCLB,ORCL,Oracle,106.88,46705,bStocks,BTech Holdings Limited
+binance,PDDB,PDD,PDD Holdings,86,3522,bStocks,BTech Holdings Limited
+binance,PENGB,PENG,Penguin Solutions,34.55,11011,bStocks,BTech Holdings Limited
+binance,PLTRB,PLTR,Palantir,205.64,35754,bStocks,BTech Holdings Limited
+binance,POPMARTB,POPMART,Pop Mart,18.35,9813,bStocks,BTech Holdings Limited
+binance,PYPLB,PYPL,PayPal,53.86,1622,bStocks,BTech Holdings Limited
+binance,QCOMB,QCOM,Qualcomm,155.71,5905,bStocks,BTech Holdings Limited
+binance,QNTB,QNT,Quantinuum,56.24,17249,bStocks,BTech Holdings Limited
+binance,QQQB,QQQ,Invesco QQQ Trust (Nasdaq-100),651.99,1062119,bStocks,BTech Holdings Limited
+binance,RDDTB,RDDT,Reddit,102.58,2935,bStocks,BTech Holdings Limited
+binance,RKLBB,RKLB,Rocket Lab,50.49,29776,bStocks,BTech Holdings Limited
+binance,SECZB,SECZ,Securitize,4.9,38943,bStocks,BTech Holdings Limited
+binance,SHAZB,SHAZ,SharonAI,25.98,19470,bStocks,BTech Holdings Limited
+binance,SKDDB,SKDD,,9.03,50977,bStocks,BTech Holdings Limited
+binance,SKHYB,SKHY,SK Hynix,112.12,458831,bStocks,BTech Holdings Limited
+binance,SKUUB,SKUU,,8.15,11029,bStocks,BTech Holdings Limited
+binance,SMCIB,SMCI,Super Micro Computer,24.73,7367,bStocks,BTech Holdings Limited
+binance,SMHB,SMH,VanEck Semiconductor ETF,419.72,25435,bStocks,BTech Holdings Limited
+binance,SNDKB,SNDK,SanDisk,81.24,2308066,bStocks,BTech Holdings Limited
+binance,SNXXB,SNXX,2X Long SNDK Daily ETF,12.75,683032,bStocks,BTech Holdings Limited
+binance,SOXLB,SOXL,Direxion Daily Semiconductor Bull 3X ETF,31.21,6818824,bStocks,BTech Holdings Limited
+binance,SOXSB,SOXS,Direxion Daily Semiconductor Bear 3X ETF,45.06,2176534,bStocks,BTech Holdings Limited
+binance,SOXXB,SOXX,Semiconductor ETF,132.18,40699,bStocks,BTech Holdings Limited
+binance,SPCXB,SPCX,SpaceX,150.27,2235649,bStocks,BTech Holdings Limited
+binance,SPYB,SPY,SPDR S&P 500 ETF,714.96,243861,bStocks,BTech Holdings Limited
+binance,SQQQB,SQQQ,ProShares UltraPro Short QQQ,43.7,65295,bStocks,BTech Holdings Limited
+binance,STXB,STX,Seagate,582.9,9395,bStocks,BTech Holdings Limited
+binance,TENCENTB,TENCENT,Tencent,44.29,5950,bStocks,BTech Holdings Limited
+binance,TMFB,TMF,Direxion Daily 20+ Year Treasury Bull 3X ETF,25.12,6103,bStocks,BTech Holdings Limited
+binance,TQQQB,TQQQ,ProShares UltraPro QQQ,47.53,805053,bStocks,BTech Holdings Limited
+binance,TSLAB,TSLA,Tesla,387.25,891074,bStocks,BTech Holdings Limited
+binance,TSMB,TSM,TSMC,332.11,143225,bStocks,BTech Holdings Limited
+binance,TTWOB,TTWO,Take-Two Interactive,203.41,4376,bStocks,BTech Holdings Limited
+binance,USARB,USAR,USA Rare Earth,6.22,55105,bStocks,BTech Holdings Limited
+binance,USDEB,USDE,,4.5,23592,bStocks,BTech Holdings Limited
+binance,UVXYB,UVXY,ProShares Ultra VIX Short-Term Futures ETF,18.42,113751,bStocks,BTech Holdings Limited
+binance,VSTB,VST,Vistra,136.6,6567,bStocks,BTech Holdings Limited
+binance,WDCB,WDC,Western Digital,336.13,7775,bStocks,BTech Holdings Limited
+binance,WENB,WEN,Wendy's,10.15,6295,bStocks,BTech Holdings Limited
+binance,XIAOMIB,XIAOMI,Xiaomi,3.06,21412,bStocks,BTech Holdings Limited
+binance,ZHIPUB,ZHIPU,Zhipu AI,41.16,36950,bStocks,BTech Holdings Limited
+binance,ZHONGJIB,ZHONGJI,Zhongji Innolight,51.47,47167,bStocks,BTech Holdings Limited
+binance,ZMB,ZM,Zoom,87.43,2624,bStocks,BTech Holdings Limited
 bitget,rA,A,,181.52,,rToken,Reality
 bitget,rAA,AA,,35.03,,rToken,Reality
 bitget,rAAGIY,AAGIY,,37.49,,rToken,Reality
 bitget,rAAL,AAL,American Airlines,11.93,,rToken,Reality
 bitget,rAAMI,AAMI,,77.69,,rToken,Reality
-bitget,rAAOI,AAOI,Applied Optoelectronics,28.79,,rToken,Reality
+bitget,rAAOI,AAOI,Applied Optoelectronics,28,,rToken,Reality
 bitget,rAAON,AAON,,82.03,,rToken,Reality
 bitget,rAAOX,AAOX,,7.68,,rToken,Reality
 bitget,rAAPD,AAPD,,10.18,,rToken,Reality
-bitget,rAAPL,AAPL,Apple,336.59,,rToken,Reality
+bitget,rAAPL,AAPL,Apple,334.48,,rToken,Reality
 bitget,rAAPU,AAPU,,36.8,,rToken,Reality
 bitget,rAAT,AAT,,19.04,,rToken,Reality
 bitget,rAAUC,AAUC,,20.55,,rToken,Reality
@@ -169,7 +169,7 @@ bitget,rACN,ACN,Accenture,233.5,,rToken,Reality
 bitget,rACT,ACT,,41.54,,rToken,Reality
 bitget,rACWI,ACWI,,149,,rToken,Reality
 bitget,rADAM,ADAM,,4.5,,rToken,Reality
-bitget,rADBE,ADBE,Adobe,201.26,,rToken,Reality
+bitget,rADBE,ADBE,Adobe,201.01,,rToken,Reality
 bitget,rADC,ADC,,71.46,,rToken,Reality
 bitget,rADDYY,ADDYY,,85.68,,rToken,Reality
 bitget,rADEA,ADEA,,17.41,,rToken,Reality
@@ -186,7 +186,7 @@ bitget,rADT,ADT,,9.98,,rToken,Reality
 bitget,rADUS,ADUS,,115.6,,rToken,Reality
 bitget,rAEE,AEE,,107.31,,rToken,Reality
 bitget,rAEG,AEG,,8.62,,rToken,Reality
-bitget,rAEHR,AEHR,Aehr Test Systems,44.16,,rToken,Reality
+bitget,rAEHR,AEHR,Aehr Test Systems,44.02,,rToken,Reality
 bitget,rAEIS,AEIS,,215,,rToken,Reality
 bitget,rAEM,AEM,,164.71,,rToken,Reality
 bitget,rAEO,AEO,,19,,rToken,Reality
@@ -260,13 +260,13 @@ bitget,rALV,ALV,,117.55,,rToken,Reality
 bitget,rALVO,ALVO,,3.17,,rToken,Reality
 bitget,rALX,ALX,,242.74,,rToken,Reality
 bitget,rAMAL,AMAL,,40.97,,rToken,Reality
-bitget,rAMAT,AMAT,Applied Materials,284.83,,rToken,Reality
+bitget,rAMAT,AMAT,Applied Materials,283.42,,rToken,Reality
 bitget,rAMBA,AMBA,,31,,rToken,Reality
 bitget,rAMBP,AMBP,,4.34,,rToken,Reality
 bitget,rAMBQ,AMBQ,,43.57,,rToken,Reality
 bitget,rAMC,AMC,AMC Entertainment,3.59,,rToken,Reality
 bitget,rAMCR,AMCR,,40,,rToken,Reality
-bitget,rAMD,AMD,AMD,464.08,,rToken,Reality
+bitget,rAMD,AMD,AMD,456.17,,rToken,Reality
 bitget,rAMDL,AMDL,,34.18,,rToken,Reality
 bitget,rAME,AME,,234.53,,rToken,Reality
 bitget,rAMG,AMG,,370.61,,rToken,Reality
@@ -288,17 +288,17 @@ bitget,rAMT,AMT,,195.09,,rToken,Reality
 bitget,rAMTB,AMTB,,24.56,,rToken,Reality
 bitget,rAMTM,AMTM,,23.89,,rToken,Reality
 bitget,rAMZD,AMZD,,7.86,,rToken,Reality
-bitget,rAMZN,AMZN,Amazon,268.89,,rToken,Reality
+bitget,rAMZN,AMZN,Amazon,264.1,,rToken,Reality
 bitget,rAMZU,AMZU,,37.2,,rToken,Reality
 bitget,rAN,AN,,175.52,,rToken,Reality
 bitget,rANAB,ANAB,,48.19,,rToken,Reality
 bitget,rANDE,ANDE,,44.04,,rToken,Reality
 bitget,rANDG,ANDG,,47.18,,rToken,Reality
-bitget,rANET,ANET,Arista Networks,227.23,,rToken,Reality
+bitget,rANET,ANET,Arista Networks,227.09,,rToken,Reality
 bitget,rANGX,ANGX,,5.04,,rToken,Reality
 bitget,rANIP,ANIP,,77.01,,rToken,Reality
 bitget,rANRO,ANRO,,31.91,,rToken,Reality
-bitget,rANT,ANT,Anthropic,142.01,,rToken,Reality
+bitget,rANT,ANT,Anthropic,140.01,,rToken,Reality
 bitget,rANTD,ANTD,,4.15,,rToken,Reality
 bitget,rANTO,ANTO,,34.68,,rToken,Reality
 bitget,rAON,AON,,323.66,,rToken,Reality
@@ -311,11 +311,11 @@ bitget,rAPC,APC,,16.69,,rToken,Reality
 bitget,rAPD,APD,,289.08,,rToken,Reality
 bitget,rAPG,APG,,45.42,,rToken,Reality
 bitget,rAPH,APH,,76.3,,rToken,Reality
-bitget,rAPLD,APLD,AppliedDigital,10.64,,rToken,Reality
+bitget,rAPLD,APLD,AppliedDigital,10.38,,rToken,Reality
 bitget,rAPLE,APLE,,18.47,,rToken,Reality
 bitget,rAPMD,APMD,,17.05,,rToken,Reality
 bitget,rAPO,APO,,112.75,,rToken,Reality
-bitget,rAPP,APP,AppLovin,493.71,,rToken,Reality
+bitget,rAPP,APP,AppLovin,492.39,,rToken,Reality
 bitget,rAPPF,APPF,,205.45,,rToken,Reality
 bitget,rAPPN,APPN,,58.13,,rToken,Reality
 bitget,rAPPS,APPS,,7.55,,rToken,Reality
@@ -334,7 +334,7 @@ bitget,rARIS,ARIS,,12.75,,rToken,Reality
 bitget,rARKG,ARKG,,44.15,,rToken,Reality
 bitget,rARKK,ARKK,,73.58,,rToken,Reality
 bitget,rARLO,ARLO,,14.18,,rToken,Reality
-bitget,rARM,ARM,Arm Holdings,170.05,,rToken,Reality
+bitget,rARM,ARM,Arm Holdings,169.26,,rToken,Reality
 bitget,rARMK,ARMK,,59.46,,rToken,Reality
 bitget,rAROC,AROC,,27.72,,rToken,Reality
 bitget,rAROW,AROW,,32.64,,rToken,Reality
@@ -353,13 +353,13 @@ bitget,rASH,ASH,,71.73,,rToken,Reality
 bitget,rASHR,ASHR,,29.03,,rToken,Reality
 bitget,rASIC,ASIC,,25.52,,rToken,Reality
 bitget,rASM,ASM,,3.9,,rToken,Reality
-bitget,rASML,ASML,ASML Holding NV,1352.67,,rToken,Reality
+bitget,rASML,ASML,ASML Holding NV,1351.96,,rToken,Reality
 bitget,rASND,ASND,,258.1,,rToken,Reality
 bitget,rASO,ASO,,56.36,,rToken,Reality
 bitget,rASR,ASR,,240.59,,rToken,Reality
 bitget,rASST,ASST,,12.04,,rToken,Reality
 bitget,rASTH,ASTH,,28.4,,rToken,Reality
-bitget,rASTS,ASTS,AST SpaceMobile,24.54,,rToken,Reality
+bitget,rASTS,ASTS,AST SpaceMobile,23.97,,rToken,Reality
 bitget,rASTX,ASTX,,14.26,,rToken,Reality
 bitget,rASX,ASX,,30.59,,rToken,Reality
 bitget,rATAT,ATAT,,36.62,,rToken,Reality
@@ -392,7 +392,7 @@ bitget,rAVDE,AVDE,,85,,rToken,Reality
 bitget,rAVDV,AVDV,,100.34,,rToken,Reality
 bitget,rAVEM,AVEM,,79.9,,rToken,Reality
 bitget,rAVEX,AVEX,,18.5,,rToken,Reality
-bitget,rAVGO,AVGO,Broadcom,386,,rToken,Reality
+bitget,rAVGO,AVGO,Broadcom,378.34,,rToken,Reality
 bitget,rAVGX,AVGX,,40.36,,rToken,Reality
 bitget,rAVL,AVL,,37.97,,rToken,Reality
 bitget,rAVLN,AVLN,,35.06,,rToken,Reality
@@ -415,7 +415,7 @@ bitget,rAXP,AXP,American Express,299,,rToken,Reality
 bitget,rAXS,AXS,,100.74,,rToken,Reality
 bitget,rAXSM,AXSM,,136.5,,rToken,Reality
 bitget,rAXTA,AXTA,,36.7,,rToken,Reality
-bitget,rAXTI,AXTI,AXT,30.47,,rToken,Reality
+bitget,rAXTI,AXTI,AXT,29.75,,rToken,Reality
 bitget,rAYA,AYA,,21.1,,rToken,Reality
 bitget,rAYI,AYI,,305.07,,rToken,Reality
 bitget,rAZN,AZN,AstraZeneca,175.4,,rToken,Reality
@@ -424,9 +424,9 @@ bitget,rAZTA,AZTA,,48.5,,rToken,Reality
 bitget,rAZUL,AZUL,,4.25,,rToken,Reality
 bitget,rAZZ,AZZ,,122.12,,rToken,Reality
 bitget,rB,B,,34.7,,rToken,Reality
-bitget,rBA,BA,Boeing,158.44,,rToken,Reality
-bitget,rBABA,BABA,Alibaba,81.74,,rToken,Reality
-bitget,rBAC,BAC,Bank of America,46.37,,rToken,Reality
+bitget,rBA,BA,Boeing,158.75,,rToken,Reality
+bitget,rBABA,BABA,Alibaba,80.93,,rToken,Reality
+bitget,rBAC,BAC,Bank of America,46.25,,rToken,Reality
 bitget,rBAH,BAH,,109.39,,rToken,Reality
 bitget,rBAI,BAI,,37.03,,rToken,Reality
 bitget,rBALL,BALL,,64.02,,rToken,Reality
@@ -463,7 +463,7 @@ bitget,rBCPC,BCPC,,155.73,,rToken,Reality
 bitget,rBCRX,BCRX,,6.95,,rToken,Reality
 bitget,rBCSF,BCSF,,9.67,,rToken,Reality
 bitget,rBDX,BDX,,211.2,,rToken,Reality
-bitget,rBE,BE,Bloom Energy,202.85,,rToken,Reality
+bitget,rBE,BE,Bloom Energy,199.22,,rToken,Reality
 bitget,rBEAM,BEAM,,26.46,,rToken,Reality
 bitget,rBEKE,BEKE,,18.37,,rToken,Reality
 bitget,rBELFA,BELFA,,162.26,,rToken,Reality
@@ -522,7 +522,7 @@ bitget,rBLX,BLX,,49.06,,rToken,Reality
 bitget,rBLZE,BLZE,,10.6,,rToken,Reality
 bitget,rBMA,BMA,,58.32,,rToken,Reality
 bitget,rBMI,BMI,,156.93,,rToken,Reality
-bitget,rBMNR,BMNR,BitMine Immersion,12.36,,rToken,Reality
+bitget,rBMNR,BMNR,BitMine Immersion,12.1,,rToken,Reality
 bitget,rBMRN,BMRN,,63.79,,rToken,Reality
 bitget,rBMY,BMY,,55.3,,rToken,Reality
 bitget,rBN,BN,,41.5,,rToken,Reality
@@ -744,9 +744,9 @@ bitget,rCOAG,COAG,,45.81,,rToken,Reality
 bitget,rCOCO,COCO,,56.1,,rToken,Reality
 bitget,rCOF,COF,,166.15,,rToken,Reality
 bitget,rCOGT,COGT,,25.61,,rToken,Reality
-bitget,rCOHR,COHR,Coherent,236.1,,rToken,Reality
+bitget,rCOHR,COHR,Coherent,229.56,,rToken,Reality
 bitget,rCOHU,COHU,,37.12,,rToken,Reality
-bitget,rCOIN,COIN,Coinbase,92.28,,rToken,Reality
+bitget,rCOIN,COIN,Coinbase,90.59,,rToken,Reality
 bitget,rCOKE,COKE,,230.4,,rToken,Reality
 bitget,rCOLB,COLB,,25.23,,rToken,Reality
 bitget,rCOLD,COLD,,14.99,,rToken,Reality
@@ -780,7 +780,7 @@ bitget,rCRC,CRC,,40.88,,rToken,Reality
 bitget,rCRCA,CRCA,,4.05,,rToken,Reality
 bitget,rCRCD,CRCD,,2.96,,rToken,Reality
 bitget,rCRCG,CRCG,,2.83,,rToken,Reality
-bitget,rCRCL,CRCL,Circle,43.21,,rToken,Reality
+bitget,rCRCL,CRCL,Circle,42.16,,rToken,Reality
 bitget,rCRCT,CRCT,,10.03,,rToken,Reality
 bitget,rCRDO,CRDO,Credo Technology,87.3,,rToken,Reality
 bitget,rCRH,CRH,,85.27,,rToken,Reality
@@ -798,8 +798,8 @@ bitget,rCRTO,CRTO,,26.5,,rToken,Reality
 bitget,rCRUS,CRUS,,104,,rToken,Reality
 bitget,rCRVL,CRVL,,85.17,,rToken,Reality
 bitget,rCRVS,CRVS,,9.95,,rToken,Reality
-bitget,rCRWD,CRWD,CrowdStrike,268.01,,rToken,Reality
-bitget,rCRWV,CRWV,CoreWeave,50.62,,rToken,Reality
+bitget,rCRWD,CRWD,CrowdStrike,264.42,,rToken,Reality
+bitget,rCRWV,CRWV,CoreWeave,50.02,,rToken,Reality
 bitget,rCSANY,CSANY,,2.47,,rToken,Reality
 bitget,rCSCO,CSCO,Cisco,134.37,,rToken,Reality
 bitget,rCSGP,CSGP,,30.8,,rToken,Reality
@@ -865,14 +865,14 @@ bitget,rDCO,DCO,,145,,rToken,Reality
 bitget,rDCOM,DCOM,,33.06,,rToken,Reality
 bitget,rDD,DD,,150.28,,rToken,Reality
 bitget,rDDI,DDI,,16.3,,rToken,Reality
-bitget,rDDOG,DDOG,Datadog,200.18,,rToken,Reality
+bitget,rDDOG,DDOG,Datadog,200.17,,rToken,Reality
 bitget,rDDS,DDS,,465.58,,rToken,Reality
 bitget,rDE,DE,,613.29,,rToken,Reality
 bitget,rDEA,DEA,,20.3,,rToken,Reality
 bitget,rDEC,DEC,,12.64,,rToken,Reality
 bitget,rDECK,DECK,,72.22,,rToken,Reality
 bitget,rDEI,DEI,,9.41,,rToken,Reality
-bitget,rDELL,DELL,Dell Technologies,354.33,,rToken,Reality
+bitget,rDELL,DELL,Dell Technologies,352.74,,rToken,Reality
 bitget,rDEO,DEO,,95.67,,rToken,Reality
 bitget,rDFAC,DFAC,,42.66,,rToken,Reality
 bitget,rDFAS,DFAS,,74.35,,rToken,Reality
@@ -928,7 +928,7 @@ bitget,rDOW,DOW,,26.22,,rToken,Reality
 bitget,rDOX,DOX,,46.8,,rToken,Reality
 bitget,rDPC,DPC,,34.27,,rToken,Reality
 bitget,rDPZ,DPZ,,378.11,,rToken,Reality
-bitget,rDRAM,DRAM,Roundhill Memory ETF,37.16,,rToken,Reality
+bitget,rDRAM,DRAM,Roundhill Memory ETF,36.69,,rToken,Reality
 bitget,rDRD,DRD,,22.21,,rToken,Reality
 bitget,rDRH,DRH,,13.88,,rToken,Reality
 bitget,rDRI,DRI,,244.79,,rToken,Reality
@@ -1046,7 +1046,7 @@ bitget,rESS,ESS,,271.8,,rToken,Reality
 bitget,rESTA,ESTA,,63.73,,rToken,Reality
 bitget,rESTC,ESTC,,81,,rToken,Reality
 bitget,rETHA,ETHA,,35.98,,rToken,Reality
-bitget,rETN,ETN,Eaton,323.87,,rToken,Reality
+bitget,rETN,ETN,Eaton,322.93,,rToken,Reality
 bitget,rETON,ETON,,63.58,,rToken,Reality
 bitget,rETOR,ETOR,,17.74,,rToken,Reality
 bitget,rETR,ETR,,104.41,,rToken,Reality
@@ -1064,7 +1064,7 @@ bitget,rEWH,EWH,,22.16,,rToken,Reality
 bitget,rEWJ,EWJ,iShares MSCI Japan ETF,89.55,,rToken,Reality
 bitget,rEWT,EWT,iShares MSCI Taiwan ETF,75.25,,rToken,Reality
 bitget,rEWTX,EWTX,,40.4,,rToken,Reality
-bitget,rEWY,EWY,iShares MSCI South Korea ETF,123.13,,rToken,Reality
+bitget,rEWY,EWY,iShares MSCI South Korea ETF,122.03,,rToken,Reality
 bitget,rEWZ,EWZ,iShares MSCI Brazil ETF,29.92,,rToken,Reality
 bitget,rEXC,EXC,,43.06,,rToken,Reality
 bitget,rEXE,EXE,,83,,rToken,Reality
@@ -1232,7 +1232,7 @@ bitget,rGEN,GEN,,34.5,,rToken,Reality
 bitget,rGENB,GENB,,11.35,,rToken,Reality
 bitget,rGEO,GEO,,32.08,,rToken,Reality
 bitget,rGERN,GERN,,0.97,,rToken,Reality
-bitget,rGEV,GEV,GE Vernova,792.41,,rToken,Reality
+bitget,rGEV,GEV,GE Vernova,789.03,,rToken,Reality
 bitget,rGFF,GFF,,92.17,,rToken,Reality
 bitget,rGFI,GFI,,35.63,,rToken,Reality
 bitget,rGFL,GFL,,38.76,,rToken,Reality
@@ -1265,7 +1265,7 @@ bitget,rGLOB,GLOB,,40.9,,rToken,Reality
 bitget,rGLPI,GLPI,,36.44,,rToken,Reality
 bitget,rGLTR,GLTR,,14.66,,rToken,Reality
 bitget,rGLUE,GLUE,,9.63,,rToken,Reality
-bitget,rGLW,GLW,Corning,101.32,,rToken,Reality
+bitget,rGLW,GLW,Corning,98.97,,rToken,Reality
 bitget,rGLXY,GLXY,Galaxy Digital,9.17,,rToken,Reality
 bitget,rGM,GM,,90.17,,rToken,Reality
 bitget,rGMAB,GMAB,,52.5,,rToken,Reality
@@ -1280,7 +1280,7 @@ bitget,rGO,GO,,10.5,,rToken,Reality
 bitget,rGOLD,GOLD,,34.9,,rToken,Reality
 bitget,rGOLF,GOLF,,80.5,,rToken,Reality
 bitget,rGOOG,GOOG,"Alphabet (Google), class C",277.1,,rToken,Reality
-bitget,rGOOGL,GOOGL,Alphabet (Google),280.57,,rToken,Reality
+bitget,rGOOGL,GOOGL,Alphabet (Google),274.54,,rToken,Reality
 bitget,rGOTU,GOTU,,1.85,,rToken,Reality
 bitget,rGOVT,GOVT,,21.93,,rToken,Reality
 bitget,rGPC,GPC,,116,,rToken,Reality
@@ -1357,7 +1357,7 @@ bitget,rHGV,HGV,,37.82,,rToken,Reality
 bitget,rHHH,HHH,,71.99,,rToken,Reality
 bitget,rHIG,HIG,,128.15,,rToken,Reality
 bitget,rHII,HII,,319.66,,rToken,Reality
-bitget,rHIMS,HIMS,Hims & Hers Health,11.93,,rToken,Reality
+bitget,rHIMS,HIMS,Hims & Hers Health,11.86,,rToken,Reality
 bitget,rHIMX,HIMX,,7.47,,rToken,Reality
 bitget,rHIVE,HIVE,,1.43,,rToken,Reality
 bitget,rHIW,HIW,,27.91,,rToken,Reality
@@ -1382,7 +1382,7 @@ bitget,rHOG,HOG,,29.09,,rToken,Reality
 bitget,rHOMB,HOMB,,25.26,,rToken,Reality
 bitget,rHON,HON,Honeywell,227.45,,rToken,Reality
 bitget,rHONA,HONA,,166.36,,rToken,Reality
-bitget,rHOOD,HOOD,Robinhood,68.77,,rToken,Reality
+bitget,rHOOD,HOOD,Robinhood,67.48,,rToken,Reality
 bitget,rHOPE,HOPE,,10.46,,rToken,Reality
 bitget,rHOS,HOS,,5.44,,rToken,Reality
 bitget,rHPE,HPE,Hewlett Packard Enterprise,48.75,,rToken,Reality
@@ -1435,7 +1435,7 @@ bitget,rIBB,IBB,,217.19,,rToken,Reality
 bitget,rIBCP,IBCP,,30.82,,rToken,Reality
 bitget,rIBIT,IBIT,iShares Bitcoin Trust ETF,27.8,,rToken,Reality
 bitget,rIBKR,IBKR,Interactive Brokers,77.4,,rToken,Reality
-bitget,rIBM,IBM,IBM,278.76,,rToken,Reality
+bitget,rIBM,IBM,IBM,277.8,,rToken,Reality
 bitget,rIBOC,IBOC,,57.96,,rToken,Reality
 bitget,rIBP,IBP,,191.07,,rToken,Reality
 bitget,rIBRX,IBRX,,3.61,,rToken,Reality
@@ -1505,7 +1505,7 @@ bitget,rINSM,INSM,,170.26,,rToken,Reality
 bitget,rINSP,INSP,,55.42,,rToken,Reality
 bitget,rINSW,INSW,,118.07,,rToken,Reality
 bitget,rINTA,INTA,,41.87,,rToken,Reality
-bitget,rINTC,INTC,Intel,54.98,,rToken,Reality
+bitget,rINTC,INTC,Intel,53.75,,rToken,Reality
 bitget,rINTR,INTR,,3.87,,rToken,Reality
 bitget,rINTU,INTU,Intuit,274.6,,rToken,Reality
 bitget,rINTW,INTW,2x Long INTC Daily ETF,4.62,,rToken,Reality
@@ -1513,7 +1513,7 @@ bitget,rINVA,INVA,,18.2,,rToken,Reality
 bitget,rINVH,INVH,,26.91,,rToken,Reality
 bitget,rINVX,INVX,,21.24,,rToken,Reality
 bitget,rIOND,IOND,,57.7,,rToken,Reality
-bitget,rIONQ,IONQ,IonQ,32.06,,rToken,Reality
+bitget,rIONQ,IONQ,IonQ,30.93,,rToken,Reality
 bitget,rIONS,IONS,,26.95,,rToken,Reality
 bitget,rIONX,IONX,,10.1,,rToken,Reality
 bitget,rIOSP,IOSP,,75.74,,rToken,Reality
@@ -1529,14 +1529,14 @@ bitget,rIQV,IQV,,273.45,,rToken,Reality
 bitget,rIR,IR,,82.15,,rToken,Reality
 bitget,rIRDM,IRDM,,48.46,,rToken,Reality
 bitget,rIRE,IRE,,14.6,,rToken,Reality
-bitget,rIREN,IREN,IREN,12.39,,rToken,Reality
+bitget,rIREN,IREN,IREN,11.94,,rToken,Reality
 bitget,rIRM,IRM,,112.72,,rToken,Reality
 bitget,rIRMD,IRMD,,86.63,,rToken,Reality
 bitget,rIRON,IRON,,79.63,,rToken,Reality
 bitget,rIRS,IRS,,11.46,,rToken,Reality
 bitget,rIRT,IRT,,15.07,,rToken,Reality
 bitget,rIRTC,IRTC,,120.66,,rToken,Reality
-bitget,rISRG,ISRG,Intuitive Surgical,429.1,,rToken,Reality
+bitget,rISRG,ISRG,Intuitive Surgical,428.12,,rToken,Reality
 bitget,rIT,IT,,175.83,,rToken,Reality
 bitget,rITA,ITA,iShares U.S. Aerospace & Defense ETF,73.4,,rToken,Reality
 bitget,rITB,ITB,,80.99,,rToken,Reality
@@ -1559,7 +1559,7 @@ bitget,rIVZ,IVZ,,27.24,,rToken,Reality
 bitget,rIWB,IWB,,395.9,,rToken,Reality
 bitget,rIWD,IWD,,252.09,,rToken,Reality
 bitget,rIWF,IWF,,110.72,,rToken,Reality
-bitget,rIWM,IWM,iShares Russell 2000 ETF,259.37,,rToken,Reality
+bitget,rIWM,IWM,iShares Russell 2000 ETF,258.22,,rToken,Reality
 bitget,rIWN,IWN,,194.28,,rToken,Reality
 bitget,rIWO,IWO,,336.96,,rToken,Reality
 bitget,rIWP,IWP,,128.85,,rToken,Reality
@@ -1585,7 +1585,7 @@ bitget,rJBS,JBS,,14.3,,rToken,Reality
 bitget,rJBSS,JBSS,,57.13,,rToken,Reality
 bitget,rJBTM,JBTM,,126.6,,rToken,Reality
 bitget,rJCI,JCI,,139.02,,rToken,Reality
-bitget,rJD,JD,JDcom,26.68,,rToken,Reality
+bitget,rJD,JD,JDcom,26.65,,rToken,Reality
 bitget,rJEF,JEF,,39.88,,rToken,Reality
 bitget,rJEPI,JEPI,,55.83,,rToken,Reality
 bitget,rJEPQ,JEPQ,,53.98,,rToken,Reality
@@ -1726,7 +1726,7 @@ bitget,rLIN,LIN,Linde,499.82,,rToken,Reality
 bitget,rLIND,LIND,,40.43,,rToken,Reality
 bitget,rLION,LION,,13.4,,rToken,Reality
 bitget,rLIT,LIT,,55.54,,rToken,Reality
-bitget,rLITE,LITE,Lumentum Holdings,598.79,,rToken,Reality
+bitget,rLITE,LITE,Lumentum Holdings,598.4,,rToken,Reality
 bitget,rLIVN,LIVN,,94.9,,rToken,Reality
 bitget,rLKFN,LKFN,,50.59,,rToken,Reality
 bitget,rLKFT,LKFT,,33.93,,rToken,Reality
@@ -1737,7 +1737,7 @@ bitget,rLLYVK,LLYVK,,110.59,,rToken,Reality
 bitget,rLMAT,LMAT,,73.7,,rToken,Reality
 bitget,rLMND,LMND,,41.95,,rToken,Reality
 bitget,rLMRI,LMRI,,14.75,,rToken,Reality
-bitget,rLMT,LMT,Lockheed,627.71,,rToken,Reality
+bitget,rLMT,LMT,Lockheed,646.51,,rToken,Reality
 bitget,rLNC,LNC,,38.77,,rToken,Reality
 bitget,rLNG,LNG,Cheniere Energy,312.5,,rToken,Reality
 bitget,rLNN,LNN,,89.89,,rToken,Reality
@@ -1758,7 +1758,7 @@ bitget,rLPX,LPX,,66.55,,rToken,Reality
 bitget,rLQD,LQD,,101.55,,rToken,Reality
 bitget,rLQDA,LQDA,,61.74,,rToken,Reality
 bitget,rLQDT,LQDT,,32.77,,rToken,Reality
-bitget,rLRCX,LRCX,Lam Research,171.42,,rToken,Reality
+bitget,rLRCX,LRCX,Lam Research,171.32,,rToken,Reality
 bitget,rLRN,LRN,,78.14,,rToken,Reality
 bitget,rLSCC,LSCC,,175.7,,rToken,Reality
 bitget,rLSPD,LSPD,,9.28,,rToken,Reality
@@ -1834,7 +1834,7 @@ bitget,rMEDP,MEDP,,650,,rToken,Reality
 bitget,rMELI,MELI,MercadoLibre,1475,,rToken,Reality
 bitget,rMESO,MESO,,10.86,,rToken,Reality
 bitget,rMET,MET,,91.92,,rToken,Reality
-bitget,rMETA,META,Meta Platforms,702,,rToken,Reality
+bitget,rMETA,META,Meta Platforms,685.13,,rToken,Reality
 bitget,rMETU,METU,,26.56,,rToken,Reality
 bitget,rMFA,MFA,,6.08,,rToken,Reality
 bitget,rMFC,MFC,,40.28,,rToken,Reality
@@ -1904,20 +1904,20 @@ bitget,rMRP,MRP,,22.15,,rToken,Reality
 bitget,rMRSH,MRSH,,211.68,,rToken,Reality
 bitget,rMRTN,MRTN,,11.42,,rToken,Reality
 bitget,rMRVI,MRVI,,7.9,,rToken,Reality
-bitget,rMRVL,MRVL,Marvell Technology,154.46,,rToken,Reality
+bitget,rMRVL,MRVL,Marvell Technology,149.71,,rToken,Reality
 bitget,rMRX,MRX,,60.84,,rToken,Reality
 bitget,rMS,MS,,163.35,,rToken,Reality
 bitget,rMSA,MSA,,185.99,,rToken,Reality
 bitget,rMSBI,MSBI,,25.38,,rToken,Reality
 bitget,rMSCI,MSCI,,648.12,,rToken,Reality
 bitget,rMSEX,MSEX,,54.03,,rToken,Reality
-bitget,rMSFT,MSFT,Microsoft,455.43,,rToken,Reality
+bitget,rMSFT,MSFT,Microsoft,447.76,,rToken,Reality
 bitget,rMSFU,MSFU,,27.86,,rToken,Reality
 bitget,rMSGE,MSGE,,79,,rToken,Reality
 bitget,rMSGK,MSGK,,327.14,,rToken,Reality
 bitget,rMSI,MSI,,564.75,,rToken,Reality
 bitget,rMSM,MSM,,118.63,,rToken,Reality
-bitget,rMSTR,MSTR,Strategy (MicroStrategy),62.27,,rToken,Reality
+bitget,rMSTR,MSTR,Strategy (MicroStrategy),60.73,,rToken,Reality
 bitget,rMSTU,MSTU,T-Rex 2X Long MSTR Daily Target ETF,5.3,,rToken,Reality
 bitget,rMSTZ,MSTZ,,8.88,,rToken,Reality
 bitget,rMT,MT,,60.03,,rToken,Reality
@@ -1933,7 +1933,7 @@ bitget,rMTSI,MTSI,,225,,rToken,Reality
 bitget,rMTUM,MTUM,,66.26,,rToken,Reality
 bitget,rMTX,MTX,,53.69,,rToken,Reality
 bitget,rMTZ,MTZ,,185,,rToken,Reality
-bitget,rMU,MU,Micron Technology,673.46,,rToken,Reality
+bitget,rMU,MU,Micron Technology,656.32,,rToken,Reality
 bitget,rMUB,MUB,,101.72,,rToken,Reality
 bitget,rMUD,MUD,,11.5,,rToken,Reality
 bitget,rMUFG,MUFG,,18.66,,rToken,Reality
@@ -1957,7 +1957,7 @@ bitget,rNATL,NATL,,50.01,,rToken,Reality
 bitget,rNAVI,NAVI,,5.98,,rToken,Reality
 bitget,rNAVN,NAVN,,32.45,,rToken,Reality
 bitget,rNBHC,NBHC,,30.06,,rToken,Reality
-bitget,rNBIS,NBIS,Nebius Group,85.04,,rToken,Reality
+bitget,rNBIS,NBIS,Nebius Group,81.99,,rToken,Reality
 bitget,rNBIX,NBIX,,160.77,,rToken,Reality
 bitget,rNBN,NBN,,112.88,,rToken,Reality
 bitget,rNBR,NBR,,76.33,,rToken,Reality
@@ -2009,11 +2009,11 @@ bitget,rNNI,NNI,,112.56,,rToken,Reality
 bitget,rNNN,NNN,,40.22,,rToken,Reality
 bitget,rNOC,NOC,,585.98,,rToken,Reality
 bitget,rNOG,NOG,,20.16,,rToken,Reality
-bitget,rNOK,NOK,Nokia,8.11,,rToken,Reality
+bitget,rNOK,NOK,Nokia,8.01,,rToken,Reality
 bitget,rNOMD,NOMD,,12.18,,rToken,Reality
 bitget,rNOV,NOV,,17.43,,rToken,Reality
 bitget,rNOVT,NOVT,,140.63,,rToken,Reality
-bitget,rNOW,NOW,ServiceNow,81.34,,rToken,Reality
+bitget,rNOW,NOW,ServiceNow,81.14,,rToken,Reality
 bitget,rNP,NP,,28.42,,rToken,Reality
 bitget,rNPK,NPK,,147.7,,rToken,Reality
 bitget,rNPKI,NPKI,,8.35,,rToken,Reality
@@ -2045,7 +2045,7 @@ bitget,rNVAX,NVAX,,7.44,,rToken,Reality
 bitget,rNVCR,NVCR,,12.39,,rToken,Reality
 bitget,rNVCT,NVCT,,17.65,,rToken,Reality
 bitget,rNVD,NVD,,4.55,,rToken,Reality
-bitget,rNVDA,NVDA,NVIDIA,134.23,,rToken,Reality
+bitget,rNVDA,NVDA,NVIDIA,131.51,,rToken,Reality
 bitget,rNVDL,NVDL,GraniteShares 2x Long NVDA ETF,10.17,,rToken,Reality
 bitget,rNVDX,NVDX,,5.7,,rToken,Reality
 bitget,rNVGS,NVGS,,19.94,,rToken,Reality
@@ -2095,7 +2095,7 @@ bitget,rOI,OI,,3.94,,rToken,Reality
 bitget,rOIH,OIH,,347.1,,rToken,Reality
 bitget,rOII,OII,,33.21,,rToken,Reality
 bitget,rOKE,OKE,,93.8,,rToken,Reality
-bitget,rOKLO,OKLO,Oklo,18.99,,rToken,Reality
+bitget,rOKLO,OKLO,Oklo,18.55,,rToken,Reality
 bitget,rOKTA,OKTA,Okta,249.58,,rToken,Reality
 bitget,rOLED,OLED,,73.18,,rToken,Reality
 bitget,rOLLI,OLLI,,97.7,,rToken,Reality
@@ -2123,7 +2123,7 @@ bitget,rOPY,OPY,,79.63,,rToken,Reality
 bitget,rOR,OR,,33.68,,rToken,Reality
 bitget,rORA,ORA,,82.96,,rToken,Reality
 bitget,rORC,ORC,,5.11,,rToken,Reality
-bitget,rORCL,ORCL,Oracle,109.96,,rToken,Reality
+bitget,rORCL,ORCL,Oracle,107.02,,rToken,Reality
 bitget,rORCX,ORCX,,10.13,,rToken,Reality
 bitget,rORI,ORI,,38.55,,rToken,Reality
 bitget,rORIC,ORIC,,8.38,,rToken,Reality
@@ -2186,7 +2186,7 @@ bitget,rPCTY,PCTY,,183.07,,rToken,Reality
 bitget,rPCVX,PCVX,,42.7,,rToken,Reality
 bitget,rPD,PD,,17.15,,rToken,Reality
 bitget,rPDBC,PDBC,,10.8,,rToken,Reality
-bitget,rPDD,PDD,PDD Holdings,86.32,,rToken,Reality
+bitget,rPDD,PDD,PDD Holdings,85.92,,rToken,Reality
 bitget,rPDFS,PDFS,,32.62,,rToken,Reality
 bitget,rPDM,PDM,,9,,rToken,Reality
 bitget,rPDS,PDS,,97.29,,rToken,Reality
@@ -2242,7 +2242,7 @@ bitget,rPLPC,PLPC,,248.08,,rToken,Reality
 bitget,rPLSE,PLSE,,41.65,,rToken,Reality
 bitget,rPLTD,PLTD,,4.03,,rToken,Reality
 bitget,rPLTK,PLTK,,1.9,,rToken,Reality
-bitget,rPLTR,PLTR,Palantir,208.02,,rToken,Reality
+bitget,rPLTR,PLTR,Palantir,205.64,,rToken,Reality
 bitget,rPLTU,PLTU,,63.2,,rToken,Reality
 bitget,rPLUG,PLUG,Plug Power,1.04,,rToken,Reality
 bitget,rPLUS,PLUS,,106.88,,rToken,Reality
@@ -2318,7 +2318,7 @@ bitget,rPYPL,PYPL,PayPal,54.04,,rToken,Reality
 bitget,rPZZA,PZZA,,16.37,,rToken,Reality
 bitget,rQ,Q,,105.5,,rToken,Reality
 bitget,rQBTS,QBTS,D-Wave Quantum,8.46,,rToken,Reality
-bitget,rQCOM,QCOM,Qualcomm,157.47,,rToken,Reality
+bitget,rQCOM,QCOM,Qualcomm,155.6,,rToken,Reality
 bitget,rQCRH,QCRH,,83.05,,rToken,Reality
 bitget,rQFIN,QFIN,,6.68,,rToken,Reality
 bitget,rQGEN,QGEN,,48.47,,rToken,Reality
@@ -2327,9 +2327,9 @@ bitget,rQLD,QLD,,73.53,,rToken,Reality
 bitget,rQLYS,QLYS,,251,,rToken,Reality
 bitget,rQNST,QNST,,19.91,,rToken,Reality
 bitget,rQNT,QNT,Quantinuum,57.44,,rToken,Reality
-bitget,rQQQ,QQQ,Invesco QQQ Trust (Nasdaq-100),660.21,,rToken,Reality
+bitget,rQQQ,QQQ,Invesco QQQ Trust (Nasdaq-100),651.4,,rToken,Reality
 bitget,rQQQI,QQQI,,49.36,,rToken,Reality
-bitget,rQQQM,QQQM,,272.88,,rToken,Reality
+bitget,rQQQM,QQQM,,272.68,,rToken,Reality
 bitget,rQS,QS,,2.52,,rToken,Reality
 bitget,rQSR,QSR,,79.71,,rToken,Reality
 bitget,rQTUM,QTUM,,124,,rToken,Reality
@@ -2393,7 +2393,7 @@ bitget,rRITM,RITM,,8.26,,rToken,Reality
 bitget,rRIVN,RIVN,Rivian,12.69,,rToken,Reality
 bitget,rRJET,RJET,,18.23,,rToken,Reality
 bitget,rRJF,RJF,,150.01,,rToken,Reality
-bitget,rRKLB,RKLB,Rocket Lab,51.51,,rToken,Reality
+bitget,rRKLB,RKLB,Rocket Lab,50.93,,rToken,Reality
 bitget,rRKLX,RKLX,,6.91,,rToken,Reality
 bitget,rRKT,RKT,,14.3,,rToken,Reality
 bitget,rRL,RL,,368.18,,rToken,Reality
@@ -2511,7 +2511,7 @@ bitget,rSGI,SGI,,56.1,,rToken,Reality
 bitget,rSGIOY,SGIOY,,10.1,,rToken,Reality
 bitget,rSGML,SGML,,3.95,,rToken,Reality
 bitget,rSGOL,SGOL,,34.04,,rToken,Reality
-bitget,rSGOV,SGOV,iShares 0-3 Month Treasury Bond ETF,100.45,,rToken,Reality
+bitget,rSGOV,SGOV,iShares 0-3 Month Treasury Bond ETF,100.42,,rToken,Reality
 bitget,rSGRY,SGRY,,27.72,,rToken,Reality
 bitget,rSH,SH,,34.09,,rToken,Reality
 bitget,rSHAK,SHAK,,63.54,,rToken,Reality
@@ -2547,7 +2547,7 @@ bitget,rSKE,SKE,,27.48,,rToken,Reality
 bitget,rSKHSY,SKHSY,,20.24,,rToken,Reality
 bitget,rSKHU,SKHU,,6.47,,rToken,Reality
 bitget,rSKHX,SKHX,,4.97,,rToken,Reality
-bitget,rSKHY,SKHY,SK Hynix,114.88,,rToken,Reality
+bitget,rSKHY,SKHY,SK Hynix,111.95,,rToken,Reality
 bitget,rSKM,SKM,,30.38,,rToken,Reality
 bitget,rSKT,SKT,,36.44,,rToken,Reality
 bitget,rSKUU,SKUU,,8.68,,rToken,Reality
@@ -2566,17 +2566,17 @@ bitget,rSLGN,SLGN,,37.49,,rToken,Reality
 bitget,rSLM,SLM,,14.4,,rToken,Reality
 bitget,rSLOIF,SLOIF,,118.5,,rToken,Reality
 bitget,rSLS,SLS,,10.35,,rToken,Reality
-bitget,rSLV,SLV,iShares Silver Trust,38.09,,rToken,Reality
+bitget,rSLV,SLV,iShares Silver Trust,38.02,,rToken,Reality
 bitget,rSLVM,SLVM,,35.7,,rToken,Reality
 bitget,rSM,SM,,29.76,,rToken,Reality
 bitget,rSMA,SMA,,38.24,,rToken,Reality
 bitget,rSMBC,SMBC,,57.52,,rToken,Reality
 bitget,rSMC,SMC,,39.31,,rToken,Reality
 bitget,rSMCAY,SMCAY,,19.46,,rToken,Reality
-bitget,rSMCI,SMCI,Super Micro Computer,25.44,,rToken,Reality
+bitget,rSMCI,SMCI,Super Micro Computer,25.42,,rToken,Reality
 bitget,rSMDS,SMDS,,10.09,,rToken,Reality
 bitget,rSMG,SMG,,49.22,,rToken,Reality
-bitget,rSMH,SMH,VanEck Semiconductor ETF,429.18,,rToken,Reality
+bitget,rSMH,SMH,VanEck Semiconductor ETF,427.61,,rToken,Reality
 bitget,rSMMT,SMMT,,21.41,,rToken,Reality
 bitget,rSMNNY,SMNNY,,12.55,,rToken,Reality
 bitget,rSMPL,SMPL,,12.85,,rToken,Reality
@@ -2586,14 +2586,14 @@ bitget,rSN,SN,,239,,rToken,Reality
 bitget,rSNA,SNA,,343.63,,rToken,Reality
 bitget,rSNAP,SNAP,,5.61,,rToken,Reality
 bitget,rSNDA,SNDA,,41.38,,rToken,Reality
-bitget,rSNDK,SNDK,SanDisk,82.99,,rToken,Reality
+bitget,rSNDK,SNDK,SanDisk,81.08,,rToken,Reality
 bitget,rSNDQ,SNDQ,,27.89,,rToken,Reality
 bitget,rSNDR,SNDR,,27.37,,rToken,Reality
 bitget,rSNDU,SNDU,,2.53,,rToken,Reality
 bitget,rSNDX,SNDX,,7.53,,rToken,Reality
 bitget,rSNEX,SNEX,,35.73,,rToken,Reality
 bitget,rSNN,SNN,,31.53,,rToken,Reality
-bitget,rSNOW,SNOW,Snowflake,312.56,,rToken,Reality
+bitget,rSNOW,SNOW,Snowflake,311.93,,rToken,Reality
 bitget,rSNPHY,SNPHY,,11.71,,rToken,Reality
 bitget,rSNPS,SNPS,,405.14,,rToken,Reality
 bitget,rSNX,SNX,,241.34,,rToken,Reality
@@ -2602,7 +2602,7 @@ bitget,rSNY,SNY,,53.22,,rToken,Reality
 bitget,rSO,SO,,93.25,,rToken,Reality
 bitget,rSOBKY,SOBKY,,15.77,,rToken,Reality
 bitget,rSOBO,SOBO,,36.25,,rToken,Reality
-bitget,rSOFI,SOFI,SoFi Technologies,12.59,,rToken,Reality
+bitget,rSOFI,SOFI,SoFi Technologies,12.58,,rToken,Reality
 bitget,rSOJC,SOJC,,17.85,,rToken,Reality
 bitget,rSOLS,SOLS,,67.5,,rToken,Reality
 bitget,rSOLV,SOLV,,88.35,,rToken,Reality
@@ -2611,14 +2611,14 @@ bitget,rSON,SON,,43.5,,rToken,Reality
 bitget,rSONO,SONO,,19.32,,rToken,Reality
 bitget,rSONY,SONY,Sony,26.11,,rToken,Reality
 bitget,rSOUN,SOUN,SoundHound AI,2.48,,rToken,Reality
-bitget,rSOXL,SOXL,Direxion Daily Semiconductor Bull 3X ETF,33.14,,rToken,Reality
+bitget,rSOXL,SOXL,Direxion Daily Semiconductor Bull 3X ETF,31.12,,rToken,Reality
 bitget,rSOXQ,SOXQ,,73.46,,rToken,Reality
-bitget,rSOXS,SOXS,Direxion Daily Semiconductor Bear 3X ETF,42.59,,rToken,Reality
-bitget,rSOXX,SOXX,Semiconductor ETF,134.91,,rToken,Reality
+bitget,rSOXS,SOXS,Direxion Daily Semiconductor Bear 3X ETF,44.99,,rToken,Reality
+bitget,rSOXX,SOXX,Semiconductor ETF,132.19,,rToken,Reality
 bitget,rSPB,SPB,,65.38,,rToken,Reality
 bitget,rSPCE,SPCE,Virgin Galactic,1.09,,rToken,Reality
 bitget,rSPCH,SPCH,,9,,rToken,Reality
-bitget,rSPCX,SPCX,SpaceX,152.54,,rToken,Reality
+bitget,rSPCX,SPCX,SpaceX,150.18,,rToken,Reality
 bitget,rSPDN,SPDN,,8.92,,rToken,Reality
 bitget,rSPDW,SPDW,,46.78,,rToken,Reality
 bitget,rSPEM,SPEM,,45.65,,rToken,Reality
@@ -2631,7 +2631,7 @@ bitget,rSPHY,SPHY,,22.05,,rToken,Reality
 bitget,rSPIB,SPIB,,32.13,,rToken,Reality
 bitget,rSPLV,SPLV,,74.9,,rToken,Reality
 bitget,rSPMD,SPMD,,61.51,,rToken,Reality
-bitget,rSPMO,SPMO,,125.65,,rToken,Reality
+bitget,rSPMO,SPMO,,125.52,,rToken,Reality
 bitget,rSPNT,SPNT,,26,,rToken,Reality
 bitget,rSPOT,SPOT,Spotify,623.14,,rToken,Reality
 bitget,rSPSB,SPSB,,29.44,,rToken,Reality
@@ -2643,13 +2643,13 @@ bitget,rSPXC,SPXC,,151.5,,rToken,Reality
 bitget,rSPXL,SPXL,,215.28,,rToken,Reality
 bitget,rSPXS,SPXS,,27.91,,rToken,Reality
 bitget,rSPXU,SPXU,,38.68,,rToken,Reality
-bitget,rSPY,SPY,SPDR S&P 500 ETF,721.86,,rToken,Reality
+bitget,rSPY,SPY,SPDR S&P 500 ETF,716.51,,rToken,Reality
 bitget,rSPYG,SPYG,,109.33,,rToken,Reality
 bitget,rSPYI,SPYI,,50.1,,rToken,Reality
 bitget,rSPYM,SPYM,,85,,rToken,Reality
 bitget,rSPYV,SPYV,,62.51,,rToken,Reality
 bitget,rSQM,SQM,,47.38,,rToken,Reality
-bitget,rSQQQ,SQQQ,ProShares UltraPro Short QQQ,41.89,,rToken,Reality
+bitget,rSQQQ,SQQQ,ProShares UltraPro Short QQQ,43.61,,rToken,Reality
 bitget,rSRAD,SRAD,,13.28,,rToken,Reality
 bitget,rSRCE,SRCE,,74.64,,rToken,Reality
 bitget,rSRE,SRE,,76.5,,rToken,Reality
@@ -2685,7 +2685,7 @@ bitget,rSTNE,STNE,,7.14,,rToken,Reality
 bitget,rSTNG,STNG,,84.29,,rToken,Reality
 bitget,rSTOK,STOK,,31.26,,rToken,Reality
 bitget,rSTRA,STRA,,50.27,,rToken,Reality
-bitget,rSTRC,STRC,Strategy preferred stock (STRC),99.31,,rToken,Reality
+bitget,rSTRC,STRC,Strategy preferred stock (STRC),99.04,,rToken,Reality
 bitget,rSTRD,STRD,,65.25,,rToken,Reality
 bitget,rSTRF,STRF,,95.49,,rToken,Reality
 bitget,rSTRK,STRK,,64,,rToken,Reality
@@ -2694,7 +2694,7 @@ bitget,rSTT,STT,,153.56,,rToken,Reality
 bitget,rSTUB,STUB,,4.15,,rToken,Reality
 bitget,rSTVN,STVN,,15.08,,rToken,Reality
 bitget,rSTWD,STWD,,10.7,,rToken,Reality
-bitget,rSTX,STX,Seagate,601.22,,rToken,Reality
+bitget,rSTX,STX,Seagate,589.96,,rToken,Reality
 bitget,rSTZ,STZ,,127.12,,rToken,Reality
 bitget,rSU,SU,,69,,rToken,Reality
 bitget,rSUHJY,SUHJY,,13.57,,rToken,Reality
@@ -2791,7 +2791,7 @@ bitget,rTKC,TKC,,3.97,,rToken,Reality
 bitget,rTKR,TKR,,107,,rToken,Reality
 bitget,rTLK,TLK,,11.41,,rToken,Reality
 bitget,rTLN,TLN,,437.79,,rToken,Reality
-bitget,rTLT,TLT,iShares 20+ Year Treasury Bond ETF,77.58,,rToken,Reality
+bitget,rTLT,TLT,iShares 20+ Year Treasury Bond ETF,77.19,,rToken,Reality
 bitget,rTLX,TLX,,8.36,,rToken,Reality
 bitget,rTM,TM,,222.23,,rToken,Reality
 bitget,rTMC,TMC,,2.31,,rToken,Reality
@@ -2816,7 +2816,7 @@ bitget,rTPB,TPB,,52.87,,rToken,Reality
 bitget,rTPG,TPG,,45.71,,rToken,Reality
 bitget,rTPL,TPL,,273.73,,rToken,Reality
 bitget,rTPR,TPR,,132,,rToken,Reality
-bitget,rTQQQ,TQQQ,ProShares UltraPro QQQ,49.53,,rToken,Reality
+bitget,rTQQQ,TQQQ,ProShares UltraPro QQQ,47.5,,rToken,Reality
 bitget,rTR,TR,,34.15,,rToken,Reality
 bitget,rTRAX,TRAX,,46.34,,rToken,Reality
 bitget,rTREX,TREX,,49.14,,rToken,Reality
@@ -2847,12 +2847,12 @@ bitget,rTSCO,TSCO,,35.34,,rToken,Reality
 bitget,rTSDD,TSDD,,4.41,,rToken,Reality
 bitget,rTSEM,TSEM,Tower Semiconductor,124.52,,rToken,Reality
 bitget,rTSHA,TSHA,,4.21,,rToken,Reality
-bitget,rTSLA,TSLA,Tesla,393.14,,rToken,Reality
+bitget,rTSLA,TSLA,Tesla,386.54,,rToken,Reality
 bitget,rTSLG,TSLG,,4.89,,rToken,Reality
 bitget,rTSLL,TSLL,Direxion Daily TSLA Bull 2X ETF,9.64,,rToken,Reality
 bitget,rTSLQ,TSLQ,,11.17,,rToken,Reality
 bitget,rTSLX,TSLX,,16.49,,rToken,Reality
-bitget,rTSM,TSM,TSMC,337.12,,rToken,Reality
+bitget,rTSM,TSM,TSMC,331.73,,rToken,Reality
 bitget,rTSMX,TSMX,,35.75,,rToken,Reality
 bitget,rTSN,TSN,,64.2,,rToken,Reality
 bitget,rTT,TT,,379.03,,rToken,Reality
@@ -2865,7 +2865,7 @@ bitget,rTTEK,TTEK,,34.79,,rToken,Reality
 bitget,rTTI,TTI,,5.46,,rToken,Reality
 bitget,rTTMI,TTMI,TTM Technologies,65.59,,rToken,Reality
 bitget,rTTNDY,TTNDY,,88.57,,rToken,Reality
-bitget,rTTWO,TTWO,Take-Two Interactive,205.46,,rToken,Reality
+bitget,rTTWO,TTWO,Take-Two Interactive,203.89,,rToken,Reality
 bitget,rTU,TU,,9.96,,rToken,Reality
 bitget,rTUYA,TUYA,,1.47,,rToken,Reality
 bitget,rTV,TV,,1.94,,rToken,Reality
@@ -2940,7 +2940,7 @@ bitget,rUSHY,USHY,,34.85,,rToken,Reality
 bitget,rUSIG,USIG,,48.6,,rToken,Reality
 bitget,rUSLM,USLM,,101.62,,rToken,Reality
 bitget,rUSMV,USMV,,102.1,,rToken,Reality
-bitget,rUSO,USO,United States Oil Fund,138.89,,rToken,Reality
+bitget,rUSO,USO,United States Oil Fund,148.85,,rToken,Reality
 bitget,rUSPH,USPH,,97.04,,rToken,Reality
 bitget,rUTHR,UTHR,,552.56,,rToken,Reality
 bitget,rUTI,UTI,,27.7,,rToken,Reality
@@ -3011,7 +3011,7 @@ bitget,rVNT,VNT,,43.7,,rToken,Reality
 bitget,rVO,VO,,79.3,,rToken,Reality
 bitget,rVOD,VOD,,16.05,,rToken,Reality
 bitget,rVONG,VONG,,114.21,,rToken,Reality
-bitget,rVOO,VOO,Vanguard S&P 500 ETF,666.04,,rToken,Reality
+bitget,rVOO,VOO,Vanguard S&P 500 ETF,666.24,,rToken,Reality
 bitget,rVOOG,VOOG,,75.82,,rToken,Reality
 bitget,rVOR,VOR,,19.08,,rToken,Reality
 bitget,rVOT,VOT,,288.18,,rToken,Reality
@@ -3022,7 +3022,7 @@ bitget,rVRDN,VRDN,,38.61,,rToken,Reality
 bitget,rVREX,VREX,,18.39,,rToken,Reality
 bitget,rVRSK,VRSK,,213.49,,rToken,Reality
 bitget,rVRSN,VRSN,,350.19,,rToken,Reality
-bitget,rVRT,VRT,Vertiv,175.3,,rToken,Reality
+bitget,rVRT,VRT,Vertiv,172.53,,rToken,Reality
 bitget,rVRTX,VRTX,,512,,rToken,Reality
 bitget,rVSAT,VSAT,,58.51,,rToken,Reality
 bitget,rVSEC,VSEC,,184.84,,rToken,Reality
@@ -3069,7 +3069,7 @@ bitget,rWCCB,WCCB,,55.98,,rToken,Reality
 bitget,rWCN,WCN,,172.2,,rToken,Reality
 bitget,rWD,WD,,48.04,,rToken,Reality
 bitget,rWDAY,WDAY,,166.88,,rToken,Reality
-bitget,rWDC,WDC,Western Digital,345.22,,rToken,Reality
+bitget,rWDC,WDC,Western Digital,341.18,,rToken,Reality
 bitget,rWDFC,WDFC,,218.52,,rToken,Reality
 bitget,rWDS,WDS,,21.99,,rToken,Reality
 bitget,rWEC,WEC,,116,,rToken,Reality
@@ -3161,7 +3161,7 @@ bitget,rXME,XME,,87.85,,rToken,Reality
 bitget,rXMTR,XMTR,,114.33,,rToken,Reality
 bitget,rXNCR,XNCR,,34.36,,rToken,Reality
 bitget,rXNDU,XNDU,,2.98,,rToken,Reality
-bitget,rXOM,XOM,Exxon Mobil,163.87,,rToken,Reality
+bitget,rXOM,XOM,Exxon Mobil,172.89,,rToken,Reality
 bitget,rXOP,XOP,SPDR S&P Oil & Gas Exploration ETF,166.67,,rToken,Reality
 bitget,rXP,XP,,16.18,,rToken,Reality
 bitget,rXPEL,XPEL,,34.14,,rToken,Reality
@@ -3205,199 +3205,199 @@ bitget,rZTS,ZTS,,82.11,,rToken,Reality
 bitget,rZVRA,ZVRA,,8.63,,rToken,Reality
 bitget,rZWS,ZWS,,44.73,,rToken,Reality
 bitget,rZYME,ZYME,,24.33,,rToken,Reality
-bybit,AAPLX,AAPL,Apple,338.04,8774,xStocks,Backed Assets (JE) Limited
-bybit,AMZNX,AMZN,Amazon,269.06,2926,xStocks,Backed Assets (JE) Limited
-bybit,COINX,COIN,Coinbase,92.56,684580,xStocks,Backed Assets (JE) Limited
-bybit,CRCLX,CRCL,Circle,43.07,143693,xStocks,Backed Assets (JE) Limited
-bybit,GOOGLX,GOOGL,Alphabet (Google),281.12,5748,xStocks,Backed Assets (JE) Limited
-bybit,HOODX,HOOD,Robinhood,68.87,64002,xStocks,Backed Assets (JE) Limited
-bybit,MCDX,MCD,McDonald's,,315,xStocks,Backed Assets (JE) Limited
-bybit,METAX,META,Meta Platforms,704.7,1823,xStocks,Backed Assets (JE) Limited
-bybit,NVDAX,NVDA,NVIDIA,134.64,158134,xStocks,Backed Assets (JE) Limited
-bybit,SPCXX,SPCX,SpaceX,152.81,405586,xStocks,Backed Assets (JE) Limited
-bybit,TSLAX,TSLA,Tesla,393.4,63418,xStocks,Backed Assets (JE) Limited
-gate,AAPLG,AAPL,Apple,337.14,1816197,gStocks,Gate
-gate,AAPLON,AAPL,Apple,336.36,63918,Ondo,Ondo Global Markets (BVI) Limited
-gate,AAPLX,AAPL,Apple,336.96,5590,xStocks,Backed Assets (JE) Limited
-gate,ABBVG,ABBV,AbbVie,291,1246,gStocks,Gate
-gate,ABBVX,ABBV,AbbVie,291.44,1977,xStocks,Backed Assets (JE) Limited
-gate,ABTON,ABT,Abbott,112.14,16670,Ondo,Ondo Global Markets (BVI) Limited
-gate,ABTX,ABT,Abbott,111.05,1974,xStocks,Backed Assets (JE) Limited
-gate,ACNON,ACN,Accenture,233.43,17070,Ondo,Ondo Global Markets (BVI) Limited
-gate,ACNX,ACN,Accenture,232.21,2627,xStocks,Backed Assets (JE) Limited
-gate,AGGON,AGG,iShares Core US Aggregate Bond ETF,94.58,19319,Ondo,Ondo Global Markets (BVI) Limited
-gate,AMATG,AMAT,Applied Materials,285.55,31176,gStocks,Gate
-gate,AMDG,AMD,AMD,464.13,568165,gStocks,Gate
-gate,AMDON,AMD,AMD,464.21,38760,Ondo,Ondo Global Markets (BVI) Limited
-gate,AMZNG,AMZN,Amazon,269.02,1226798,gStocks,Gate
-gate,AMZNON,AMZN,Amazon,269.23,40392,Ondo,Ondo Global Markets (BVI) Limited
-gate,AMZNX,AMZN,Amazon,269.21,2832,xStocks,Backed Assets (JE) Limited
-gate,ANTG,ANT,Anthropic,142.16,387631,gStocks,Gate
-gate,ANTON,ANT,Anthropic,141.88,81689,Ondo,Ondo Global Markets (BVI) Limited
-gate,ANTX,ANT,Anthropic,142.03,20303,xStocks,Backed Assets (JE) Limited
-gate,ARMG,ARM,Arm Holdings,170.39,28212,gStocks,Gate
-gate,AVGOG,AVGO,Broadcom,386.05,573451,gStocks,Gate
-gate,AVGOON,AVGO,Broadcom,386.54,36260,Ondo,Ondo Global Markets (BVI) Limited
-gate,AVGOX,AVGO,Broadcom,379.61,2906,xStocks,Backed Assets (JE) Limited
-gate,AXTIG,AXTI,AXT,,181,gStocks,Gate
-gate,AZNX,AZN,AstraZeneca,175.95,1275,xStocks,Backed Assets (JE) Limited
-gate,BABAON,BABA,Alibaba,81.88,36303,Ondo,Ondo Global Markets (BVI) Limited
-gate,BACG,BAC,Bank of America,46.38,4362,gStocks,Gate
-gate,BEG,BE,Bloom Energy,202.87,12873,gStocks,Gate
-gate,BLKDIGON,BLKDIG,Ondo Diversified Growth Powered by BlackRock,4.668,5884,Ondo,Ondo Global Markets (BVI) Limited
-gate,BLKGRWON,BLKGRW,Ondo High Growth Powered by BlackRock,4.633,929,Ondo,Ondo Global Markets (BVI) Limited
-gate,BLKHION,BLKHI,Ondo High Income Powered by BlackRock,4.896,2030,Ondo,Ondo Global Markets (BVI) Limited
-gate,BRAINON,BRAIN,Ondo AI Leaders Portfolio,4.133,4944,Ondo,Ondo Global Markets (BVI) Limited
-gate,BRKBG,BRKB,"Berkshire Hathaway, class B",587.41,64979,gStocks,Gate
-gate,BTGOON,BTGO,BitGo Holdings,,355,Ondo,Ondo Global Markets (BVI) Limited
-gate,CATG,CAT,Caterpillar,566.61,16475,gStocks,Gate
-gate,CBRSG,CBRS,Cerebras Systems,109.47,11465,gStocks,Gate
-gate,CMCSAX,CMCSA,Comcast,27.16,596,xStocks,Backed Assets (JE) Limited
-gate,COIN,COIN,Coinbase,92.42,66161,,
-gate,COING,COIN,Coinbase,92.42,33042,gStocks,Gate
-gate,COINON,COIN,Coinbase,92.66,27215,Ondo,Ondo Global Markets (BVI) Limited
-gate,COINX,COIN,Coinbase,92.42,36976,xStocks,Backed Assets (JE) Limited
-gate,COSTG,COST,Costco,1052.8,27362,gStocks,Gate
-gate,CRCLG,CRCL,Circle,43.05,6348,gStocks,Gate
-gate,CRCLON,CRCL,Circle,43.26,9670,Ondo,Ondo Global Markets (BVI) Limited
-gate,CRCLX,CRCL,Circle,43.24,43220,xStocks,Backed Assets (JE) Limited
-gate,CRWDX,CRWD,CrowdStrike,270.85,3172,xStocks,Backed Assets (JE) Limited
-gate,CRWVG,CRWV,CoreWeave,50.67,38030,gStocks,Gate
-gate,CSCOG,CSCO,Cisco,134.09,259026,gStocks,Gate
-gate,CSCOON,CSCO,Cisco,134.97,46699,Ondo,Ondo Global Markets (BVI) Limited
-gate,CSCOX,CSCO,Cisco,133.53,2423,xStocks,Backed Assets (JE) Limited
-gate,CVXG,CVX,Chevron,214.96,65215,gStocks,Gate
-gate,CVXON,CVX,Chevron,216.47,35235,Ondo,Ondo Global Markets (BVI) Limited
-gate,DELLG,DELL,Dell Technologies,354.53,6308,gStocks,Gate
-gate,DFDVX,DFDV,DeFi Development,1.75,582,xStocks,Backed Assets (JE) Limited
-gate,DHRX,DHR,Danaher,236.94,1005,xStocks,Backed Assets (JE) Limited
-gate,DRAMG,DRAM,Roundhill Memory ETF,37.27,3526,gStocks,Gate
-gate,EWYG,EWY,iShares MSCI South Korea ETF,123.14,9218,gStocks,Gate
-gate,FLNCG,FLNC,Fluence Energy,,71,gStocks,Gate
-gate,GEG,GE,General Electric,341.4,25548,gStocks,Gate
-gate,GLDX,GLD,SPDR Gold Shares,328.53,4130,xStocks,Backed Assets (JE) Limited
-gate,GLWG,GLW,Corning,101.31,1122,gStocks,Gate
-gate,GOOGLG,GOOGL,Alphabet (Google),280.71,849177,gStocks,Gate
-gate,GOOGLON,GOOGL,Alphabet (Google),280.43,52035,Ondo,Ondo Global Markets (BVI) Limited
-gate,GOOGLX,GOOGL,Alphabet (Google),280.62,1819,xStocks,Backed Assets (JE) Limited
-gate,GSG,GS,Goldman Sachs,798.84,7168,gStocks,Gate
-gate,HDG,HD,Home Depot,322.47,4080,gStocks,Gate
-gate,HDX,HD,Home Depot,322.33,2531,xStocks,Backed Assets (JE) Limited
-gate,HONX,HON,Honeywell,234.05,682,xStocks,Backed Assets (JE) Limited
-gate,HOODG,HOOD,Robinhood,68.91,1717,gStocks,Gate
-gate,HOODON,HOOD,Robinhood,68.83,29162,Ondo,Ondo Global Markets (BVI) Limited
-gate,HOODX,HOOD,Robinhood,68.79,2676,xStocks,Backed Assets (JE) Limited
-gate,HSBCG,HSBC,HSBC Holdings,,35,gStocks,Gate
-gate,IAUON,IAU,iShares Gold Trust,67.22,20257,Ondo,Ondo Global Markets (BVI) Limited
-gate,IBMG,IBM,IBM,279.13,11801,gStocks,Gate
-gate,IEFAON,IEFA,MSCI EAFE,92.98,11898,Ondo,Ondo Global Markets (BVI) Limited
-gate,INTCG,INTC,Intel,55.05,213197,gStocks,Gate
-gate,INTWG,INTW,2x Long INTC Daily ETF,4.584,976,gStocks,Gate
-gate,IVVG,IVV,iShares Core S&P 500 ETF,727.87,162212,gStocks,Gate
-gate,JNJG,JNJ,Johnson & Johnson,256.5,9599,gStocks,Gate
-gate,JPMG,JPM,JPMorgan,304.91,53372,gStocks,Gate
-gate,JPMON,JPM,JPMorgan,302.64,55844,Ondo,Ondo Global Markets (BVI) Limited
-gate,KOG,KO,Coca-Cola,93.55,9080,gStocks,Gate
-gate,KOON,KO,Coca-Cola,94.12,37560,Ondo,Ondo Global Markets (BVI) Limited
-gate,KOX,KO,Coca-Cola,93.48,1874,xStocks,Backed Assets (JE) Limited
-gate,KORUG,KORU,Daily MSCI South Korea Bull 3X Shares,5.669,2518,gStocks,Gate
-gate,LITEG,LITE,Lumentum Holdings,598.97,16463,gStocks,Gate
-gate,LLYG,LLY,Eli Lilly,1327.21,113552,gStocks,Gate
-gate,LLYON,LLY,Eli Lilly,1325.87,44964,Ondo,Ondo Global Markets (BVI) Limited
-gate,LLYX,LLY,Eli Lilly,1330.73,2396,xStocks,Backed Assets (JE) Limited
-gate,LMTON,LMT,Lockheed,633.46,24424,Ondo,Ondo Global Markets (BVI) Limited
-gate,LRCXG,LRCX,Lam Research,171.81,38678,gStocks,Gate
-gate,MAON,MA,Mastercard,639.37,13873,Ondo,Ondo Global Markets (BVI) Limited
-gate,MAX,MA,Mastercard,654.57,3139,xStocks,Backed Assets (JE) Limited
-gate,MAG7XON,MAG7X,Ondo Magnificent 7 and Crypto Portfolio,4.715,13356,Ondo,Ondo Global Markets (BVI) Limited
-gate,MCDON,MCD,McDonald's,287.13,16457,Ondo,Ondo Global Markets (BVI) Limited
-gate,MCDX,MCD,McDonald's,280.91,938,xStocks,Backed Assets (JE) Limited
-gate,METAG,META,Meta Platforms,702.48,2033369,gStocks,Gate
-gate,METAON,META,Meta Platforms,700.64,64398,Ondo,Ondo Global Markets (BVI) Limited
-gate,METAX,META,Meta Platforms,702.18,2525,xStocks,Backed Assets (JE) Limited
-gate,MINIMAXG,MINIMAX,MiniMax Group,22.1,108792,gStocks,Gate
-gate,MRVLG,MRVL,Marvell Technology,154.46,72918,gStocks,Gate
-gate,MSFTG,MSFT,Microsoft,455.84,809266,gStocks,Gate
-gate,MSFTON,MSFT,Microsoft,455.83,40620,Ondo,Ondo Global Markets (BVI) Limited
-gate,MSTRG,MSTR,Strategy (MicroStrategy),62.34,73738,gStocks,Gate
-gate,MSTRON,MSTR,Strategy (MicroStrategy),62.19,15904,Ondo,Ondo Global Markets (BVI) Limited
-gate,MSTRX,MSTR,Strategy (MicroStrategy),62.21,48780,xStocks,Backed Assets (JE) Limited
-gate,MUG,MU,Micron Technology,674.92,1340412,gStocks,Gate
-gate,MUUG,MUU,Daily MU Bull 2X Shares,10.416,977,gStocks,Gate
-gate,MVLLG,MVLL,2x Long MRVL Daily ETF,8.934,5967,gStocks,Gate
-gate,NBISG,NBIS,Nebius Group,85.54,6695,gStocks,Gate
-gate,NFLXG,NFLX,Netflix,62.04,255930,gStocks,Gate
-gate,NFLXON,NFLX,Netflix,62.06,26619,Ondo,Ondo Global Markets (BVI) Limited
-gate,NFLXX,NFLX,Netflix,61.98,4180,xStocks,Backed Assets (JE) Limited
-gate,NVDAG,NVDA,NVIDIA,134.46,2212459,gStocks,Gate
-gate,NVDAON,NVDA,NVIDIA,134.25,42507,Ondo,Ondo Global Markets (BVI) Limited
-gate,NVDAX,NVDA,NVIDIA,134.47,16176,xStocks,Backed Assets (JE) Limited
-gate,OPENAI,OPENAI,,870.2,2148,,
-gate,ORCLG,ORCL,Oracle,109.97,105994,gStocks,Gate
-gate,PEPON,PEP,PepsiCo,138.98,47499,Ondo,Ondo Global Markets (BVI) Limited
-gate,PEPX,PEP,PepsiCo,140.08,1567,xStocks,Backed Assets (JE) Limited
-gate,PG,PG,Procter & Gamble,172.61,79120,gStocks,Gate
-gate,PGG,PG,Procter & Gamble,172.61,7642,gStocks,Gate
-gate,PGON,PG,Procter & Gamble,172.54,75165,Ondo,Ondo Global Markets (BVI) Limited
-gate,PGX,PG,Procter & Gamble,172.24,825,xStocks,Backed Assets (JE) Limited
-gate,PLTRG,PLTR,Palantir,208.21,276066,gStocks,Gate
-gate,PLTRON,PLTR,Palantir,208.28,51839,Ondo,Ondo Global Markets (BVI) Limited
-gate,PMX,PM,Philip Morris,187.57,772,xStocks,Backed Assets (JE) Limited
-gate,QCOMG,QCOM,Qualcomm,157.62,1968,gStocks,Gate
-gate,QNTG,QNT,Quantinuum,,379,gStocks,Gate
-gate,QQQG,QQQ,Invesco QQQ Trust (Nasdaq-100),661.26,2227477,gStocks,Gate
-gate,QQQON,QQQ,Invesco QQQ Trust (Nasdaq-100),660.36,45216,Ondo,Ondo Global Markets (BVI) Limited
-gate,QQQX,QQQ,Invesco QQQ Trust (Nasdaq-100),661.51,25193,xStocks,Backed Assets (JE) Limited
-gate,SAMSUNGG,SAMSUNG,Samsung Electronics,129.12,17410,gStocks,Gate
-gate,SBETON,SBET,SharpLink Gaming,,209,Ondo,Ondo Global Markets (BVI) Limited
-gate,SBUXON,SBUX,Starbucks,107.51,21103,Ondo,Ondo Global Markets (BVI) Limited
-gate,SKHYG,SKHY,SK Hynix,115.09,56633,gStocks,Gate
-gate,SKHYON,SKHY,SK Hynix,115.08,39158,Ondo,Ondo Global Markets (BVI) Limited
-gate,SKHYNIXG,SKHYNIX,SK Hynix,811.4,18430,gStocks,Gate
-gate,SLVON,SLV,iShares Silver Trust,38.03,28568,Ondo,Ondo Global Markets (BVI) Limited
-gate,SMHG,SMH,VanEck Semiconductor ETF,429.69,69355,gStocks,Gate
-gate,SNDKG,SNDK,SanDisk,83.06,339873,gStocks,Gate
-gate,SNXXG,SNXX,2X Long SNDK Daily ETF,13.368,4724,gStocks,Gate
-gate,SOXLG,SOXL,Direxion Daily Semiconductor Bull 3X ETF,33.19,349649,gStocks,Gate
-gate,SOXSG,SOXS,Direxion Daily Semiconductor Bear 3X ETF,42.54,10836,gStocks,Gate
-gate,SPCX,SPCX,SpaceX,151.52,3361,xStocks,Backed Assets (JE) Limited
-gate,SPCXG,SPCX,SpaceX,152.63,392544,gStocks,Gate
-gate,SPCXON,SPCX,SpaceX,152.47,38970,Ondo,Ondo Global Markets (BVI) Limited
-gate,SPCXX,SPCX,SpaceX,152.56,16412,xStocks,Backed Assets (JE) Limited
-gate,SPYG,SPY,SPDR S&P 500 ETF,722.11,2341091,gStocks,Gate
-gate,SPYON,SPY,SPDR S&P 500 ETF,721.06,60588,Ondo,Ondo Global Markets (BVI) Limited
-gate,SPYX,SPY,SPDR S&P 500 ETF,721.56,31672,xStocks,Backed Assets (JE) Limited
-gate,TENCENTG,TENCENT,Tencent,44.74,6479,gStocks,Gate
-gate,TLTON,TLT,iShares 20+ Year Treasury Bond ETF,78.17,8491,Ondo,Ondo Global Markets (BVI) Limited
-gate,TQQQG,TQQQ,ProShares UltraPro QQQ,49.59,159769,gStocks,Gate
-gate,TQQQX,TQQQ,ProShares UltraPro QQQ,50.34,4173,xStocks,Backed Assets (JE) Limited
-gate,TSLAG,TSLA,Tesla,393.8,1730622,gStocks,Gate
-gate,TSLAON,TSLA,Tesla,393.16,56745,Ondo,Ondo Global Markets (BVI) Limited
-gate,TSLAX,TSLA,Tesla,393.69,27736,xStocks,Backed Assets (JE) Limited
-gate,UNHG,UNH,UnitedHealth,349.61,26688,gStocks,Gate
-gate,UNHON,UNH,UnitedHealth,349.33,24386,Ondo,Ondo Global Markets (BVI) Limited
-gate,UNHX,UNH,UnitedHealth,352.72,2623,xStocks,Backed Assets (JE) Limited
-gate,VG,V,Visa,435.39,247897,gStocks,Gate
-gate,VOOG,VOO,Vanguard S&P 500 ETF,668.18,179200,gStocks,Gate
-gate,VTIX,VTI,Vanguard Total Stock Market ETF,364.46,5266,xStocks,Backed Assets (JE) Limited
-gate,WDCG,WDC,Western Digital,345.8,11101,gStocks,Gate
-gate,WMTG,WMT,Walmart,123.95,51665,gStocks,Gate
-gate,XOMG,XOM,Exxon Mobil,164.23,361829,gStocks,Gate
-gate,YLD5ON,YLD5,Ondo 5 Targeted Income TR Portfolio,4.875,8159,Ondo,Ondo Global Markets (BVI) Limited
-gate,YLD8ON,YLD8,Ondo 8 Targeted Income TR Portfolio,4.87,10195,Ondo,Ondo Global Markets (BVI) Limited
-gate,ZHIPUG,ZHIPU,Zhipu AI,42.31,49720,gStocks,Gate
+bybit,AAPLX,AAPL,Apple,335.93,8777,xStocks,Backed Assets (JE) Limited
+bybit,AMZNX,AMZN,Amazon,264.16,6140,xStocks,Backed Assets (JE) Limited
+bybit,COINX,COIN,Coinbase,90.68,914069,xStocks,Backed Assets (JE) Limited
+bybit,CRCLX,CRCL,Circle,42.14,238246,xStocks,Backed Assets (JE) Limited
+bybit,GOOGLX,GOOGL,Alphabet (Google),275.21,16649,xStocks,Backed Assets (JE) Limited
+bybit,HOODX,HOOD,Robinhood,67.58,85518,xStocks,Backed Assets (JE) Limited
+bybit,MCDX,MCD,McDonald's,295.56,1410,xStocks,Backed Assets (JE) Limited
+bybit,METAX,META,Meta Platforms,687.21,2361,xStocks,Backed Assets (JE) Limited
+bybit,NVDAX,NVDA,NVIDIA,132.05,192633,xStocks,Backed Assets (JE) Limited
+bybit,SPCXX,SPCX,SpaceX,150.2,345990,xStocks,Backed Assets (JE) Limited
+bybit,TSLAX,TSLA,Tesla,386.57,48568,xStocks,Backed Assets (JE) Limited
+gate,AAPLG,AAPL,Apple,334.59,1042930,gStocks,Gate
+gate,AAPLON,AAPL,Apple,334.69,26844,Ondo,Ondo Global Markets (BVI) Limited
+gate,AAPLX,AAPL,Apple,334.7,4338,xStocks,Backed Assets (JE) Limited
+gate,ABBVG,ABBV,AbbVie,291,745,gStocks,Gate
+gate,ABBVX,ABBV,AbbVie,291.32,1590,xStocks,Backed Assets (JE) Limited
+gate,ABTON,ABT,Abbott,108.53,6844,Ondo,Ondo Global Markets (BVI) Limited
+gate,ABTX,ABT,Abbott,109.22,1070,xStocks,Backed Assets (JE) Limited
+gate,ACNON,ACN,Accenture,232.77,14926,Ondo,Ondo Global Markets (BVI) Limited
+gate,ACNX,ACN,Accenture,232.36,599,xStocks,Backed Assets (JE) Limited
+gate,AGGON,AGG,iShares Core US Aggregate Bond ETF,95.08,9796,Ondo,Ondo Global Markets (BVI) Limited
+gate,AMATG,AMAT,Applied Materials,278.7,39637,gStocks,Gate
+gate,AMDG,AMD,AMD,450.23,361840,gStocks,Gate
+gate,AMDON,AMD,AMD,449.95,13409,Ondo,Ondo Global Markets (BVI) Limited
+gate,AMZNG,AMZN,Amazon,264.24,367544,gStocks,Gate
+gate,AMZNON,AMZN,Amazon,264.35,17751,Ondo,Ondo Global Markets (BVI) Limited
+gate,AMZNX,AMZN,Amazon,263.73,1818,xStocks,Backed Assets (JE) Limited
+gate,ANTG,ANT,Anthropic,140.19,274098,gStocks,Gate
+gate,ANTON,ANT,Anthropic,139.74,265659,Ondo,Ondo Global Markets (BVI) Limited
+gate,ANTX,ANT,Anthropic,140.06,11809,xStocks,Backed Assets (JE) Limited
+gate,ARMG,ARM,Arm Holdings,165.44,16920,gStocks,Gate
+gate,AVGOG,AVGO,Broadcom,378.27,271172,gStocks,Gate
+gate,AVGOON,AVGO,Broadcom,378.82,17571,Ondo,Ondo Global Markets (BVI) Limited
+gate,AVGOX,AVGO,Broadcom,366.15,991,xStocks,Backed Assets (JE) Limited
+gate,AXTIG,AXTI,AXT,,125,gStocks,Gate
+gate,AZNX,AZN,AstraZeneca,171.97,649,xStocks,Backed Assets (JE) Limited
+gate,BABAON,BABA,Alibaba,81.03,27823,Ondo,Ondo Global Markets (BVI) Limited
+gate,BACG,BAC,Bank of America,46.27,2923,gStocks,Gate
+gate,BEG,BE,Bloom Energy,195.49,7719,gStocks,Gate
+gate,BLKDIGON,BLKDIG,Ondo Diversified Growth Powered by BlackRock,4.678,3328,Ondo,Ondo Global Markets (BVI) Limited
+gate,BLKGRWON,BLKGRW,Ondo High Growth Powered by BlackRock,4.624,783,Ondo,Ondo Global Markets (BVI) Limited
+gate,BLKHION,BLKHI,Ondo High Income Powered by BlackRock,4.87,1491,Ondo,Ondo Global Markets (BVI) Limited
+gate,BRAINON,BRAIN,Ondo AI Leaders Portfolio,3.919,1007,Ondo,Ondo Global Markets (BVI) Limited
+gate,BRKBG,BRKB,"Berkshire Hathaway, class B",586.34,33765,gStocks,Gate
+gate,BTGOON,BTGO,BitGo Holdings,,235,Ondo,Ondo Global Markets (BVI) Limited
+gate,CATG,CAT,Caterpillar,564.05,9727,gStocks,Gate
+gate,CBRSG,CBRS,Cerebras Systems,106.81,1141,gStocks,Gate
+gate,CMCSAX,CMCSA,Comcast,,169,xStocks,Backed Assets (JE) Limited
+gate,COIN,COIN,Coinbase,90.66,84381,,
+gate,COING,COIN,Coinbase,90.7,47269,gStocks,Gate
+gate,COINON,COIN,Coinbase,90.7,22705,Ondo,Ondo Global Markets (BVI) Limited
+gate,COINX,COIN,Coinbase,90.66,61747,xStocks,Backed Assets (JE) Limited
+gate,COSTG,COST,Costco,1050.32,8586,gStocks,Gate
+gate,CRCLG,CRCL,Circle,42.17,9404,gStocks,Gate
+gate,CRCLON,CRCL,Circle,42.18,4482,Ondo,Ondo Global Markets (BVI) Limited
+gate,CRCLX,CRCL,Circle,42.12,69294,xStocks,Backed Assets (JE) Limited
+gate,CRWDX,CRWD,CrowdStrike,263.51,4623,xStocks,Backed Assets (JE) Limited
+gate,CRWVG,CRWV,CoreWeave,49.12,15249,gStocks,Gate
+gate,CSCOG,CSCO,Cisco,133.29,123629,gStocks,Gate
+gate,CSCOON,CSCO,Cisco,133.98,20338,Ondo,Ondo Global Markets (BVI) Limited
+gate,CSCOX,CSCO,Cisco,133.4,1122,xStocks,Backed Assets (JE) Limited
+gate,CVXG,CVX,Chevron,223.88,71445,gStocks,Gate
+gate,CVXON,CVX,Chevron,220.73,8284,Ondo,Ondo Global Markets (BVI) Limited
+gate,DELLG,DELL,Dell Technologies,344.7,5241,gStocks,Gate
+gate,DFDVX,DFDV,DeFi Development,1.686,2926,xStocks,Backed Assets (JE) Limited
+gate,DHRX,DHR,Danaher,,380,xStocks,Backed Assets (JE) Limited
+gate,DRAMG,DRAM,Roundhill Memory ETF,36.29,1476,gStocks,Gate
+gate,EWYG,EWY,iShares MSCI South Korea ETF,120.81,2493,gStocks,Gate
+gate,FLNCG,FLNC,Fluence Energy,,62,gStocks,Gate
+gate,GEG,GE,General Electric,340.7,2419,gStocks,Gate
+gate,GLDX,GLD,SPDR Gold Shares,327.01,1253,xStocks,Backed Assets (JE) Limited
+gate,GLWG,GLW,Corning,,476,gStocks,Gate
+gate,GOOGLG,GOOGL,Alphabet (Google),274.3,388479,gStocks,Gate
+gate,GOOGLON,GOOGL,Alphabet (Google),274.56,21340,Ondo,Ondo Global Markets (BVI) Limited
+gate,GOOGLX,GOOGL,Alphabet (Google),274.68,3430,xStocks,Backed Assets (JE) Limited
+gate,GSG,GS,Goldman Sachs,791.39,5803,gStocks,Gate
+gate,HDG,HD,Home Depot,318.51,2523,gStocks,Gate
+gate,HDX,HD,Home Depot,324,1184,xStocks,Backed Assets (JE) Limited
+gate,HONX,HON,Honeywell,,303,xStocks,Backed Assets (JE) Limited
+gate,HOODG,HOOD,Robinhood,67.44,3237,gStocks,Gate
+gate,HOODON,HOOD,Robinhood,67.62,11770,Ondo,Ondo Global Markets (BVI) Limited
+gate,HOODX,HOOD,Robinhood,67.5,2541,xStocks,Backed Assets (JE) Limited
+gate,HSBCG,HSBC,HSBC Holdings,,20,gStocks,Gate
+gate,IAUON,IAU,iShares Gold Trust,66.02,2559,Ondo,Ondo Global Markets (BVI) Limited
+gate,IBMG,IBM,IBM,277.19,5406,gStocks,Gate
+gate,IEFAON,IEFA,MSCI EAFE,92.43,13330,Ondo,Ondo Global Markets (BVI) Limited
+gate,INTCG,INTC,Intel,53.74,109968,gStocks,Gate
+gate,INTWG,INTW,2x Long INTC Daily ETF,4.341,2290,gStocks,Gate
+gate,IVVG,IVV,iShares Core S&P 500 ETF,721.22,50914,gStocks,Gate
+gate,JNJG,JNJ,Johnson & Johnson,255.91,6713,gStocks,Gate
+gate,JPMG,JPM,JPMorgan,304.3,17428,gStocks,Gate
+gate,JPMON,JPM,JPMorgan,302.02,19210,Ondo,Ondo Global Markets (BVI) Limited
+gate,KOG,KO,Coca-Cola,93.44,4511,gStocks,Gate
+gate,KOON,KO,Coca-Cola,93.51,23600,Ondo,Ondo Global Markets (BVI) Limited
+gate,KOX,KO,Coca-Cola,,429,xStocks,Backed Assets (JE) Limited
+gate,KORUG,KORU,Daily MSCI South Korea Bull 3X Shares,5.35,4717,gStocks,Gate
+gate,LITEG,LITE,Lumentum Holdings,577.81,16957,gStocks,Gate
+gate,LLYG,LLY,Eli Lilly,1321.97,44793,gStocks,Gate
+gate,LLYON,LLY,Eli Lilly,1321.39,25590,Ondo,Ondo Global Markets (BVI) Limited
+gate,LLYX,LLY,Eli Lilly,1331.92,826,xStocks,Backed Assets (JE) Limited
+gate,LMTON,LMT,Lockheed,639.68,16048,Ondo,Ondo Global Markets (BVI) Limited
+gate,LRCXG,LRCX,Lam Research,166.62,16072,gStocks,Gate
+gate,MAON,MA,Mastercard,662.36,8285,Ondo,Ondo Global Markets (BVI) Limited
+gate,MAX,MA,Mastercard,648.97,1189,xStocks,Backed Assets (JE) Limited
+gate,MAG7XON,MAG7X,Ondo Magnificent 7 and Crypto Portfolio,4.594,3084,Ondo,Ondo Global Markets (BVI) Limited
+gate,MCDON,MCD,McDonald's,284.88,777,Ondo,Ondo Global Markets (BVI) Limited
+gate,MCDX,MCD,McDonald's,285.91,1373,xStocks,Backed Assets (JE) Limited
+gate,METAG,META,Meta Platforms,685.6,1048365,gStocks,Gate
+gate,METAON,META,Meta Platforms,684.6,20160,Ondo,Ondo Global Markets (BVI) Limited
+gate,METAX,META,Meta Platforms,685.61,2275,xStocks,Backed Assets (JE) Limited
+gate,MINIMAXG,MINIMAX,MiniMax Group,21.75,35722,gStocks,Gate
+gate,MRVLG,MRVL,Marvell Technology,149.58,45941,gStocks,Gate
+gate,MSFTG,MSFT,Microsoft,448.05,290401,gStocks,Gate
+gate,MSFTON,MSFT,Microsoft,447.9,17893,Ondo,Ondo Global Markets (BVI) Limited
+gate,MSTRG,MSTR,Strategy (MicroStrategy),60.76,83037,gStocks,Gate
+gate,MSTRON,MSTR,Strategy (MicroStrategy),60.69,21417,Ondo,Ondo Global Markets (BVI) Limited
+gate,MSTRX,MSTR,Strategy (MicroStrategy),60.75,44995,xStocks,Backed Assets (JE) Limited
+gate,MUG,MU,Micron Technology,656.62,712962,gStocks,Gate
+gate,MUUG,MUU,Daily MU Bull 2X Shares,9.858,1158,gStocks,Gate
+gate,MVLLG,MVLL,2x Long MRVL Daily ETF,8.335,1250,gStocks,Gate
+gate,NBISG,NBIS,Nebius Group,81.9,5583,gStocks,Gate
+gate,NFLXG,NFLX,Netflix,61.16,52624,gStocks,Gate
+gate,NFLXON,NFLX,Netflix,61.36,7393,Ondo,Ondo Global Markets (BVI) Limited
+gate,NFLXX,NFLX,Netflix,61.42,1749,xStocks,Backed Assets (JE) Limited
+gate,NVDAG,NVDA,NVIDIA,131.79,1311492,gStocks,Gate
+gate,NVDAON,NVDA,NVIDIA,131.23,26343,Ondo,Ondo Global Markets (BVI) Limited
+gate,NVDAX,NVDA,NVIDIA,131.5,23637,xStocks,Backed Assets (JE) Limited
+gate,OPENAI,OPENAI,,856.3,1773,,
+gate,ORCLG,ORCL,Oracle,107.08,71669,gStocks,Gate
+gate,PEPON,PEP,PepsiCo,139.33,27657,Ondo,Ondo Global Markets (BVI) Limited
+gate,PEPX,PEP,PepsiCo,136.93,522,xStocks,Backed Assets (JE) Limited
+gate,PG,PG,Procter & Gamble,171.77,43217,gStocks,Gate
+gate,PGG,PG,Procter & Gamble,171.77,5837,gStocks,Gate
+gate,PGON,PG,Procter & Gamble,171.77,37166,Ondo,Ondo Global Markets (BVI) Limited
+gate,PGX,PG,Procter & Gamble,,232,xStocks,Backed Assets (JE) Limited
+gate,PLTRG,PLTR,Palantir,205.32,96947,gStocks,Gate
+gate,PLTRON,PLTR,Palantir,205.65,23726,Ondo,Ondo Global Markets (BVI) Limited
+gate,PMX,PM,Philip Morris,,326,xStocks,Backed Assets (JE) Limited
+gate,QCOMG,QCOM,Qualcomm,154.7,1693,gStocks,Gate
+gate,QNTG,QNT,Quantinuum,,91,gStocks,Gate
+gate,QQQG,QQQ,Invesco QQQ Trust (Nasdaq-100),652.06,1302179,gStocks,Gate
+gate,QQQON,QQQ,Invesco QQQ Trust (Nasdaq-100),651.7,14330,Ondo,Ondo Global Markets (BVI) Limited
+gate,QQQX,QQQ,Invesco QQQ Trust (Nasdaq-100),651.09,19173,xStocks,Backed Assets (JE) Limited
+gate,SAMSUNGG,SAMSUNG,Samsung Electronics,126.19,8002,gStocks,Gate
+gate,SBETON,SBET,SharpLink Gaming,,146,Ondo,Ondo Global Markets (BVI) Limited
+gate,SBUXON,SBUX,Starbucks,108.01,24276,Ondo,Ondo Global Markets (BVI) Limited
+gate,SKHYG,SKHY,SK Hynix,111.91,37614,gStocks,Gate
+gate,SKHYON,SKHY,SK Hynix,111.79,15140,Ondo,Ondo Global Markets (BVI) Limited
+gate,SKHYNIXG,SKHYNIX,SK Hynix,788.9,14495,gStocks,Gate
+gate,SLVON,SLV,iShares Silver Trust,37.75,61674,Ondo,Ondo Global Markets (BVI) Limited
+gate,SMHG,SMH,VanEck Semiconductor ETF,418.94,29147,gStocks,Gate
+gate,SNDKG,SNDK,SanDisk,81.18,126071,gStocks,Gate
+gate,SNXXG,SNXX,2X Long SNDK Daily ETF,12.726,13388,gStocks,Gate
+gate,SOXLG,SOXL,Direxion Daily Semiconductor Bull 3X ETF,31.19,267188,gStocks,Gate
+gate,SOXSG,SOXS,Direxion Daily Semiconductor Bear 3X ETF,45.19,8124,gStocks,Gate
+gate,SPCX,SPCX,SpaceX,149.01,3559,xStocks,Backed Assets (JE) Limited
+gate,SPCXG,SPCX,SpaceX,150.26,244422,gStocks,Gate
+gate,SPCXON,SPCX,SpaceX,150.7,14839,Ondo,Ondo Global Markets (BVI) Limited
+gate,SPCXX,SPCX,SpaceX,150.12,14892,xStocks,Backed Assets (JE) Limited
+gate,SPYG,SPY,SPDR S&P 500 ETF,714.92,1509891,gStocks,Gate
+gate,SPYON,SPY,SPDR S&P 500 ETF,713.81,38575,Ondo,Ondo Global Markets (BVI) Limited
+gate,SPYX,SPY,SPDR S&P 500 ETF,715.05,29820,xStocks,Backed Assets (JE) Limited
+gate,TENCENTG,TENCENT,Tencent,44.25,3621,gStocks,Gate
+gate,TLTON,TLT,iShares 20+ Year Treasury Bond ETF,78.17,4003,Ondo,Ondo Global Markets (BVI) Limited
+gate,TQQQG,TQQQ,ProShares UltraPro QQQ,47.5,151836,gStocks,Gate
+gate,TQQQX,TQQQ,ProShares UltraPro QQQ,47.52,9047,xStocks,Backed Assets (JE) Limited
+gate,TSLAG,TSLA,Tesla,387.17,1020246,gStocks,Gate
+gate,TSLAON,TSLA,Tesla,386.86,37243,Ondo,Ondo Global Markets (BVI) Limited
+gate,TSLAX,TSLA,Tesla,386.98,12440,xStocks,Backed Assets (JE) Limited
+gate,UNHG,UNH,UnitedHealth,348.47,36419,gStocks,Gate
+gate,UNHON,UNH,UnitedHealth,348.42,3252,Ondo,Ondo Global Markets (BVI) Limited
+gate,UNHX,UNH,UnitedHealth,348.3,880,xStocks,Backed Assets (JE) Limited
+gate,VG,V,Visa,435.32,98197,gStocks,Gate
+gate,VOOG,VOO,Vanguard S&P 500 ETF,671.28,130326,gStocks,Gate
+gate,VTIX,VTI,Vanguard Total Stock Market ETF,367.31,683,xStocks,Backed Assets (JE) Limited
+gate,WDCG,WDC,Western Digital,335.97,11940,gStocks,Gate
+gate,WMTG,WMT,Walmart,122.81,11817,gStocks,Gate
+gate,XOMG,XOM,Exxon Mobil,173.13,236669,gStocks,Gate
+gate,YLD5ON,YLD5,Ondo 5 Targeted Income TR Portfolio,4.863,9561,Ondo,Ondo Global Markets (BVI) Limited
+gate,YLD8ON,YLD8,Ondo 8 Targeted Income TR Portfolio,4.794,2949,Ondo,Ondo Global Markets (BVI) Limited
+gate,ZHIPUG,ZHIPU,Zhipu AI,41.03,25547,gStocks,Gate
 kraken,AAOIx,AAOI,Applied Optoelectronics,,17,xStocks,Backed Assets (JE) Limited
-kraken,AAPLx,AAPL,Apple,336.56,15742,xStocks,Backed Assets (JE) Limited
+kraken,AAPLx,AAPL,Apple,334.32,22148,xStocks,Backed Assets (JE) Limited
 kraken,ABBVx,ABBV,AbbVie,,2,xStocks,Backed Assets (JE) Limited
 kraken,ABTx,ABT,Abbott,,10,xStocks,Backed Assets (JE) Limited
 kraken,ACNx,ACN,Accenture,,5,xStocks,Backed Assets (JE) Limited
 kraken,ADBEx,ADBE,Adobe,,26,xStocks,Backed Assets (JE) Limited
-kraken,AMATx,AMAT,Applied Materials,283.58,3935,xStocks,Backed Assets (JE) Limited
+kraken,AMATx,AMAT,Applied Materials,283.58,3439,xStocks,Backed Assets (JE) Limited
 kraken,AMBRx,AMBR,,,11,xStocks,Backed Assets (JE) Limited
-kraken,AMDx,AMD,AMD,463.2,2267,xStocks,Backed Assets (JE) Limited
-kraken,AMZNx,AMZN,Amazon,269.41,3795,xStocks,Backed Assets (JE) Limited
+kraken,AMDx,AMD,AMD,450.07,8286,xStocks,Backed Assets (JE) Limited
+kraken,AMZNx,AMZN,Amazon,264.03,34367,xStocks,Backed Assets (JE) Limited
 kraken,ANETx,ANET,Arista Networks,,23,xStocks,Backed Assets (JE) Limited
-kraken,ANTx,ANT,Anthropic,142.01,104397,xStocks,Backed Assets (JE) Limited
+kraken,ANTx,ANT,Anthropic,139.99,203295,xStocks,Backed Assets (JE) Limited
 kraken,APLDx,APLD,AppliedDigital,,20,xStocks,Backed Assets (JE) Limited
 kraken,APPx,APP,AppLovin,486,3908,xStocks,Backed Assets (JE) Limited
 kraken,ARMx,ARM,Arm Holdings,,93,xStocks,Backed Assets (JE) Limited
@@ -3409,7 +3409,7 @@ kraken,BACx,BAC,Bank of America,,3,xStocks,Backed Assets (JE) Limited
 kraken,BEx,BE,Bloom Energy,,46,xStocks,Backed Assets (JE) Limited
 kraken,BITXx,BITX,2x Bitcoin Strategy ETF,,16,xStocks,Backed Assets (JE) Limited
 kraken,BKRx,BKR,Baker Hughes,,0,xStocks,Backed Assets (JE) Limited
-kraken,BMNRx,BMNR,BitMine Immersion,12.77,783,xStocks,Backed Assets (JE) Limited
+kraken,BMNRx,BMNR,BitMine Immersion,,67,xStocks,Backed Assets (JE) Limited
 kraken,BOTx,BOT,RoboStrategy,,20,xStocks,Backed Assets (JE) Limited
 kraken,BRK.Bx,BRKB,"Berkshire Hathaway, class B",,199,xStocks,Backed Assets (JE) Limited
 kraken,BSPx,BSP,Bending Spoons,,14,xStocks,Backed Assets (JE) Limited
@@ -3420,10 +3420,10 @@ kraken,CBRSx,CBRS,Cerebras Systems,,8,xStocks,Backed Assets (JE) Limited
 kraken,CEGx,CEG,Constellation Energy,,3,xStocks,Backed Assets (JE) Limited
 kraken,CLSKx,CLSK,CleanSpark,,0,xStocks,Backed Assets (JE) Limited
 kraken,CMCSAx,CMCSA,Comcast,,2,xStocks,Backed Assets (JE) Limited
-kraken,COINx,COIN,Coinbase,92.15,19933,xStocks,Backed Assets (JE) Limited
+kraken,COINx,COIN,Coinbase,90.54,24859,xStocks,Backed Assets (JE) Limited
 kraken,COPXx,COPX,Global X Copper,,40,xStocks,Backed Assets (JE) Limited
 kraken,CORZx,CORZ,CoreScientific,,0,xStocks,Backed Assets (JE) Limited
-kraken,CRCLx,CRCL,Circle,43.1,10045,xStocks,Backed Assets (JE) Limited
+kraken,CRCLx,CRCL,Circle,42.01,16764,xStocks,Backed Assets (JE) Limited
 kraken,CRMx,CRM,Salesforce,,1,xStocks,Backed Assets (JE) Limited
 kraken,CRWDx,CRWD,CrowdStrike,,4,xStocks,Backed Assets (JE) Limited
 kraken,CRWVx,CRWV,CoreWeave,,208,xStocks,Backed Assets (JE) Limited
@@ -3448,19 +3448,19 @@ kraken,FLQMx,FLQM,,,0,xStocks,Backed Assets (JE) Limited
 kraken,FSMLx,FSML,,,0,xStocks,Backed Assets (JE) Limited
 kraken,GDXx,GDX,VanEck Gold Miners ETF,,88,xStocks,Backed Assets (JE) Limited
 kraken,GEVx,GEV,GE Vernova,,16,xStocks,Backed Assets (JE) Limited
-kraken,GLDx,GLD,SPDR Gold Shares,,443,xStocks,Backed Assets (JE) Limited
+kraken,GLDx,GLD,SPDR Gold Shares,326.03,1276,xStocks,Backed Assets (JE) Limited
 kraken,GLXYx,GLXY,Galaxy Digital,,26,xStocks,Backed Assets (JE) Limited
 kraken,GMEx,GME,GameStop,,15,xStocks,Backed Assets (JE) Limited
-kraken,GOOGLx,GOOGL,Alphabet (Google),280.48,46401,xStocks,Backed Assets (JE) Limited
+kraken,GOOGLx,GOOGL,Alphabet (Google),274.32,23981,xStocks,Backed Assets (JE) Limited
 kraken,GSx,GS,Goldman Sachs,,56,xStocks,Backed Assets (JE) Limited
 kraken,HIMSx,HIMS,Hims & Hers Health,,86,xStocks,Backed Assets (JE) Limited
 kraken,HONx,HON,Honeywell,,2,xStocks,Backed Assets (JE) Limited
-kraken,HOODx,HOOD,Robinhood,68.79,45558,xStocks,Backed Assets (JE) Limited
+kraken,HOODx,HOOD,Robinhood,67.46,57953,xStocks,Backed Assets (JE) Limited
 kraken,HUTx,HUT,Hut 8,,0,xStocks,Backed Assets (JE) Limited
 kraken,IBMx,IBM,IBM,,1,xStocks,Backed Assets (JE) Limited
 kraken,IEMGx,IEMG,iShares Core MSCI Emerging Markets ETF,,446,xStocks,Backed Assets (JE) Limited
 kraken,IJRx,IJR,iShares Core S&P Small-Cap ETF,,0,xStocks,Backed Assets (JE) Limited
-kraken,INTCx,INTC,Intel,54.99,96932,xStocks,Backed Assets (JE) Limited
+kraken,INTCx,INTC,Intel,53.67,20226,xStocks,Backed Assets (JE) Limited
 kraken,IQMx,IQM,,,0,xStocks,Backed Assets (JE) Limited
 kraken,IRENx,IREN,IREN,,247,xStocks,Backed Assets (JE) Limited
 kraken,ITAx,ITA,iShares U.S. Aerospace & Defense ETF,,0,xStocks,Backed Assets (JE) Limited
@@ -3483,20 +3483,20 @@ kraken,MARAx,MARA,MARA Holdings,,3,xStocks,Backed Assets (JE) Limited
 kraken,MCDx,MCD,McDonald's,,1,xStocks,Backed Assets (JE) Limited
 kraken,MDTx,MDT,Medtronic,,1,xStocks,Backed Assets (JE) Limited
 kraken,MEITx,MEIT,,,0,xStocks,Backed Assets (JE) Limited
-kraken,METAx,META,Meta Platforms,700.93,1702,xStocks,Backed Assets (JE) Limited
+kraken,METAx,META,Meta Platforms,,18,xStocks,Backed Assets (JE) Limited
 kraken,MINIMAXx,MINIMAX,MiniMax Group,,0,xStocks,Backed Assets (JE) Limited
 kraken,MOOx,MOO,,,0,xStocks,Backed Assets (JE) Limited
 kraken,MRKx,MRK,Merck,,11,xStocks,Backed Assets (JE) Limited
 kraken,MRNAx,MRNA,Moderna,,22,xStocks,Backed Assets (JE) Limited
 kraken,MRVLx,MRVL,Marvell Technology,,24,xStocks,Backed Assets (JE) Limited
 kraken,MSFTx,MSFT,Microsoft,,23,xStocks,Backed Assets (JE) Limited
-kraken,MSTRx,MSTR,Strategy (MicroStrategy),62.25,345027,xStocks,Backed Assets (JE) Limited
+kraken,MSTRx,MSTR,Strategy (MicroStrategy),60.67,405205,xStocks,Backed Assets (JE) Limited
 kraken,MUx,MU,Micron Technology,,10,xStocks,Backed Assets (JE) Limited
-kraken,NBISx,NBIS,Nebius Group,87.38,510,xStocks,Backed Assets (JE) Limited
+kraken,NBISx,NBIS,Nebius Group,81.96,500,xStocks,Backed Assets (JE) Limited
 kraken,NETx,NET,Cloudfare,,20,xStocks,Backed Assets (JE) Limited
 kraken,NFLXx,NFLX,Netflix,,7,xStocks,Backed Assets (JE) Limited
 kraken,NLRx,NLR,VanEck Uranium and Nuclear ETF,,0,xStocks,Backed Assets (JE) Limited
-kraken,NVDAx,NVDA,NVIDIA,134.3,42984,xStocks,Backed Assets (JE) Limited
+kraken,NVDAx,NVDA,NVIDIA,131.47,122995,xStocks,Backed Assets (JE) Limited
 kraken,NVOx,NVO,Novo-Nordisk A/S,,3,xStocks,Backed Assets (JE) Limited
 kraken,OKLOx,OKLO,Oklo,,14,xStocks,Backed Assets (JE) Limited
 kraken,ONDSx,ONDS,Ondas Holdings,,62,xStocks,Backed Assets (JE) Limited
@@ -3514,7 +3514,7 @@ kraken,POPMTx,POPMT,,,0,xStocks,Backed Assets (JE) Limited
 kraken,PPLTx,PPLT,abrdn Physical Platinum Shares ETF,,86,xStocks,Backed Assets (JE) Limited
 kraken,PWRx,PWR,Quanta Services,,0,xStocks,Backed Assets (JE) Limited
 kraken,PYPLx,PYPL,PayPal,,7,xStocks,Backed Assets (JE) Limited
-kraken,QQQx,QQQ,Invesco QQQ Trust (Nasdaq-100),660.26,37977,xStocks,Backed Assets (JE) Limited
+kraken,QQQx,QQQ,Invesco QQQ Trust (Nasdaq-100),650.98,107031,xStocks,Backed Assets (JE) Limited
 kraken,QUREx,QURE,uniQure,,0,xStocks,Backed Assets (JE) Limited
 kraken,RBLXx,RBLX,Roblox,,0,xStocks,Backed Assets (JE) Limited
 kraken,RCATx,RCAT,Red Cat Holdings,,0,xStocks,Backed Assets (JE) Limited
@@ -3524,7 +3524,7 @@ kraken,SBETx,SBET,SharpLink Gaming,,20,xStocks,Backed Assets (JE) Limited
 kraken,SCHFx,SCHF,Schwab International Equity ETF,,18,xStocks,Backed Assets (JE) Limited
 kraken,SGOVx,SGOV,iShares 0-3 Month Treasury Bond ETF,,9,xStocks,Backed Assets (JE) Limited
 kraken,SHAZx,SHAZ,SharonAI,,0,xStocks,Backed Assets (JE) Limited
-kraken,SKHYx,SKHY,SK Hynix,114.89,5637,xStocks,Backed Assets (JE) Limited
+kraken,SKHYx,SKHY,SK Hynix,111.98,13911,xStocks,Backed Assets (JE) Limited
 kraken,SLVx,SLV,iShares Silver Trust,,106,xStocks,Backed Assets (JE) Limited
 kraken,SMCIx,SMCI,Super Micro Computer,,6,xStocks,Backed Assets (JE) Limited
 kraken,SMHx,SMH,VanEck Semiconductor ETF,,43,xStocks,Backed Assets (JE) Limited
@@ -3533,8 +3533,8 @@ kraken,SNDKx,SNDK,SanDisk,,7,xStocks,Backed Assets (JE) Limited
 kraken,SOXLx,SOXL,Direxion Daily Semiconductor Bull 3X ETF,,1,xStocks,Backed Assets (JE) Limited
 kraken,SOXXx,SOXX,Semiconductor ETF,,15,xStocks,Backed Assets (JE) Limited
 kraken,SPCEx,SPCE,Virgin Galactic,,0,xStocks,Backed Assets (JE) Limited
-kraken,SPCXx,SPCX,SpaceX,152.75,394920,xStocks,Backed Assets (JE) Limited
-kraken,SPYx,SPY,SPDR S&P 500 ETF,721.3,108472,xStocks,Backed Assets (JE) Limited
+kraken,SPCXx,SPCX,SpaceX,150.03,748531,xStocks,Backed Assets (JE) Limited
+kraken,SPYx,SPY,SPDR S&P 500 ETF,714.44,160407,xStocks,Backed Assets (JE) Limited
 kraken,STRCx,STRC,Strategy preferred stock (STRC),,6,xStocks,Backed Assets (JE) Limited
 kraken,TBLLx,TBLL,,,140,xStocks,Backed Assets (JE) Limited
 kraken,TCENTx,TCENT,,,0,xStocks,Backed Assets (JE) Limited
@@ -3543,8 +3543,8 @@ kraken,TERx,TER,Teradyne,,94,xStocks,Backed Assets (JE) Limited
 kraken,TMOx,TMO,Thermo Fisher Scientific,,30,xStocks,Backed Assets (JE) Limited
 kraken,TMUSx,TMUS,T-Mobile US,,0,xStocks,Backed Assets (JE) Limited
 kraken,TONXx,TONX,,,162,xStocks,Backed Assets (JE) Limited
-kraken,TQQQx,TQQQ,ProShares UltraPro QQQ,,361,xStocks,Backed Assets (JE) Limited
-kraken,TSLAx,TSLA,Tesla,393.44,57601,xStocks,Backed Assets (JE) Limited
+kraken,TQQQx,TQQQ,ProShares UltraPro QQQ,,47,xStocks,Backed Assets (JE) Limited
+kraken,TSLAx,TSLA,Tesla,386.03,46062,xStocks,Backed Assets (JE) Limited
 kraken,TSMx,TSM,TSMC,,27,xStocks,Backed Assets (JE) Limited
 kraken,TWSTx,TWST,Twist Bioscience,,0,xStocks,Backed Assets (JE) Limited
 kraken,UBERx,UBER,Uber,,4,xStocks,Backed Assets (JE) Limited
@@ -3556,7 +3556,7 @@ kraken,UUUUx,UUUU,Energy Fuels,,29,xStocks,Backed Assets (JE) Limited
 kraken,Vx,V,Visa,,39,xStocks,Backed Assets (JE) Limited
 kraken,VCXx,VCX,,,0,xStocks,Backed Assets (JE) Limited
 kraken,VGKx,VGK,Vanguard FTSE Europe ETF,,20,xStocks,Backed Assets (JE) Limited
-kraken,VIDAx,VIDA,,0.42,728,xStocks,Backed Assets (JE) Limited
+kraken,VIDAx,VIDA,,,50,xStocks,Backed Assets (JE) Limited
 kraken,VOOx,VOO,Vanguard S&P 500 ETF,,491,xStocks,Backed Assets (JE) Limited
 kraken,VRTx,VRT,Vertiv,,30,xStocks,Backed Assets (JE) Limited
 kraken,VTx,VT,Vanguard Total World Stock ETF,,50,xStocks,Backed Assets (JE) Limited
@@ -3570,410 +3570,410 @@ kraken,XLEx,XLE,Energy Select Sector SPDR ETF,,25,xStocks,Backed Assets (JE) Lim
 kraken,XOMx,XOM,Exxon Mobil,,50,xStocks,Backed Assets (JE) Limited
 kraken,XOPx,XOP,SPDR S&P Oil & Gas Exploration ETF,,25,xStocks,Backed Assets (JE) Limited
 kraken,YLDEx,YLDE,,,0,xStocks,Backed Assets (JE) Limited
-kucoin,AAPLON,AAPL,Apple,,23,Ondo,Ondo Global Markets (BVI) Limited
-kucoin,AAPLX,AAPL,Apple,336.76,1220778,xStocks,Backed Assets (JE) Limited
+kucoin,AAPLON,AAPL,Apple,,0,Ondo,Ondo Global Markets (BVI) Limited
+kucoin,AAPLX,AAPL,Apple,335.52,1213686,xStocks,Backed Assets (JE) Limited
 kucoin,AMZNON,AMZN,Amazon,,0,Ondo,Ondo Global Markets (BVI) Limited
 kucoin,AMZNX,AMZN,Amazon,,0,xStocks,Backed Assets (JE) Limited
-kucoin,ANTX,ANT,Anthropic,,113,xStocks,Backed Assets (JE) Limited
-kucoin,COINX,COIN,Coinbase,,0,xStocks,Backed Assets (JE) Limited
-kucoin,CRCLX,CRCL,Circle,43.23,1124368,xStocks,Backed Assets (JE) Limited
+kucoin,ANTX,ANT,Anthropic,,35,xStocks,Backed Assets (JE) Limited
+kucoin,COINX,COIN,Coinbase,,2,xStocks,Backed Assets (JE) Limited
+kucoin,CRCLX,CRCL,Circle,42.23,1099630,xStocks,Backed Assets (JE) Limited
 kucoin,GOOGLON,GOOGL,Alphabet (Google),,20,Ondo,Ondo Global Markets (BVI) Limited
-kucoin,GOOGLX,GOOGL,Alphabet (Google),,0,xStocks,Backed Assets (JE) Limited
-kucoin,HOODX,HOOD,Robinhood,68.65,1199405,xStocks,Backed Assets (JE) Limited
-kucoin,INTCX,INTC,Intel,,0,xStocks,Backed Assets (JE) Limited
-kucoin,METAON,META,Meta Platforms,,13,Ondo,Ondo Global Markets (BVI) Limited
-kucoin,METAX,META,Meta Platforms,716.83,383964,xStocks,Backed Assets (JE) Limited
+kucoin,GOOGLX,GOOGL,Alphabet (Google),268.45,1464,xStocks,Backed Assets (JE) Limited
+kucoin,HOODX,HOOD,Robinhood,67.85,1195514,xStocks,Backed Assets (JE) Limited
+kucoin,INTCX,INTC,Intel,,281,xStocks,Backed Assets (JE) Limited
+kucoin,METAON,META,Meta Platforms,689.99,11955,Ondo,Ondo Global Markets (BVI) Limited
+kucoin,METAX,META,Meta Platforms,673.72,432733,xStocks,Backed Assets (JE) Limited
 kucoin,MSFTON,MSFT,Microsoft,,0,Ondo,Ondo Global Markets (BVI) Limited
-kucoin,MSTRX,MSTR,Strategy (MicroStrategy),62.02,1162571,xStocks,Backed Assets (JE) Limited
+kucoin,MSTRX,MSTR,Strategy (MicroStrategy),60.57,1152137,xStocks,Backed Assets (JE) Limited
 kucoin,MUON,MU,Micron Technology,,0,Ondo,Ondo Global Markets (BVI) Limited
-kucoin,MUX,MU,Micron Technology,697.94,181894,xStocks,Backed Assets (JE) Limited
-kucoin,NVDAON,NVDA,NVIDIA,,243,Ondo,Ondo Global Markets (BVI) Limited
-kucoin,NVDAX,NVDA,NVIDIA,,383,xStocks,Backed Assets (JE) Limited
-kucoin,QQQON,QQQ,Invesco QQQ Trust (Nasdaq-100),,30,Ondo,Ondo Global Markets (BVI) Limited
+kucoin,MUX,MU,Micron Technology,650,184622,xStocks,Backed Assets (JE) Limited
+kucoin,NVDAON,NVDA,NVIDIA,,233,Ondo,Ondo Global Markets (BVI) Limited
+kucoin,NVDAX,NVDA,NVIDIA,131.47,1154,xStocks,Backed Assets (JE) Limited
+kucoin,QQQON,QQQ,Invesco QQQ Trust (Nasdaq-100),,300,Ondo,Ondo Global Markets (BVI) Limited
 kucoin,QQQX,QQQ,Invesco QQQ Trust (Nasdaq-100),,0,xStocks,Backed Assets (JE) Limited
 kucoin,SNDKX,SNDK,SanDisk,,0,xStocks,Backed Assets (JE) Limited
-kucoin,SPCXX,SPCX,SpaceX,152.35,1183988,xStocks,Backed Assets (JE) Limited
-kucoin,SPYON,SPY,SPDR S&P 500 ETF,,0,Ondo,Ondo Global Markets (BVI) Limited
+kucoin,SPCXX,SPCX,SpaceX,149.81,1163258,xStocks,Backed Assets (JE) Limited
+kucoin,SPYON,SPY,SPDR S&P 500 ETF,,37,Ondo,Ondo Global Markets (BVI) Limited
 kucoin,SPYX,SPY,SPDR S&P 500 ETF,,0,xStocks,Backed Assets (JE) Limited
-kucoin,TSLAON,TSLA,Tesla,,2,Ondo,Ondo Global Markets (BVI) Limited
-kucoin,TSLAX,TSLA,Tesla,394.06,1214146,xStocks,Backed Assets (JE) Limited
-mexc,AALON,AAL,American Airlines,11.84,151745,Ondo,Ondo Global Markets (BVI) Limited
-mexc,AAOION,AAOI,Applied Optoelectronics,28.85,154861,Ondo,Ondo Global Markets (BVI) Limited
-mexc,AAPLON,AAPL,Apple,338.48,148956,Ondo,Ondo Global Markets (BVI) Limited
-mexc,AAPLX,AAPL,Apple,338.5,54286,xStocks,Backed Assets (JE) Limited
-mexc,ABNBON,ABNB,Airbnb,177.95,148017,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ACHRON,ACHR,Archer Aviation,2.752,148189,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ACNON,ACN,Accenture,242.52,145492,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ADBEON,ADBE,Adobe,201.46,143848,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ADION,ADI,Analog Devices,357.59,156942,Ondo,Ondo Global Markets (BVI) Limited
-mexc,AEHRON,AEHR,Aehr Test Systems,44.36,157788,Ondo,Ondo Global Markets (BVI) Limited
-mexc,AGON,AG,FirstMajesticSilver,10.99,149262,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ALABON,ALAB,Astera Labs,190.83,151062,Ondo,Ondo Global Markets (BVI) Limited
-mexc,AMATON,AMAT,Applied Materials,286.77,160144,Ondo,Ondo Global Markets (BVI) Limited
-mexc,AMDON,AMD,AMD,464.56,148139,Ondo,Ondo Global Markets (BVI) Limited
-mexc,AMGNON,AMGN,Amgen,477.45,155017,Ondo,Ondo Global Markets (BVI) Limited
-mexc,AMKRON,AMKR,Amkor Technology,28.99,142723,Ondo,Ondo Global Markets (BVI) Limited
-mexc,AMZNON,AMZN,Amazon,269.34,150808,Ondo,Ondo Global Markets (BVI) Limited
-mexc,AMZNX,AMZN,Amazon,269.13,53620,xStocks,Backed Assets (JE) Limited
-mexc,ANETON,ANET,Arista Networks,225.82,153805,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ANTON,ANT,Anthropic,142.18,155425,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ANTX,ANT,Anthropic,142.06,58188,xStocks,Backed Assets (JE) Limited
-mexc,APLDON,APLD,AppliedDigital,10.67,155085,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ARMON,ARM,Arm Holdings,170.35,152686,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ASMLON,ASML,ASML Holding NV,1364.76,157084,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ASTSON,ASTS,AST SpaceMobile,24.62,143566,Ondo,Ondo Global Markets (BVI) Limited
-mexc,AVGOON,AVGO,Broadcom,389.64,150932,Ondo,Ondo Global Markets (BVI) Limited
-mexc,AXPON,AXP,American Express,304.25,144271,Ondo,Ondo Global Markets (BVI) Limited
-mexc,AXTION,AXTI,AXT,30.58,151281,Ondo,Ondo Global Markets (BVI) Limited
-mexc,BAON,BA,Boeing,156.75,152212,Ondo,Ondo Global Markets (BVI) Limited
-mexc,BABAON,BABA,Alibaba,82.66,147189,Ondo,Ondo Global Markets (BVI) Limited
-mexc,BACON,BAC,Bank of America,47.2,149609,Ondo,Ondo Global Markets (BVI) Limited
-mexc,BEON,BE,Bloom Energy,203.26,147797,Ondo,Ondo Global Markets (BVI) Limited
-mexc,BIDUON,BIDU,Baidu,58.15,154663,Ondo,Ondo Global Markets (BVI) Limited
-mexc,BLKON,BLK,BlackRock,1124.7,153950,Ondo,Ondo Global Markets (BVI) Limited
-mexc,BMNRON,BMNR,BitMine Immersion,12.41,144477,Ondo,Ondo Global Markets (BVI) Limited
-mexc,CATON,CAT,Caterpillar,570.94,161696,Ondo,Ondo Global Markets (BVI) Limited
-mexc,CBRSON,CBRS,Cerebras Systems,109.75,156540,Ondo,Ondo Global Markets (BVI) Limited
-mexc,CEGON,CEG,Constellation Energy,266.64,158747,Ondo,Ondo Global Markets (BVI) Limited
-mexc,CIENON,CIEN,Ciena,253.06,151402,Ondo,Ondo Global Markets (BVI) Limited
-mexc,CMGON,CMG,Chipotle,36.9,145003,Ondo,Ondo Global Markets (BVI) Limited
-mexc,COHRON,COHR,Coherent,236.49,148376,Ondo,Ondo Global Markets (BVI) Limited
-mexc,COINON,COIN,Coinbase,92.57,156321,Ondo,Ondo Global Markets (BVI) Limited
-mexc,COINX,COIN,Coinbase,92.53,57537,xStocks,Backed Assets (JE) Limited
-mexc,COPON,COP,ConocoPhillips,141.15,146012,Ondo,Ondo Global Markets (BVI) Limited
-mexc,COPXON,COPX,Global X Copper,63.91,157240,Ondo,Ondo Global Markets (BVI) Limited
-mexc,CORZON,CORZ,CoreScientific,10.53,145135,Ondo,Ondo Global Markets (BVI) Limited
-mexc,COSTON,COST,Costco,1080.24,144668,Ondo,Ondo Global Markets (BVI) Limited
-mexc,CPNGON,CPNG,"Coupang, Inc.Class A",18.21,145732,Ondo,Ondo Global Markets (BVI) Limited
-mexc,CRCLON,CRCL,Circle,43.3,159309,Ondo,Ondo Global Markets (BVI) Limited
-mexc,CRCLX,CRCL,Circle,43.27,55723,xStocks,Backed Assets (JE) Limited
-mexc,CRDOON,CRDO,Credo Technology,87.03,148644,Ondo,Ondo Global Markets (BVI) Limited
-mexc,CRMON,CRM,Salesforce,154.02,155596,Ondo,Ondo Global Markets (BVI) Limited
-mexc,CRWDON,CRWD,CrowdStrike,1072.35,56603,Ondo,Ondo Global Markets (BVI) Limited
-mexc,CRWVON,CRWV,CoreWeave,50.75,148679,Ondo,Ondo Global Markets (BVI) Limited
-mexc,CSCOON,CSCO,Cisco,136.52,155219,Ondo,Ondo Global Markets (BVI) Limited
-mexc,CVXON,CVX,Chevron,225.63,147486,Ondo,Ondo Global Markets (BVI) Limited
-mexc,DELLON,DELL,Dell Technologies,355.69,149670,Ondo,Ondo Global Markets (BVI) Limited
-mexc,DISON,DIS,Disney,134.61,142290,Ondo,Ondo Global Markets (BVI) Limited
-mexc,DRAMON,DRAM,Roundhill Memory ETF,37.71,149148,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ENPHON,ENPH,Enphase Energy,21.43,152498,Ondo,Ondo Global Markets (BVI) Limited
-mexc,EQIXON,EQIX,Equinix,1078.67,152700,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ETNON,ETN,Eaton,326.44,149377,Ondo,Ondo Global Markets (BVI) Limited
-mexc,EWYON,EWY,iShares MSCI South Korea ETF,134.97,159241,Ondo,Ondo Global Markets (BVI) Limited
-mexc,FCELON,FCEL,FuelCell Energy,5.49,152022,Ondo,Ondo Global Markets (BVI) Limited
-mexc,FCXON,FCX,Freeport-McMoRan,56.75,158639,Ondo,Ondo Global Markets (BVI) Limited
-mexc,FNON,FN,Fabrinet,333.87,148846,Ondo,Ondo Global Markets (BVI) Limited
-mexc,FUTUON,FUTU,Futu Holdings,89.73,150529,Ondo,Ondo Global Markets (BVI) Limited
-mexc,GEON,GE,General Electric,346.04,150689,Ondo,Ondo Global Markets (BVI) Limited
-mexc,GEVON,GEV,GE Vernova,794.22,151478,Ondo,Ondo Global Markets (BVI) Limited
-mexc,GFSON,GFS,GlobalFoundries,38.05,153452,Ondo,Ondo Global Markets (BVI) Limited
-mexc,GLDON,GLD,SPDR Gold Shares,328.17,154253,Ondo,Ondo Global Markets (BVI) Limited
-mexc,GLWON,GLW,Corning,101.93,148273,Ondo,Ondo Global Markets (BVI) Limited
-mexc,GMEON,GME,GameStop,21.21,147537,Ondo,Ondo Global Markets (BVI) Limited
-mexc,GOOGLON,GOOGL,Alphabet (Google),281.91,147579,Ondo,Ondo Global Markets (BVI) Limited
-mexc,GOOGLX,GOOGL,Alphabet (Google),281.22,55239,xStocks,Backed Assets (JE) Limited
-mexc,HIMSON,HIMS,Hims & Hers Health,11.93,153357,Ondo,Ondo Global Markets (BVI) Limited
-mexc,HOODON,HOOD,Robinhood,69,153830,Ondo,Ondo Global Markets (BVI) Limited
-mexc,HOODX,HOOD,Robinhood,68.92,57221,xStocks,Backed Assets (JE) Limited
-mexc,IAUON,IAU,iShares Gold Trust,67.34,149847,Ondo,Ondo Global Markets (BVI) Limited
-mexc,IBMON,IBM,IBM,286.55,147558,Ondo,Ondo Global Markets (BVI) Limited
-mexc,IEFAON,IEFA,MSCI EAFE,94.94,153845,Ondo,Ondo Global Markets (BVI) Limited
-mexc,INTCON,INTC,Intel,55.12,149565,Ondo,Ondo Global Markets (BVI) Limited
-mexc,INTUON,INTU,Intuit,276.09,147930,Ondo,Ondo Global Markets (BVI) Limited
-mexc,IONQON,IONQ,IonQ,32.21,149051,Ondo,Ondo Global Markets (BVI) Limited
-mexc,IRENON,IREN,IREN,12.43,150989,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ISRGON,ISRG,Intuitive Surgical,426.49,148291,Ondo,Ondo Global Markets (BVI) Limited
-mexc,JDON,JD,JDcom,27.36,149084,Ondo,Ondo Global Markets (BVI) Limited
-mexc,JPMON,JPM,JPMorgan,309.89,146548,Ondo,Ondo Global Markets (BVI) Limited
-mexc,KEELON,KEEL,Keel Infrastructure,1.373,146995,Ondo,Ondo Global Markets (BVI) Limited
-mexc,KOON,KO,Coca-Cola,96.13,56904,Ondo,Ondo Global Markets (BVI) Limited
-mexc,LITEON,LITE,Lumentum Holdings,599.64,153196,Ondo,Ondo Global Markets (BVI) Limited
-mexc,LLYON,LLY,Eli Lilly,1334.34,152523,Ondo,Ondo Global Markets (BVI) Limited
-mexc,LRCXON,LRCX,Lam Research,172.08,151527,Ondo,Ondo Global Markets (BVI) Limited
-mexc,LUNRON,LUNR,Intuitive Machines,9.01,157812,Ondo,Ondo Global Markets (BVI) Limited
-mexc,MAON,MA,Mastercard,664.74,150842,Ondo,Ondo Global Markets (BVI) Limited
-mexc,MARAON,MARA,MARA Holdings,4.411,141614,Ondo,Ondo Global Markets (BVI) Limited
-mexc,MCDON,MCD,McDonald's,295.51,155206,Ondo,Ondo Global Markets (BVI) Limited
-mexc,MCDX,MCD,McDonald's,286.98,57910,xStocks,Backed Assets (JE) Limited
-mexc,METAON,META,Meta Platforms,705.68,153991,Ondo,Ondo Global Markets (BVI) Limited
-mexc,METAX,META,Meta Platforms,703.69,55453,xStocks,Backed Assets (JE) Limited
-mexc,MPON,MP,MP Materials,42.1,154260,Ondo,Ondo Global Markets (BVI) Limited
-mexc,MRNAON,MRNA,Moderna,255.15,101781,Ondo,Ondo Global Markets (BVI) Limited
-mexc,MRVLON,MRVL,Marvell Technology,155.04,160227,Ondo,Ondo Global Markets (BVI) Limited
-mexc,MSFTON,MSFT,Microsoft,459.01,153090,Ondo,Ondo Global Markets (BVI) Limited
-mexc,MSTRON,MSTR,Strategy (MicroStrategy),62.37,227518,Ondo,Ondo Global Markets (BVI) Limited
-mexc,MUON,MU,Micron Technology,675.98,148843,Ondo,Ondo Global Markets (BVI) Limited
-mexc,MXLON,MXL,Maxlinear,43.43,154823,Ondo,Ondo Global Markets (BVI) Limited
-mexc,NBISON,NBIS,Nebius Group,85.24,148351,Ondo,Ondo Global Markets (BVI) Limited
-mexc,NETON,NET,Cloudfare,408.8,148984,Ondo,Ondo Global Markets (BVI) Limited
-mexc,NFLXON,NFLX,Netflix,621.74,138763,Ondo,Ondo Global Markets (BVI) Limited
-mexc,NKEON,NKE,Nike,33.6,149396,Ondo,Ondo Global Markets (BVI) Limited
-mexc,NOKON,NOK,Nokia,8.161,156577,Ondo,Ondo Global Markets (BVI) Limited
-mexc,NOWON,NOW,ServiceNow,407.31,150389,Ondo,Ondo Global Markets (BVI) Limited
-mexc,NVDAON,NVDA,NVIDIA,134.98,151917,Ondo,Ondo Global Markets (BVI) Limited
-mexc,NVDAX,NVDA,NVIDIA,134.65,56386,xStocks,Backed Assets (JE) Limited
-mexc,NVOON,NVO,Novo-Nordisk A/S,40.89,157080,Ondo,Ondo Global Markets (BVI) Limited
-mexc,OKLOON,OKLO,Oklo,19.01,155121,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ONDSON,ONDS,Ondas Holdings,4.808,147820,Ondo,Ondo Global Markets (BVI) Limited
-mexc,ORCLON,ORCL,Oracle,111.49,146159,Ondo,Ondo Global Markets (BVI) Limited
-mexc,PANWON,PANW,Palo Alto Networks,511.91,155161,Ondo,Ondo Global Markets (BVI) Limited
-mexc,PBRON,PBR,Petrobras,17.79,154483,Ondo,Ondo Global Markets (BVI) Limited
-mexc,PDDON,PDD,PDD Holdings,86.5,150847,Ondo,Ondo Global Markets (BVI) Limited
-mexc,PLON,PL,Planet Labs,11.6,151667,Ondo,Ondo Global Markets (BVI) Limited
-mexc,PLTRON,PLTR,Palantir,208.38,149388,Ondo,Ondo Global Markets (BVI) Limited
-mexc,PLUGON,PLUG,Plug Power,1.033,154586,Ondo,Ondo Global Markets (BVI) Limited
-mexc,PYPLON,PYPL,PayPal,54.61,153205,Ondo,Ondo Global Markets (BVI) Limited
-mexc,QBTSON,QBTS,D-Wave Quantum,8.48,152151,Ondo,Ondo Global Markets (BVI) Limited
-mexc,QCOMON,QCOM,Qualcomm,161.29,153682,Ondo,Ondo Global Markets (BVI) Limited
-mexc,QQQON,QQQ,Invesco QQQ Trust (Nasdaq-100),664.86,152369,Ondo,Ondo Global Markets (BVI) Limited
-mexc,RDDTON,RDDT,Reddit,104.05,143239,Ondo,Ondo Global Markets (BVI) Limited
-mexc,RDWON,RDW,Redwire,5.956,147583,Ondo,Ondo Global Markets (BVI) Limited
-mexc,REGNON,REGN,Regeneron,1025.82,156097,Ondo,Ondo Global Markets (BVI) Limited
-mexc,RGTION,RGTI,Rigetti Computing,9.85,151793,Ondo,Ondo Global Markets (BVI) Limited
-mexc,RIOTON,RIOT,Riot Platforms,17.044,146686,Ondo,Ondo Global Markets (BVI) Limited
-mexc,RIVNON,RIVN,Rivian,12.7,148913,Ondo,Ondo Global Markets (BVI) Limited
-mexc,RKLBON,RKLB,Rocket Lab,51.7,145328,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SBETON,SBET,SharpLink Gaming,4.354,154971,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SHOPON,SHOP,Shopify,171.41,146636,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SKHYON,SKHY,SK Hynix,115.14,141043,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SLVON,SLV,iShares Silver Trust,38.23,156245,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SMCION,SMCI,Super Micro Computer,25.47,147124,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SMRON,SMR,NuScale Power,2.809,150351,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SNDKON,SNDK,SanDisk,665.21,157990,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SNOWON,SNOW,Snowflake,312.92,159907,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SOFION,SOFI,SoFi Technologies,12.58,147476,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SOUNON,SOUN,SoundHound AI,2.466,145133,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SOXLON,SOXL,Direxion Daily Semiconductor Bull 3X ETF,33.35,151345,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SOXSON,SOXS,Direxion Daily Semiconductor Bear 3X ETF,4.35,153446,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SOXXON,SOXX,Semiconductor ETF,406.71,147433,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SPCXON,SPCX,SpaceX,152.82,195515,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SPCXX,SPCX,SpaceX,152.67,53385,xStocks,Backed Assets (JE) Limited
-mexc,SPOTON,SPOT,Spotify,625.46,154338,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SPYON,SPY,SPDR S&P 500 ETF,731.17,143821,Ondo,Ondo Global Markets (BVI) Limited
-mexc,SPYX,SPY,SPDR S&P 500 ETF,725.44,57551,xStocks,Backed Assets (JE) Limited
-mexc,STRCON,STRC,Strategy preferred stock (STRC),107.55,152857,Ondo,Ondo Global Markets (BVI) Limited
-mexc,STXON,STX,Seagate,604.09,151935,Ondo,Ondo Global Markets (BVI) Limited
-mexc,TERON,TER,Teradyne,214.5,141513,Ondo,Ondo Global Markets (BVI) Limited
-mexc,TQQQON,TQQQ,ProShares UltraPro QQQ,49.96,154802,Ondo,Ondo Global Markets (BVI) Limited
-mexc,TSLAON,TSLA,Tesla,394.06,148068,Ondo,Ondo Global Markets (BVI) Limited
-mexc,TSLAX,TSLA,Tesla,393.74,58362,xStocks,Backed Assets (JE) Limited
-mexc,TSMON,TSM,TSMC,341.7,156115,Ondo,Ondo Global Markets (BVI) Limited
-mexc,TTMION,TTMI,TTM Technologies,65.28,148408,Ondo,Ondo Global Markets (BVI) Limited
-mexc,TWSTON,TWST,Twist Bioscience,118.4,162829,Ondo,Ondo Global Markets (BVI) Limited
-mexc,TXNON,TXN,Texas Instruments,287.94,148632,Ondo,Ondo Global Markets (BVI) Limited
-mexc,UBERON,UBER,Uber,58.16,150955,Ondo,Ondo Global Markets (BVI) Limited
-mexc,UNGON,UNG,US Natural Gas Fund,8.775,151451,Ondo,Ondo Global Markets (BVI) Limited
-mexc,URAON,URA,Global X Uranium,30.08,147196,Ondo,Ondo Global Markets (BVI) Limited
-mexc,USARON,USAR,USA Rare Earth,6.55,149962,Ondo,Ondo Global Markets (BVI) Limited
-mexc,VON,V,Visa,437.7,55711,Ondo,Ondo Global Markets (BVI) Limited
-mexc,VRTON,VRT,Vertiv,175.98,148045,Ondo,Ondo Global Markets (BVI) Limited
-mexc,VSTON,VST,Vistra,138.57,147453,Ondo,Ondo Global Markets (BVI) Limited
-mexc,WDCON,WDC,Western Digital,346.33,151794,Ondo,Ondo Global Markets (BVI) Limited
-mexc,WMTON,WMT,Walmart,123.93,153028,Ondo,Ondo Global Markets (BVI) Limited
-mexc,XOMON,XOM,Exxon Mobil,167.6,160558,Ondo,Ondo Global Markets (BVI) Limited
-okx,XAAOI,AAOI,Applied Optoelectronics,28.73,1745,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XAAPL,AAPL,Apple,336.91,20920,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+kucoin,TSLAON,TSLA,Tesla,,0,Ondo,Ondo Global Markets (BVI) Limited
+kucoin,TSLAX,TSLA,Tesla,388.27,1206394,xStocks,Backed Assets (JE) Limited
+mexc,AALON,AAL,American Airlines,11.79,154080,Ondo,Ondo Global Markets (BVI) Limited
+mexc,AAOION,AAOI,Applied Optoelectronics,27.99,149312,Ondo,Ondo Global Markets (BVI) Limited
+mexc,AAPLON,AAPL,Apple,336.13,149539,Ondo,Ondo Global Markets (BVI) Limited
+mexc,AAPLX,AAPL,Apple,336.21,58417,xStocks,Backed Assets (JE) Limited
+mexc,ABNBON,ABNB,Airbnb,177.16,150994,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ACHRON,ACHR,Archer Aviation,2.752,148371,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ACNON,ACN,Accenture,242.67,146429,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ADBEON,ADBE,Adobe,200.93,151818,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ADION,ADI,Analog Devices,355.78,150580,Ondo,Ondo Global Markets (BVI) Limited
+mexc,AEHRON,AEHR,Aehr Test Systems,44.59,154183,Ondo,Ondo Global Markets (BVI) Limited
+mexc,AGON,AG,FirstMajesticSilver,10.92,147019,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ALABON,ALAB,Astera Labs,186.21,141304,Ondo,Ondo Global Markets (BVI) Limited
+mexc,AMATON,AMAT,Applied Materials,277.97,152342,Ondo,Ondo Global Markets (BVI) Limited
+mexc,AMDON,AMD,AMD,450.92,150543,Ondo,Ondo Global Markets (BVI) Limited
+mexc,AMGNON,AMGN,Amgen,476.91,152927,Ondo,Ondo Global Markets (BVI) Limited
+mexc,AMKRON,AMKR,Amkor Technology,29.27,151063,Ondo,Ondo Global Markets (BVI) Limited
+mexc,AMZNON,AMZN,Amazon,264.59,147996,Ondo,Ondo Global Markets (BVI) Limited
+mexc,AMZNX,AMZN,Amazon,264.35,55679,xStocks,Backed Assets (JE) Limited
+mexc,ANETON,ANET,Arista Networks,223.57,148988,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ANTON,ANT,Anthropic,140.1,153959,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ANTX,ANT,Anthropic,140.13,58184,xStocks,Backed Assets (JE) Limited
+mexc,APLDON,APLD,AppliedDigital,10.42,151106,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ARMON,ARM,Arm Holdings,165.59,150757,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ASMLON,ASML,ASML Holding NV,1338.45,150858,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ASTSON,ASTS,AST SpaceMobile,24.01,147404,Ondo,Ondo Global Markets (BVI) Limited
+mexc,AVGOON,AVGO,Broadcom,381.97,146060,Ondo,Ondo Global Markets (BVI) Limited
+mexc,AXPON,AXP,American Express,301.25,149827,Ondo,Ondo Global Markets (BVI) Limited
+mexc,AXTION,AXTI,AXT,29.78,147878,Ondo,Ondo Global Markets (BVI) Limited
+mexc,BAON,BA,Boeing,157.72,146972,Ondo,Ondo Global Markets (BVI) Limited
+mexc,BABAON,BABA,Alibaba,81.84,145273,Ondo,Ondo Global Markets (BVI) Limited
+mexc,BACON,BAC,Bank of America,46.99,150459,Ondo,Ondo Global Markets (BVI) Limited
+mexc,BEON,BE,Bloom Energy,194.45,155790,Ondo,Ondo Global Markets (BVI) Limited
+mexc,BIDUON,BIDU,Baidu,57.99,149951,Ondo,Ondo Global Markets (BVI) Limited
+mexc,BLKON,BLK,BlackRock,1123.23,154934,Ondo,Ondo Global Markets (BVI) Limited
+mexc,BMNRON,BMNR,BitMine Immersion,12.14,145032,Ondo,Ondo Global Markets (BVI) Limited
+mexc,CATON,CAT,Caterpillar,566.55,155125,Ondo,Ondo Global Markets (BVI) Limited
+mexc,CBRSON,CBRS,Cerebras Systems,107.09,149340,Ondo,Ondo Global Markets (BVI) Limited
+mexc,CEGON,CEG,Constellation Energy,263.7,149498,Ondo,Ondo Global Markets (BVI) Limited
+mexc,CIENON,CIEN,Ciena,248.9,150185,Ondo,Ondo Global Markets (BVI) Limited
+mexc,CMGON,CMG,Chipotle,36.62,144551,Ondo,Ondo Global Markets (BVI) Limited
+mexc,COHRON,COHR,Coherent,229.6,152228,Ondo,Ondo Global Markets (BVI) Limited
+mexc,COINON,COIN,Coinbase,90.74,156365,Ondo,Ondo Global Markets (BVI) Limited
+mexc,COINX,COIN,Coinbase,90.74,57492,xStocks,Backed Assets (JE) Limited
+mexc,COPON,COP,ConocoPhillips,144.59,154063,Ondo,Ondo Global Markets (BVI) Limited
+mexc,COPXON,COPX,Global X Copper,63.68,150514,Ondo,Ondo Global Markets (BVI) Limited
+mexc,CORZON,CORZ,CoreScientific,10.49,147781,Ondo,Ondo Global Markets (BVI) Limited
+mexc,COSTON,COST,Costco,1079.71,146663,Ondo,Ondo Global Markets (BVI) Limited
+mexc,CPNGON,CPNG,"Coupang, Inc.Class A",18.27,148826,Ondo,Ondo Global Markets (BVI) Limited
+mexc,CRCLON,CRCL,Circle,42.24,158692,Ondo,Ondo Global Markets (BVI) Limited
+mexc,CRCLX,CRCL,Circle,42.17,55136,xStocks,Backed Assets (JE) Limited
+mexc,CRDOON,CRDO,Credo Technology,84.95,152643,Ondo,Ondo Global Markets (BVI) Limited
+mexc,CRMON,CRM,Salesforce,151.96,147643,Ondo,Ondo Global Markets (BVI) Limited
+mexc,CRWDON,CRWD,CrowdStrike,1053.24,54533,Ondo,Ondo Global Markets (BVI) Limited
+mexc,CRWVON,CRWV,CoreWeave,49.22,153558,Ondo,Ondo Global Markets (BVI) Limited
+mexc,CSCOON,CSCO,Cisco,135.7,153489,Ondo,Ondo Global Markets (BVI) Limited
+mexc,CVXON,CVX,Chevron,223.05,150502,Ondo,Ondo Global Markets (BVI) Limited
+mexc,DELLON,DELL,Dell Technologies,345.01,151916,Ondo,Ondo Global Markets (BVI) Limited
+mexc,DISON,DIS,Disney,134.25,147012,Ondo,Ondo Global Markets (BVI) Limited
+mexc,DRAMON,DRAM,Roundhill Memory ETF,36.75,150662,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ENPHON,ENPH,Enphase Energy,21.42,144885,Ondo,Ondo Global Markets (BVI) Limited
+mexc,EQIXON,EQIX,Equinix,1070.86,151444,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ETNON,ETN,Eaton,324.64,146252,Ondo,Ondo Global Markets (BVI) Limited
+mexc,EWYON,EWY,iShares MSCI South Korea ETF,132.64,160334,Ondo,Ondo Global Markets (BVI) Limited
+mexc,FCELON,FCEL,FuelCell Energy,5.49,148231,Ondo,Ondo Global Markets (BVI) Limited
+mexc,FCXON,FCX,Freeport-McMoRan,56.24,158800,Ondo,Ondo Global Markets (BVI) Limited
+mexc,FNON,FN,Fabrinet,328.39,151548,Ondo,Ondo Global Markets (BVI) Limited
+mexc,FUTUON,FUTU,Futu Holdings,88.36,156765,Ondo,Ondo Global Markets (BVI) Limited
+mexc,GEON,GE,General Electric,342.81,156925,Ondo,Ondo Global Markets (BVI) Limited
+mexc,GEVON,GEV,GE Vernova,780.02,150564,Ondo,Ondo Global Markets (BVI) Limited
+mexc,GFSON,GFS,GlobalFoundries,37.8,150252,Ondo,Ondo Global Markets (BVI) Limited
+mexc,GLDON,GLD,SPDR Gold Shares,327.67,153677,Ondo,Ondo Global Markets (BVI) Limited
+mexc,GLWON,GLW,Corning,99.46,148886,Ondo,Ondo Global Markets (BVI) Limited
+mexc,GMEON,GME,GameStop,21.19,152960,Ondo,Ondo Global Markets (BVI) Limited
+mexc,GOOGLON,GOOGL,Alphabet (Google),275.81,150777,Ondo,Ondo Global Markets (BVI) Limited
+mexc,GOOGLX,GOOGL,Alphabet (Google),275.46,54970,xStocks,Backed Assets (JE) Limited
+mexc,HIMSON,HIMS,Hims & Hers Health,11.74,146933,Ondo,Ondo Global Markets (BVI) Limited
+mexc,HOODON,HOOD,Robinhood,67.69,152817,Ondo,Ondo Global Markets (BVI) Limited
+mexc,HOODX,HOOD,Robinhood,67.62,56585,xStocks,Backed Assets (JE) Limited
+mexc,IAUON,IAU,iShares Gold Trust,67.72,150215,Ondo,Ondo Global Markets (BVI) Limited
+mexc,IBMON,IBM,IBM,285.39,148899,Ondo,Ondo Global Markets (BVI) Limited
+mexc,IEFAON,IEFA,MSCI EAFE,94.24,157957,Ondo,Ondo Global Markets (BVI) Limited
+mexc,INTCON,INTC,Intel,53.87,151030,Ondo,Ondo Global Markets (BVI) Limited
+mexc,INTUON,INTU,Intuit,278.26,148357,Ondo,Ondo Global Markets (BVI) Limited
+mexc,IONQON,IONQ,IonQ,32.17,151085,Ondo,Ondo Global Markets (BVI) Limited
+mexc,IRENON,IREN,IREN,11.96,153683,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ISRGON,ISRG,Intuitive Surgical,428.52,150790,Ondo,Ondo Global Markets (BVI) Limited
+mexc,JDON,JD,JDcom,27.76,149934,Ondo,Ondo Global Markets (BVI) Limited
+mexc,JPMON,JPM,JPMorgan,308.78,149050,Ondo,Ondo Global Markets (BVI) Limited
+mexc,KEELON,KEEL,Keel Infrastructure,1.365,150556,Ondo,Ondo Global Markets (BVI) Limited
+mexc,KOON,KO,Coca-Cola,96.05,56215,Ondo,Ondo Global Markets (BVI) Limited
+mexc,LITEON,LITE,Lumentum Holdings,579.92,155963,Ondo,Ondo Global Markets (BVI) Limited
+mexc,LLYON,LLY,Eli Lilly,1328.5,153694,Ondo,Ondo Global Markets (BVI) Limited
+mexc,LRCXON,LRCX,Lam Research,167.04,155831,Ondo,Ondo Global Markets (BVI) Limited
+mexc,LUNRON,LUNR,Intuitive Machines,8.97,145795,Ondo,Ondo Global Markets (BVI) Limited
+mexc,MAON,MA,Mastercard,666.68,147780,Ondo,Ondo Global Markets (BVI) Limited
+mexc,MARAON,MARA,MARA Holdings,4.277,146877,Ondo,Ondo Global Markets (BVI) Limited
+mexc,MCDON,MCD,McDonald's,295.4,151419,Ondo,Ondo Global Markets (BVI) Limited
+mexc,MCDX,MCD,McDonald's,287.19,56595,xStocks,Backed Assets (JE) Limited
+mexc,METAON,META,Meta Platforms,688.23,155118,Ondo,Ondo Global Markets (BVI) Limited
+mexc,METAX,META,Meta Platforms,688.07,56208,xStocks,Backed Assets (JE) Limited
+mexc,MPON,MP,MP Materials,41.49,148275,Ondo,Ondo Global Markets (BVI) Limited
+mexc,MRNAON,MRNA,Moderna,250.83,100707,Ondo,Ondo Global Markets (BVI) Limited
+mexc,MRVLON,MRVL,Marvell Technology,150.33,157297,Ondo,Ondo Global Markets (BVI) Limited
+mexc,MSFTON,MSFT,Microsoft,451.65,153287,Ondo,Ondo Global Markets (BVI) Limited
+mexc,MSTRON,MSTR,Strategy (MicroStrategy),60.81,191141,Ondo,Ondo Global Markets (BVI) Limited
+mexc,MUON,MU,Micron Technology,658.42,148180,Ondo,Ondo Global Markets (BVI) Limited
+mexc,MXLON,MXL,Maxlinear,43.22,155265,Ondo,Ondo Global Markets (BVI) Limited
+mexc,NBISON,NBIS,Nebius Group,82.15,155456,Ondo,Ondo Global Markets (BVI) Limited
+mexc,NETON,NET,Cloudfare,402.29,155534,Ondo,Ondo Global Markets (BVI) Limited
+mexc,NFLXON,NFLX,Netflix,614.11,140999,Ondo,Ondo Global Markets (BVI) Limited
+mexc,NKEON,NKE,Nike,33.32,152901,Ondo,Ondo Global Markets (BVI) Limited
+mexc,NOKON,NOK,Nokia,8.054,155418,Ondo,Ondo Global Markets (BVI) Limited
+mexc,NOWON,NOW,ServiceNow,395.56,148929,Ondo,Ondo Global Markets (BVI) Limited
+mexc,NVDAON,NVDA,NVIDIA,132.25,155185,Ondo,Ondo Global Markets (BVI) Limited
+mexc,NVDAX,NVDA,NVIDIA,132.17,57159,xStocks,Backed Assets (JE) Limited
+mexc,NVOON,NVO,Novo-Nordisk A/S,40.59,155472,Ondo,Ondo Global Markets (BVI) Limited
+mexc,OKLOON,OKLO,Oklo,18.63,156964,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ONDSON,ONDS,Ondas Holdings,4.764,146248,Ondo,Ondo Global Markets (BVI) Limited
+mexc,ORCLON,ORCL,Oracle,108.18,149187,Ondo,Ondo Global Markets (BVI) Limited
+mexc,PANWON,PANW,Palo Alto Networks,506.51,152591,Ondo,Ondo Global Markets (BVI) Limited
+mexc,PBRON,PBR,Petrobras,17.74,153305,Ondo,Ondo Global Markets (BVI) Limited
+mexc,PDDON,PDD,PDD Holdings,86.03,152929,Ondo,Ondo Global Markets (BVI) Limited
+mexc,PLON,PL,Planet Labs,11.5,159007,Ondo,Ondo Global Markets (BVI) Limited
+mexc,PLTRON,PLTR,Palantir,205.97,145600,Ondo,Ondo Global Markets (BVI) Limited
+mexc,PLUGON,PLUG,Plug Power,1.027,149254,Ondo,Ondo Global Markets (BVI) Limited
+mexc,PYPLON,PYPL,PayPal,54.47,152409,Ondo,Ondo Global Markets (BVI) Limited
+mexc,QBTSON,QBTS,D-Wave Quantum,8.43,147554,Ondo,Ondo Global Markets (BVI) Limited
+mexc,QCOMON,QCOM,Qualcomm,159.47,151987,Ondo,Ondo Global Markets (BVI) Limited
+mexc,QQQON,QQQ,Invesco QQQ Trust (Nasdaq-100),655.26,149543,Ondo,Ondo Global Markets (BVI) Limited
+mexc,RDDTON,RDDT,Reddit,102.63,142842,Ondo,Ondo Global Markets (BVI) Limited
+mexc,RDWON,RDW,Redwire,5.869,148411,Ondo,Ondo Global Markets (BVI) Limited
+mexc,REGNON,REGN,Regeneron,1027.42,155675,Ondo,Ondo Global Markets (BVI) Limited
+mexc,RGTION,RGTI,Rigetti Computing,9.84,149042,Ondo,Ondo Global Markets (BVI) Limited
+mexc,RIOTON,RIOT,Riot Platforms,16.979,149888,Ondo,Ondo Global Markets (BVI) Limited
+mexc,RIVNON,RIVN,Rivian,12.6,147177,Ondo,Ondo Global Markets (BVI) Limited
+mexc,RKLBON,RKLB,Rocket Lab,50.65,148791,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SBETON,SBET,SharpLink Gaming,4.364,149066,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SHOPON,SHOP,Shopify,167.87,147450,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SKHYON,SKHY,SK Hynix,112.25,145778,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SLVON,SLV,iShares Silver Trust,37.7,161984,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SMCION,SMCI,Super Micro Computer,24.8,148358,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SMRON,SMR,NuScale Power,2.758,146814,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SNDKON,SNDK,SanDisk,649.76,159180,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SNOWON,SNOW,Snowflake,306.29,156203,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SOFION,SOFI,SoFi Technologies,12.28,152475,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SOUNON,SOUN,SoundHound AI,2.483,145339,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SOXLON,SOXL,Direxion Daily Semiconductor Bull 3X ETF,31.28,155119,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SOXSON,SOXS,Direxion Daily Semiconductor Bear 3X ETF,4.605,150300,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SOXXON,SOXX,Semiconductor ETF,398.12,148785,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SPCXON,SPCX,SpaceX,150.34,166420,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SPCXX,SPCX,SpaceX,150.19,54802,xStocks,Backed Assets (JE) Limited
+mexc,SPOTON,SPOT,Spotify,616.73,146804,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SPYON,SPY,SPDR S&P 500 ETF,724.05,150831,Ondo,Ondo Global Markets (BVI) Limited
+mexc,SPYX,SPY,SPDR S&P 500 ETF,717.45,57959,xStocks,Backed Assets (JE) Limited
+mexc,STRCON,STRC,Strategy preferred stock (STRC),106.97,154190,Ondo,Ondo Global Markets (BVI) Limited
+mexc,STXON,STX,Seagate,584.51,152344,Ondo,Ondo Global Markets (BVI) Limited
+mexc,TERON,TER,Teradyne,207.67,148702,Ondo,Ondo Global Markets (BVI) Limited
+mexc,TQQQON,TQQQ,ProShares UltraPro QQQ,47.91,152897,Ondo,Ondo Global Markets (BVI) Limited
+mexc,TSLAON,TSLA,Tesla,387.13,148849,Ondo,Ondo Global Markets (BVI) Limited
+mexc,TSLAX,TSLA,Tesla,386.99,58030,xStocks,Backed Assets (JE) Limited
+mexc,TSMON,TSM,TSMC,335.96,154290,Ondo,Ondo Global Markets (BVI) Limited
+mexc,TTMION,TTMI,TTM Technologies,65.81,150313,Ondo,Ondo Global Markets (BVI) Limited
+mexc,TWSTON,TWST,Twist Bioscience,117.62,158057,Ondo,Ondo Global Markets (BVI) Limited
+mexc,TXNON,TXN,Texas Instruments,285.16,151074,Ondo,Ondo Global Markets (BVI) Limited
+mexc,UBERON,UBER,Uber,57.82,154673,Ondo,Ondo Global Markets (BVI) Limited
+mexc,UNGON,UNG,US Natural Gas Fund,8.786,155757,Ondo,Ondo Global Markets (BVI) Limited
+mexc,URAON,URA,Global X Uranium,30.04,152698,Ondo,Ondo Global Markets (BVI) Limited
+mexc,USARON,USAR,USA Rare Earth,6.23,145597,Ondo,Ondo Global Markets (BVI) Limited
+mexc,VON,V,Visa,437.15,57142,Ondo,Ondo Global Markets (BVI) Limited
+mexc,VRTON,VRT,Vertiv,172.64,141545,Ondo,Ondo Global Markets (BVI) Limited
+mexc,VSTON,VST,Vistra,137.29,146529,Ondo,Ondo Global Markets (BVI) Limited
+mexc,WDCON,WDC,Western Digital,336.96,154179,Ondo,Ondo Global Markets (BVI) Limited
+mexc,WMTON,WMT,Walmart,123.74,155854,Ondo,Ondo Global Markets (BVI) Limited
+mexc,XOMON,XOM,Exxon Mobil,176.52,161216,Ondo,Ondo Global Markets (BVI) Limited
+okx,XAAOI,AAOI,Applied Optoelectronics,28.01,3497,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XAAPL,AAPL,Apple,334.68,59575,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XABBV,ABBV,AbbVie,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XACN,ACN,Accenture,,79,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XADBE,ADBE,Adobe,,95,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XADI,ADI,Analog Devices,,421,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XAEHR,AEHR,Aehr Test Systems,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XALAB,ALAB,Astera Labs,,436,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XAMAT,AMAT,Applied Materials,284.81,692,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XAMC,AMC,AMC Entertainment,,134,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XAMD,AMD,AMD,464.46,56260,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XAMGN,AMGN,Amgen,,18,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XAMZN,AMZN,Amazon,269.07,6743,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XANT,ANT,Anthropic,142.31,368195,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XAPLD,APLD,AppliedDigital,10.75,1864,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XAPP,APP,AppLovin,,343,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XARM,ARM,Arm Holdings,,319,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XASML,ASML,ASML Holding NV,1355.6,1566,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XASTS,ASTS,AST SpaceMobile,,87,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XAVGO,AVGO,Broadcom,386.38,42322,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XAXTI,AXTI,AXT,,455,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XACN,ACN,Accenture,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XADBE,ADBE,Adobe,,159,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XADI,ADI,Analog Devices,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XAEHR,AEHR,Aehr Test Systems,,8,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XALAB,ALAB,Astera Labs,,344,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XAMAT,AMAT,Applied Materials,276.46,3527,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XAMC,AMC,AMC Entertainment,,5,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XAMD,AMD,AMD,451.02,137597,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XAMGN,AMGN,Amgen,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XAMZN,AMZN,Amazon,264.32,20586,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XANT,ANT,Anthropic,140.26,525898,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XAPLD,APLD,AppliedDigital,10.43,12993,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XAPP,APP,AppLovin,484.92,1137,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XARM,ARM,Arm Holdings,165.32,3547,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XASML,ASML,ASML Holding NV,1329,3242,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XASTS,ASTS,AST SpaceMobile,24.03,2220,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XAVGO,AVGO,Broadcom,378.62,131903,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XAXTI,AXTI,AXT,29.74,924,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XBAC,BAC,Bank of America,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XBB,BB,BlackBerry,,236,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XBE,BE,Bloom Energy,202.67,1579,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XBIDU,BIDU,Baidu,57.33,7052,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XBILI,BILI,Bilibili,,150,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XBMNR,BMNR,BitMine Immersion,12.39,22932,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XBOT,BOT,RoboStrategy,23.5,1976,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XBRKB,BRKB,"Berkshire Hathaway, class B",587.71,1111,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XBSP,BSP,Bending Spoons,42.66,879,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XBWET,BWET,,,53,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XBX,BX,Blackstone,,20,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XCBRS,CBRS,Cerebras Systems,109.47,22901,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XBB,BB,BlackBerry,14.015,797,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XBE,BE,Bloom Energy,194.28,50795,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XBIDU,BIDU,Baidu,57.27,7094,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XBILI,BILI,Bilibili,,104,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XBMNR,BMNR,BitMine Immersion,12.13,104700,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XBOT,BOT,RoboStrategy,22.85,1209,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XBRKB,BRKB,"Berkshire Hathaway, class B",586.18,5184,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XBSP,BSP,Bending Spoons,,458,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XBWET,BWET,,870.61,1554,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XBX,BX,Blackstone,,150,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XCBRS,CBRS,Cerebras Systems,106.72,37497,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XCEG,CEG,Constellation Energy,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XCGNX,CGNX,Cognex,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XCGNX,CGNX,Cognex,,30,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XCIEN,CIEN,Ciena,,32,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XCOHR,COHR,Coherent,235.89,917,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XCOIN,COIN,Coinbase,92.73,296190,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XCOST,COST,Costco,,80,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XCRCL,CRCL,Circle,43.28,1661430,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XCRDO,CRDO,Credo Technology,,50,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XCRM,CRM,Salesforce,,9,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XCRML,CRML,,3.8015,3233,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XCRWD,CRWD,CrowdStrike,268.4,4976,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XCRWV,CRWV,CoreWeave,50.48,1210,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XCSCO,CSCO,Cisco,134.12,793,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XCVNA,CVNA,Carvana,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XCYPH,CYPH,Cypherpunk Technologies,19.0052,9753,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XDDOG,DDOG,Datadog,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XDELL,DELL,Dell Technologies,354.74,5139,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XDIS,DIS,Disney,,14,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XDJT,DJT,Trump Media & Technology,1.7139,2225,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XCOHR,COHR,Coherent,228.75,4138,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XCOIN,COIN,Coinbase,90.73,350743,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XCOST,COST,Costco,1050.07,942,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XCRCL,CRCL,Circle,42.19,3349459,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XCRDO,CRDO,Credo Technology,,135,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XCRM,CRM,Salesforce,,80,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XCRML,CRML,,3.6849,1489,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XCRWD,CRWD,CrowdStrike,262.79,8224,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XCRWV,CRWV,CoreWeave,49.17,5884,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XCSCO,CSCO,Cisco,,261,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XCVNA,CVNA,Carvana,,1,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XCYPH,CYPH,Cypherpunk Technologies,17.5955,6238,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XDDOG,DDOG,Datadog,,24,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XDELL,DELL,Dell Technologies,343.29,7685,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XDIS,DIS,Disney,132.28,4923,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XDJT,DJT,Trump Media & Technology,1.6658,2426,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XDKNG,DKNG,DraftKings,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XDRAM,DRAM,Roundhill Memory ETF,37.16,2794,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XDRAM,DRAM,Roundhill Memory ETF,36.22,4776,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XEWJ,EWJ,iShares MSCI Japan ETF,,89,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XEWT,EWT,iShares MSCI Taiwan ETF,,23,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XEWY,EWY,iShares MSCI South Korea ETF,123.14,5093,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XEWZ,EWZ,iShares MSCI Brazil ETF,,118,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XFLNC,FLNC,Fluence Energy,,23,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XFLY,FLY,Firefly Aerospace,,221,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XFWDI,FWDI,Forward Industries,,483,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XGE,GE,General Electric,,260,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XGEV,GEV,GE Vernova,,203,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XEWT,EWT,iShares MSCI Taiwan ETF,,72,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XEWY,EWY,iShares MSCI South Korea ETF,120.33,36339,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XEWZ,EWZ,iShares MSCI Brazil ETF,29.45,844,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XFLNC,FLNC,Fluence Energy,,216,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XFLY,FLY,Firefly Aerospace,,30,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XFWDI,FWDI,Forward Industries,2.441,1678,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XGE,GE,General Electric,,48,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XGEV,GEV,GE Vernova,777.61,7982,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XGILD,GILD,Gilead Sciences,,20,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XGLW,GLW,Corning,,167,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XGME,GME,GameStop,,6,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XGOOGL,GOOGL,Alphabet (Google),280.87,185742,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XGPRO,GPRO,GoPro,0.6349,39929,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XGS,GS,Goldman Sachs,,138,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XGTLB,GTLB,GitLab,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XHIMS,HIMS,Hims & Hers Health,12.36,1200,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XHOOD,HOOD,Robinhood,68.74,14513,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XHPE,HPE,Hewlett Packard Enterprise,,394,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XHUT,HUT,Hut 8,,108,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XGLW,GLW,Corning,99.15,13273,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XGME,GME,GameStop,,19,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XGOOGL,GOOGL,Alphabet (Google),274.86,946630,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XGPRO,GPRO,GoPro,0.6219,5276,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XGS,GS,Goldman Sachs,,284,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XGTLB,GTLB,GitLab,53.93,659,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XHIMS,HIMS,Hims & Hers Health,12.37,1030,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XHOOD,HOOD,Robinhood,67.47,19554,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XHPE,HPE,Hewlett Packard Enterprise,,428,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XHUT,HUT,Hut 8,,164,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XIBKR,IBKR,Interactive Brokers,,6,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XIBM,IBM,IBM,,127,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XILMN,ILMN,Illumina,,18,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XIBM,IBM,IBM,276.95,5081,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XILMN,ILMN,Illumina,,3,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XINFQ,INFQ,Infleqtion,,161,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XINTC,INTC,Intel,55.03,198119,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XINTW,INTW,2x Long INTC Daily ETF,4.559,691,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XIONQ,IONQ,IonQ,32.37,947,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XIREN,IREN,IREN,12.53,25559,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XINTC,INTC,Intel,53.8,309144,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XINTW,INTW,2x Long INTC Daily ETF,4.354,6236,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XIONQ,IONQ,IonQ,30.73,15701,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XIREN,IREN,IREN,12.04,52058,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XISRG,ISRG,Intuitive Surgical,,44,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XIWM,IWM,iShares Russell 2000 ETF,,5,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XJD,JD,JDcom,26.554,872,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XJNJ,JNJ,Johnson & Johnson,,105,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XJPM,JPM,JPMorgan,,66,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XKLAC,KLAC,KLA,133.4,630,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XKO,KO,Coca-Cola,93.44,4226,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XKORU,KORU,Daily MSCI South Korea Bull 3X Shares,5.677,40058,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XKSTR,KSTR,KraneShares SSE STAR Market 50 ETF,,40,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XKUAISHOU,KUAISHOU,Kuaishou,,444,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XLITE,LITE,Lumentum Holdings,598.37,15559,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XLLY,LLY,Eli Lilly,,277,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XLRCX,LRCX,Lam Research,,102,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XLUNR,LUNR,Intuitive Machines,9.047,9232,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XLYTE,LYTE,,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMARA,MARA,MARA Holdings,,5,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMCD,MCD,McDonald's,287.91,2134,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMEITUAN,MEITUAN,Meituan,8.8957,592,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMELI,MELI,MercadoLibre,,27,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMETA,META,Meta Platforms,702.62,27876,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMINIMAX,MINIMAX,MiniMax Group,22.107,6304,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMP,MP,MP Materials,,16,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XIWM,IWM,iShares Russell 2000 ETF,256.76,1081,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XJD,JD,JDcom,26.44,1024,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XJNJ,JNJ,Johnson & Johnson,255.63,3907,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XJPM,JPM,JPMorgan,,484,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XKLAC,KLAC,KLA,129.73,21914,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XKO,KO,Coca-Cola,93.27,4574,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XKORU,KORU,Daily MSCI South Korea Bull 3X Shares,5.367,33989,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XKSTR,KSTR,KraneShares SSE STAR Market 50 ETF,,320,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XKUAISHOU,KUAISHOU,Kuaishou,2.8143,1218,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XLITE,LITE,Lumentum Holdings,577.42,29179,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XLLY,LLY,Eli Lilly,1321.7,1809,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XLRCX,LRCX,Lam Research,,86,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XLUNR,LUNR,Intuitive Machines,,372,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XLYTE,LYTE,,,129,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMARA,MARA,MARA Holdings,,221,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMCD,MCD,McDonald's,287.74,4187,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMEITUAN,MEITUAN,Meituan,8.8443,1168,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMELI,MELI,MercadoLibre,1426.7,2119,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMETA,META,Meta Platforms,684.59,82919,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMINIMAX,MINIMAX,MiniMax Group,21.717,8691,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMP,MP,MP Materials,,113,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XMPWR,MPWR,Monolithic Power Systems,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMRK,MRK,Merck,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMRNA,MRNA,Moderna,255.01,14801,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMRVL,MRVL,Marvell Technology,154.63,23509,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMSFT,MSFT,Microsoft,455.17,5626,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMSTR,MSTR,Strategy (MicroStrategy),62.32,1375974,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMSTU,MSTU,T-Rex 2X Long MSTR Daily Target ETF,4.96,33750,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMU,MU,Micron Technology,674.29,395152,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMUU,MUU,Daily MU Bull 2X Shares,10.433,4402,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XMVLL,MVLL,2x Long MRVL Daily ETF,8.887,2645,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XNBIS,NBIS,Nebius Group,85.2,11490,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XNET,NET,Cloudfare,414.9,881,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XNFLX,NFLX,Netflix,62.11,5913,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XNKE,NKE,Nike,32.48,1623,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XNOW,NOW,ServiceNow,,11,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XNVDA,NVDA,NVIDIA,134.5,1491139,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XNVDL,NVDL,GraniteShares 2x Long NVDA ETF,10.14,9722,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XNVO,NVO,Novo-Nordisk A/S,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XOKLO,OKLO,Oklo,,161,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XOKTA,OKTA,Okta,,470,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XON,ON,ON Semiconductor,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XONDS,ONDS,Ondas Holdings,4.844,937,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XORCL,ORCL,Oracle,110.05,354458,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XOSCR,OSCR,Oscar Health,23.92,726,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XOUST,OUST,Ouster,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XOXY,OXY,Occidental Petroleum,53.316,634,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XPANW,PANW,Palo Alto Networks,,89,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XPDD,PDD,PDD Holdings,87.077,1908,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XPENG,PENG,Penguin Solutions,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XPEP,PEP,PepsiCo,,137,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XPFE,PFE,Pfizer,,30,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XPLTR,PLTR,Palantir,208.52,14169,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XPOET,POET,POET Technologies,,102,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XPOPMART,POPMART,Pop Mart,18.22,3785,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XPURR,PURR,Hyperliquid Strategies,8.116,2761,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XPYPL,PYPL,PayPal,,2,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XQCOM,QCOM,Qualcomm,,332,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XQNT,QNT,Quantinuum,57.34,593,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XQQQ,QQQ,Invesco QQQ Trust (Nasdaq-100),661,521915,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XRAM,RAM,,4.078,535,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XRDDT,RDDT,Reddit,,256,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XRDW,RDW,Redwire,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XRIOT,RIOT,Riot Platforms,,5,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XRIVN,RIVN,Rivian,,5,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XRKLB,RKLB,Rocket Lab,51.56,6304,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMRK,MRK,Merck,,44,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMRNA,MRNA,Moderna,252.38,22439,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMRVL,MRVL,Marvell Technology,149.8,149067,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMSFT,MSFT,Microsoft,447.92,27667,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMSTR,MSTR,Strategy (MicroStrategy),60.78,2157121,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMSTU,MSTU,T-Rex 2X Long MSTR Daily Target ETF,4.733,75305,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMU,MU,Micron Technology,657.31,454243,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMUU,MUU,Daily MU Bull 2X Shares,9.835,17352,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XMVLL,MVLL,2x Long MRVL Daily ETF,8.384,5023,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XNBIS,NBIS,Nebius Group,82.41,35870,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XNET,NET,Cloudfare,,91,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XNFLX,NFLX,Netflix,61.31,26504,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XNKE,NKE,Nike,32.36,6461,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XNOW,NOW,ServiceNow,79.21,1491,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XNVDA,NVDA,NVIDIA,131.71,5413398,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XNVDL,NVDL,GraniteShares 2x Long NVDA ETF,9.766,39170,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XNVO,NVO,Novo-Nordisk A/S,,10,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XOKLO,OKLO,Oklo,18.64,6404,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XOKTA,OKTA,Okta,,289,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XON,ON,ON Semiconductor,,7,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XONDS,ONDS,Ondas Holdings,4.748,2440,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XORCL,ORCL,Oracle,106.97,543836,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XOSCR,OSCR,Oscar Health,23.56,8000,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XOUST,OUST,Ouster,,10,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XOXY,OXY,Occidental Petroleum,57.173,4921,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XPANW,PANW,Palo Alto Networks,,200,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XPDD,PDD,PDD Holdings,86.092,4475,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XPENG,PENG,Penguin Solutions,,209,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XPEP,PEP,PepsiCo,,209,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XPFE,PFE,Pfizer,,189,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XPLTR,PLTR,Palantir,205.64,56226,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XPOET,POET,POET Technologies,3.512,1371,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XPOPMART,POPMART,Pop Mart,18.06,1973,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XPURR,PURR,Hyperliquid Strategies,7.717,3910,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XPYPL,PYPL,PayPal,54.1,1179,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XQCOM,QCOM,Qualcomm,,366,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XQNT,QNT,Quantinuum,56.6,1749,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XQQQ,QQQ,Invesco QQQ Trust (Nasdaq-100),651.95,1138265,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XRAM,RAM,,3.876,967,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XRDDT,RDDT,Reddit,,385,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XRDW,RDW,Redwire,5.91,1235,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XRIOT,RIOT,Riot Platforms,,267,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XRIVN,RIVN,Rivian,,36,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XRKLB,RKLB,Rocket Lab,50.5,14968,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XROK,ROK,Rockwell Automation,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSECZ,SECZ,Securitize,4.9959,2580,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSHAZ,SHAZ,SharonAI,26.65,6148,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSHEIN,SHEIN,,,3,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSHLD,SHLD,,,14,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSHOP,SHOP,Shopify,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSIMO,SIMO,Silicon Motion,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSKDD,SKDD,,8.43,1251,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSKHY,SKHY,SK Hynix,114.9,203857,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSKUU,SKUU,,8.59,43669,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSMCI,SMCI,Super Micro Computer,,422,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSMH,SMH,VanEck Semiconductor ETF,,241,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSNDK,SNDK,SanDisk,83.13,666653,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSNOW,SNOW,Snowflake,,117,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSNXX,SNXX,2X Long SNDK Daily ETF,13.358,131710,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSOFI,SOFI,SoFi Technologies,,118,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSONY,SONY,Sony,,17,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSOXL,SOXL,Direxion Daily Semiconductor Bull 3X ETF,33.35,981949,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSOXS,SOXS,Direxion Daily Semiconductor Bear 3X ETF,42.56,244493,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSPCH,SPCH,,8.96,2598,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSPCX,SPCX,SpaceX,152.7,663489,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSPY,SPY,SPDR S&P 500 ETF,722.38,184554,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSQQQ,SQQQ,ProShares UltraPro Short QQQ,42.2,16345,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XSTRC,STRC,Strategy preferred stock (STRC),98.94,1552,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XTEAM,TEAM,Atlassian,,50,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XTEM,TEM,Tempus AI,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XTENCENT,TENCENT,Tencent,44.799,3724,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XTER,TER,Teradyne,,174,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XTLT,TLT,iShares 20+ Year Treasury Bond ETF,78.85,1745,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XTMF,TMF,Direxion Daily 20+ Year Treasury Bull 3X ETF,,123,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XTQQQ,TQQQ,ProShares UltraPro QQQ,49.58,108350,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSECZ,SECZ,Securitize,4.8552,2971,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSHAZ,SHAZ,SharonAI,25.91,7633,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSHEIN,SHEIN,,4.363,1064,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSHLD,SHLD,,,288,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSHOP,SHOP,Shopify,168.59,1127,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSIMO,SIMO,Silicon Motion,,60,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSKDD,SKDD,,9.034,2935,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSKHY,SKHY,SK Hynix,112.09,275380,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSKUU,SKUU,,8.162,19484,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSMCI,SMCI,Super Micro Computer,24.76,609,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSMH,SMH,VanEck Semiconductor ETF,,180,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSNDK,SNDK,SanDisk,81.22,1464351,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSNOW,SNOW,Snowflake,306.1,812,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSNXX,SNXX,2X Long SNDK Daily ETF,12.769,119193,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSOFI,SOFI,SoFi Technologies,,138,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSONY,SONY,Sony,26.17,784,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSOXL,SOXL,Direxion Daily Semiconductor Bull 3X ETF,31.46,2739659,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSOXS,SOXS,Direxion Daily Semiconductor Bear 3X ETF,45.03,647757,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSPCH,SPCH,,8.614,1265,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSPCX,SPCX,SpaceX,150.23,1439539,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSPY,SPY,SPDR S&P 500 ETF,715.36,585848,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSQQQ,SQQQ,ProShares UltraPro Short QQQ,43.62,57074,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XSTRC,STRC,Strategy preferred stock (STRC),98.71,18804,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XTEAM,TEAM,Atlassian,,301,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XTEM,TEM,Tempus AI,,208,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XTENCENT,TENCENT,Tencent,44.265,5573,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XTER,TER,Teradyne,,310,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XTLT,TLT,iShares 20+ Year Treasury Bond ETF,78.685,1224,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XTMF,TMF,Direxion Daily 20+ Year Treasury Bull 3X ETF,25.21,727,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XTQQQ,TQQQ,ProShares UltraPro QQQ,47.53,132310,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XTSEM,TSEM,Tower Semiconductor,,9,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XTSLA,TSLA,Tesla,393.75,616001,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XTSLL,TSLL,Direxion Daily TSLA Bull 2X ETF,9.778,3871,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XTSM,TSM,TSMC,337.44,55629,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XTTMI,TTMI,TTM Technologies,,37,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XTTWO,TTWO,Take-Two Interactive,205.76,1849,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XTWLO,TWLO,Twilio,,321,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XTWST,TWST,Twist Bioscience,,26,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XTSLA,TSLA,Tesla,386.99,582078,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XTSLL,TSLL,Direxion Daily TSLA Bull 2X ETF,9.485,1555,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XTSM,TSM,TSMC,332.08,87319,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XTTMI,TTMI,TTM Technologies,63.83,707,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XTTWO,TTWO,Take-Two Interactive,203.7,3053,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XTWLO,TWLO,Twilio,,316,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XTWST,TWST,Twist Bioscience,117.74,2663,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XTXN,TXN,Texas Instruments,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XUNH,UNH,UnitedHealth,,20,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XURNM,URNM,Sprott Uranium Miners ETF,37.1,529,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XUSAR,USAR,USA Rare Earth,6.52,42330,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XUSO,USO,United States Oil Fund,139.45,13221,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XUVXY,UVXY,ProShares Ultra VIX Short-Term Futures ETF,16.96,559,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XV,V,Visa,433.97,669,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XUNH,UNH,UnitedHealth,,19,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XURNM,URNM,Sprott Uranium Miners ETF,,49,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XUSAR,USAR,USA Rare Earth,6.224,70246,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XUSO,USO,United States Oil Fund,149.18,35394,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XUVXY,UVXY,ProShares Ultra VIX Short-Term Futures ETF,18.46,68523,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XV,V,Visa,433.31,993,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
 okx,XVICR,VICR,Vicor,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XVRT,VRT,Vertiv,,229,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XWDC,WDC,Western Digital,345.39,769,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XWEN,WEN,Wendy's,,42,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XWMT,WMT,Walmart,,256,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XXBI,XBI,SPDR S&P Biotech ETF,,3,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XXIAOMI,XIAOMI,Xiaomi,3.098,11554,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XXLE,XLE,Energy Select Sector SPDR ETF,,102,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XXOM,XOM,Exxon Mobil,,83,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XZHONGJI,ZHONGJI,Zhongji Innolight,,319,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
-okx,XZM,ZM,Zoom,,0,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XVRT,VRT,Vertiv,172.09,1969,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XWDC,WDC,Western Digital,336.22,38931,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XWEN,WEN,Wendy's,,21,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XWMT,WMT,Walmart,,71,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XXBI,XBI,SPDR S&P Biotech ETF,,127,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XXIAOMI,XIAOMI,Xiaomi,3.054,80972,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XXLE,XLE,Energy Select Sector SPDR ETF,66.33,27593,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XXOM,XOM,Exxon Mobil,173.3,2844,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XZHONGJI,ZHONGJI,Zhongji Innolight,,126,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
+okx,XZM,ZM,Zoom,,12,OKX Unified Tokenized Stocks,xStocks: Backed Assets (JE) Limited
